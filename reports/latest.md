@@ -1,40 +1,40 @@
-# Melbourne deal scan — 2026-11-30
+# Melbourne deal scan — 2026-12-01
 
 Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs assume a 20% deposit). Sources: homely.com.au + view.com.au, 8 suburbs scanned (preference for western suburbs, marked with a bonus below).
 
-## 9 Maureen Court, Melton West VIC 3337 🆕 **NEW SINCE LAST RUN**
-[View listing](https://www.homely.com.au/homes/9-maureen-court-melton-west-vic-3337/13750569)
-**Score: 75/100 (+5 west-side bonus)** · $599,000–$649,000 (agent: “$599,000 - $649,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+## 24 Trethowan Avenue, Melton West VIC 3337 🆕 **NEW SINCE LAST RUN**
+[View listing](https://www.homely.com.au/homes/24-trethowan-avenue-melton-west-vic-3337/13754068)
+**Score: 75/100 (+5 west-side bonus)** · $639,000–$679,000 (agent: “$639,000 - $679,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
 
-- Land: 882m² (need 400m²+)
-- Beds/baths/car: 4 / 2 / 4
+- Land: 712m² (need 400m²+)
+- Beds/baths/car: 4 / 2 / 2
 - Independent value estimate: Not available from this source
 - Overlay flags: Not available from this source
 
 **Score breakdown (points, not facts)** — land/size 30/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
-**Est. upfront cash needed**: $132,452 (deposit $124,800 + stamp duty $5,202 + LMI $0 + other costs $2,450)
+**Est. upfront cash needed**: $147,863 (deposit $131,800 + stamp duty $13,613 + LMI $0 + other costs $2,450)
 
 ---
 
-## 46 Tennyson Drive, Truganina VIC 3029
-[View listing](https://www.homely.com.au/homes/46-tennyson-drive-truganina-vic-3029/13744781)
-**Score: 74/100 (+5 west-side bonus)** · $678,234–$678,234 (agent: “EAST FACING/561 sqm Land/Drive through Access/”) · ✅ Available · 🆕 New build · ✅ fits criteria
+## 1 Weeks Avenue, Harkness VIC 3337 🆕 **NEW SINCE LAST RUN**
+[View listing](https://www.homely.com.au/homes/1-weeks-avenue-harkness-vic-3337/13755286)
+**Score: 64/100** · $630,000–$660,000 (agent: “$630,000-$660,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
 
-- Land: 561m² (need 400m²+)
-- Beds/baths/car: 4 / 2 / 4
+- Land: 562m² (need 400m²+)
+- Beds/baths/car: 4 / 2 / 2
 - Independent value estimate: Not available from this source
 - Overlay flags: Not available from this source
 
-**Score breakdown (points, not facts)** — land/size 19.3/30, value vs estimate 15.0/30, build condition 20/20, availability 20/20
+**Score breakdown (points, not facts)** — land/size 19.4/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
-**Est. upfront cash needed**: $156,750 (deposit $135,647 + stamp duty $18,653 + LMI $0 + other costs $2,450)
+**Est. upfront cash needed**: $141,581 (deposit $129,000 + stamp duty $10,131 + LMI $0 + other costs $2,450)
 
 ---
 
 ## 20 Lena Circus, Truganina VIC 3029
 [View listing](https://www.homely.com.au/homes/20-lena-circus-truganina-vic-3029/13746932)
-**Score: 58/100 (+5 west-side bonus)** · $678,234–$678,234 (agent: “Contact Agent”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+**Score: 58/100 (+5 west-side bonus)** · $677,548–$677,548 (agent: “Contact Agent”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
 
 - Land: 507m² (need 400m²+)
 - Beds/baths/car: 5 / 3 / 2
@@ -43,22 +43,22 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 **Score breakdown (points, not facts)** — land/size 12.8/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
-**Est. upfront cash needed**: $156,750 (deposit $135,647 + stamp duty $18,653 + LMI $0 + other costs $2,450)
+**Est. upfront cash needed**: $156,428 (deposit $135,510 + stamp duty $18,468 + LMI $0 + other costs $2,450)
 
 ---
 
-## Lot 1140 Houdini Drive, Tarneit VIC 3029
-[View listing](https://www.homely.com.au/homes/lot-1140-houdini-drive-tarneit-vic-3029/13743522)
-**Score: 58/100 (+5 west-side bonus)** · $748,953–$748,953 (agent: “$748,953”) · ✅ Available · 🆕 New build · ✅ fits criteria
+## Lot 1910 Altura Drive, Truganina VIC 3029 🆕 **NEW SINCE LAST RUN**
+[View listing](https://www.homely.com.au/homes/lot-1910-altura-drive-truganina-vic-3029/13753638)
+**Score: 55/100 (+5 west-side bonus)** · $730,953–$730,953 (agent: “$730,953”) · ✅ Available · 🆕 New build · ✅ fits criteria
 
-- Land: 423m² (need 400m²+)
+- Land: 400m² (need 400m²+)
 - Beds/baths/car: 4 / 2 / 2
 - Independent value estimate: Not available from this source
 - Overlay flags: Not available from this source
 
-**Score breakdown (points, not facts)** — land/size 2.8/30, value vs estimate 15.0/30, build condition 20/20, availability 20/20
+**Score breakdown (points, not facts)** — land/size 0/30, value vs estimate 15.0/30, build condition 20/20, availability 20/20
 
-**Est. upfront cash needed**: $191,969 (deposit $149,791 + stamp duty $39,728 + LMI $0 + other costs $2,450)
+**Est. upfront cash needed**: $182,625 (deposit $146,191 + stamp duty $33,984 + LMI $0 + other costs $2,450)
 
 ---
 
@@ -77,23 +77,8 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## Lot 1044 137 Highline Boulevard, Truganina VIC 3029
-[View listing](https://www.homely.com.au/homes/lot-1044-137-highline-boulevard-truganina-vic/13743409)
-**Score: 55/100 (+5 west-side bonus)** · $721,418–$721,418 (agent: “$721,418”) · ✅ Available · 🆕 New build · ✅ fits criteria
-
-- Land: 404m² (need 400m²+)
-- Beds/baths/car: 4 / 2 / 2
-- Independent value estimate: Not available from this source
-- Overlay flags: Not available from this source
-
-**Score breakdown (points, not facts)** — land/size 0.5/30, value vs estimate 15.0/30, build condition 20/20, availability 20/20
-
-**Est. upfront cash needed**: $177,780 (deposit $144,284 + stamp duty $31,047 + LMI $0 + other costs $2,450)
-
----
-
 ## 27 Bushfield Road, Truganina VIC 3029
-[View listing](https://www.homely.com.au/homes/27-bushfield-road-truganina-vic-3029/13743051)
+[View listing](https://view.com.au/property/vic/truganina-3029/27-bushfield-road-18309663/)
 **Score: 51/100 (+5 west-side bonus)** · $720,000–$760,000 (agent: “$720,000 - $760,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
 
 - Land: 448m² (need 400m²+)
@@ -152,18 +137,33 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## 1908 Altura Drive, Truganina VIC 3029
-[View listing](https://view.com.au/property/vic/truganina-3029/1908-altura-drive-18300322/)
-**Score: 49/100 (+5 west-side bonus)** · $744,843–$744,843 (agent: “$744,843”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+## 34 Cooloongup Crescent, Harkness VIC 3337 🆕 **NEW SINCE LAST RUN**
+[View listing](https://www.homely.com.au/homes/34-cooloongup-crescent-harkness-vic-3337/13755078)
+**Score: 56/100** · $590,000–$649,000 (agent: “$590,000 - $649,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
 
-- Land: 432m² (need 400m²+)
+- Land: 495m² (need 400m²+)
 - Beds/baths/car: 4 / 2 / 2
 - Independent value estimate: Not available from this source
 - Overlay flags: Not available from this source
 
-**Score breakdown (points, not facts)** — land/size 3.8/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
+**Score breakdown (points, not facts)** — land/size 11.4/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
-**Est. upfront cash needed**: $189,812 (deposit $148,969 + stamp duty $38,394 + LMI $0 + other costs $2,450)
+**Est. upfront cash needed**: $130,541 (deposit $123,900 + stamp duty $4,191 + LMI $0 + other costs $2,450)
+
+---
+
+## 797 Leakes Road, Tarneit VIC 3029 🆕 **NEW SINCE LAST RUN**
+[View listing](https://www.homely.com.au/homes/797-leakes-road-tarneit-vic-3029/13750998)
+**Score: 51/100 (+5 west-side bonus)** · $680,000–$720,000 (agent: “$680,000 -$720,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+
+- Land: 450m² (need 400m²+)
+- Beds/baths/car: 4 / 2 / 2
+- Independent value estimate: Not available from this source
+- Overlay flags: Not available from this source
+
+**Score breakdown (points, not facts)** — land/size 6.0/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
+
+**Est. upfront cash needed**: $167,163 (deposit $140,000 + stamp duty $24,713 + LMI $0 + other costs $2,450)
 
 ---
 
