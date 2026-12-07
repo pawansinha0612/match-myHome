@@ -1,10 +1,10 @@
-# Melbourne deal scan — 2026-12-06
+# Melbourne deal scan — 2026-12-07
 
 Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs assume a 20% deposit). Sources: homely.com.au + view.com.au, 8 suburbs scanned (preference for western suburbs, marked with a bonus below).
 
 ## 34 Madeira Drive, Truganina VIC 3029
 [View listing](https://www.homely.com.au/homes/34-madeira-drive-truganina-vic-3029/13762536)
-**Score: 55/100 (+5 west-side bonus)** · $676,921–$676,921 (agent: “Call Tarun 0466442793”) · ✅ Available · 🆕 New build · ✅ fits criteria
+**Score: 55/100 (+5 west-side bonus)** · $677,359–$677,359 (agent: “Call Tarun 0466442793”) · ✅ Available · 🆕 New build · ✅ fits criteria
 
 - Land: 400m² (need 400m²+)
 - Beds/baths/car: 4 / 2 / 2
@@ -13,7 +13,7 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 **Score breakdown (points, not facts)** — land/size 0/30, value vs estimate 15.0/30, build condition 20/20, availability 20/20
 
-**Est. upfront cash needed**: $156,134 (deposit $135,384 + stamp duty $18,300 + LMI $0 + other costs $2,450)
+**Est. upfront cash needed**: $156,339 (deposit $135,472 + stamp duty $18,417 + LMI $0 + other costs $2,450)
 
 ---
 
@@ -124,7 +124,7 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ## 3 Coulee Street, Craigieburn VIC 3064
 [View listing](https://www.homely.com.au/homes/3-coulee-street-craigieburn-vic-3064/13744193)
-**Score: 51/100** · $716,820–$716,820 (agent: “Contact Agent”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+**Score: 51/100** · $717,000–$717,000 (agent: “Contact Agent”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
 
 - Land: 448m² (need 400m²+)
 - Beds/baths/car: 4 / 2 / 3
@@ -133,7 +133,7 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 **Score breakdown (points, not facts)** — land/size 5.8/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
-**Est. upfront cash needed**: $175,470 (deposit $143,364 + stamp duty $29,656 + LMI $0 + other costs $2,450)
+**Est. upfront cash needed**: $175,560 (deposit $143,400 + stamp duty $29,710 + LMI $0 + other costs $2,450)
 
 ---
 
