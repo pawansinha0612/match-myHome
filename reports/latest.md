@@ -1,21 +1,6 @@
-# Melbourne deal scan — 2026-12-11
+# Melbourne deal scan — 2026-12-12
 
 Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs assume a 20% deposit). Sources: homely.com.au + view.com.au, 8 suburbs scanned (preference for western suburbs, marked with a bonus below).
-
-## 9 Tasman Place, Wyndham Vale VIC 3024 🆕 **NEW SINCE LAST RUN**
-[View listing](https://www.homely.com.au/homes/9-tasman-place-wyndham-vale-vic-3024/13779501)
-**Score: 75/100 (+5 west-side bonus)** · $650,000–$680,000 (agent: “650m² APPROX.|$650k - $680k|RIVERBEND SCHOOL”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
-
-- Land: 650m² (need 400m²+)
-- Beds/baths/car: 4 / 2 / 2
-- Independent value estimate: Not available from this source
-- Overlay flags: Not available from this source
-
-**Score breakdown (points, not facts)** — land/size 30/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
-
-**Est. upfront cash needed**: $150,604 (deposit $133,000 + stamp duty $15,154 + LMI $0 + other costs $2,450)
-
----
 
 ## 44 Abercarn Avenue, Craigieburn VIC 3064
 [View listing](https://www.homely.com.au/homes/44-abercarn-avenue-craigieburn-vic-3064/13606861)
@@ -44,21 +29,6 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 **Score breakdown (points, not facts)** — land/size 5.6/30, value vs estimate 15.0/30, build condition 20/20, availability 20/20
 
 **Est. upfront cash needed**: $186,124 (deposit $147,550 + stamp duty $36,123 + LMI $0 + other costs $2,450)
-
----
-
-## 10 Generosa Grove, Tarneit VIC 3029
-[View listing](https://www.homely.com.au/homes/10-generosa-grove-tarneit-vic-3029/13778294)
-**Score: 61/100 (+5 west-side bonus)** · $670,047–$670,047 (agent: “Contact Agent”) · ✅ Available · 🆕 New build · ✅ fits criteria
-
-- Land: 448m² (need 400m²+)
-- Beds/baths/car: 5 / 3 / 2
-- Independent value estimate: Not available from this source
-- Overlay flags: Not available from this source
-
-**Score breakdown (points, not facts)** — land/size 5.8/30, value vs estimate 15.0/30, build condition 20/20, availability 20/20
-
-**Est. upfront cash needed**: $152,931 (deposit $134,009 + stamp duty $16,472 + LMI $0 + other costs $2,450)
 
 ---
 
@@ -107,22 +77,7 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## Lot 2413 Craycroft Road, Truganina VIC 3029
-[View listing](https://www.homely.com.au/homes/lot-2413-craycroft-road-truganina-vic-3029/13773097)
-**Score: 57/100 (+5 west-side bonus)** · $742,691–$742,691 (agent: “$742,691”) · ✅ Available · 🆕 New build · ✅ fits criteria
-
-- Land: 418m² (need 400m²+)
-- Beds/baths/car: 4 / 2 / 2
-- Independent value estimate: Not available from this source
-- Overlay flags: Not available from this source
-
-**Score breakdown (points, not facts)** — land/size 2.2/30, value vs estimate 15.0/30, build condition 20/20, availability 20/20
-
-**Est. upfront cash needed**: $188,689 (deposit $148,538 + stamp duty $37,700 + LMI $0 + other costs $2,450)
-
----
-
-## 2340 Pandini Drive, Truganina VIC 3029 🆕 **NEW SINCE LAST RUN**
+## 2340 Pandini Drive, Truganina VIC 3029
 [View listing](https://www.homely.com.au/homes/2340-pandini-drive-truganina-vic-3029/13780324)
 **Score: 55/100 (+5 west-side bonus)** · $743,843–$743,843 (agent: “$743,843”) · ✅ Available · 🆕 New build · ✅ fits criteria
 
@@ -137,7 +92,7 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## LOT 2246 Hunza Road, Truganina VIC 3029 🆕 **NEW SINCE LAST RUN**
+## LOT 2246 Hunza Road, Truganina VIC 3029
 [View listing](https://www.homely.com.au/homes/lot-2246-hunza-road-truganina-vic-3029/13775889)
 **Score: 55/100 (+5 west-side bonus)** · $719,156–$719,156 (agent: “$719,156”) · ✅ Available · 🆕 New build · ✅ fits criteria
 
@@ -152,7 +107,22 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## 27 Clearwater Rise Parade, Truganina VIC 3029 🆕 **NEW SINCE LAST RUN**
+## 5564 Launch Drive, Tarneit VIC 3029 🆕 **NEW SINCE LAST RUN**
+[View listing](https://www.homely.com.au/homes/5564-launch-drive-tarneit-vic-3029/13780821)
+**Score: 55/100 (+5 west-side bonus)** · $729,588–$729,588 (agent: “$729,588”) · ✅ Available · 🆕 New build · ✅ fits criteria
+
+- Land: 400m² (need 400m²+)
+- Beds/baths/car: 4 / 2 / 2
+- Independent value estimate: Not available from this source
+- Overlay flags: Not available from this source
+
+**Score breakdown (points, not facts)** — land/size 0/30, value vs estimate 15.0/30, build condition 20/20, availability 20/20
+
+**Est. upfront cash needed**: $181,927 (deposit $145,918 + stamp duty $33,559 + LMI $0 + other costs $2,450)
+
+---
+
+## 27 Clearwater Rise Parade, Truganina VIC 3029
 [View listing](https://www.homely.com.au/homes/27-clearwater-rise-parade-truganina-vic-3029/13778042)
 **Score: 51/100 (+5 west-side bonus)** · $640,000–$660,000 (agent: “$640,000 - $660,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
 
@@ -167,17 +137,47 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## 14 Trellis Grove, Rockbank VIC 3335
-[View listing](https://view.com.au/property/vic/rockbank-3335/14-trellis-grove-18247154/)
-**Score: 51/100 (+5 west-side bonus)** · $650,000–$700,000 (agent: “$650000 - $700000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+## 26 Laurence Way, Tarneit VIC 3029
+[View listing](https://www.homely.com.au/homes/26-laurence-way-tarneit-vic-3029/12579869)
+**Score: 48/100 (+5 west-side bonus)** · $599,000–$640,000 (agent: “$599,000 - $640,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
 
-- Land: 448m² (need 400m²+)
+- Land: 421m² (need 400m²+)
 - Beds/baths/car: 4 / 2 / 2
 - Independent value estimate: Not available from this source
 - Overlay flags: Not available from this source
 
-**Score breakdown (points, not facts)** — land/size 5.8/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
+**Score breakdown (points, not facts)** — land/size 2.5/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
-**Est. upfront cash needed**: $155,235 (deposit $135,000 + stamp duty $17,785 + LMI $0 + other costs $2,450)
+**Est. upfront cash needed**: $130,541 (deposit $123,900 + stamp duty $4,191 + LMI $0 + other costs $2,450)
+
+---
+
+## Lot 2413 Craycroft Road, Truganina VIC 3029
+[View listing](https://view.com.au/property/vic/truganina-3029/lot-2413-craycroft-road-18332804/)
+**Score: 47/100 (+5 west-side bonus)** · $742,691–$742,691 (agent: “$742,691”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+
+- Land: 418m² (need 400m²+)
+- Beds/baths/car: 4 / 2 / 2
+- Independent value estimate: Not available from this source
+- Overlay flags: Not available from this source
+
+**Score breakdown (points, not facts)** — land/size 2.2/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
+
+**Est. upfront cash needed**: $188,689 (deposit $148,538 + stamp duty $37,700 + LMI $0 + other costs $2,450)
+
+---
+
+## 99 Fuchsia Drive, Rockbank VIC 3335
+[View listing](https://www.homely.com.au/homes/99-fuchsia-drive-rockbank-vic-3335/13739162)
+**Score: 47/100 (+5 west-side bonus)** · $699,000–$759,000 (agent: “$699,000 - $759,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+
+- Land: 415m² (need 400m²+)
+- Beds/baths/car: 5 / 3 / 2
+- Independent value estimate: Not available from this source
+- Overlay flags: Not available from this source
+
+**Score breakdown (points, not facts)** — land/size 1.8/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
+
+**Est. upfront cash needed**: $181,627 (deposit $145,800 + stamp duty $33,377 + LMI $0 + other costs $2,450)
 
 ---
