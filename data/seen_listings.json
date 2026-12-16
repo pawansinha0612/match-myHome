@@ -181,7 +181,7 @@
   },
   "1 Orpheus Street, Point Cook VIC 3030": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   "1 Pandey Place, Rockbank VIC 3335": {
     "first_seen": "2026-10-26",
@@ -430,6 +430,10 @@
   "10 Aliso Street, Truganina VIC 3029": {
     "first_seen": "2026-10-30",
     "last_seen": "2026-10-31"
+  },
+  "10 Archie Drive, Bonnie Brook VIC 3335": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
   },
   "10 Bandler Parkway, Point Cook VIC 3030": {
     "first_seen": "2026-10-29",
@@ -2005,7 +2009,7 @@
   },
   "13 Silvan Terrace, Greenvale VIC 3059": {
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-16"
   },
   "13 Stannifer Street, Tarneit VIC 3029": {
     "first_seen": "2026-11-13",
@@ -2906,6 +2910,14 @@
   "16 Weyba Street, Truganina VIC 3029": {
     "first_seen": "2026-08-29",
     "last_seen": "2026-08-29"
+  },
+  "16 Whitlam Green, Point Cook VIC 3030": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  "16 Wright Circuit, Fraser Rise VIC 3336": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
   },
   "16 Yarrbat Avenue, Balwyn VIC 3103": {
     "first_seen": "2026-08-16",
@@ -5069,7 +5081,7 @@
   },
   "232 Veristic Drive, Greenvale VIC 3059": {
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-16"
   },
   "2324 Kalanka Avenue, Truganina VIC 3029": {
     "first_seen": "2026-08-23",
@@ -5582,6 +5594,10 @@
   "26 Sedgeman Street, Fraser Rise VIC 3336": {
     "first_seen": "2026-11-17",
     "last_seen": "2026-11-17"
+  },
+  "26 Sovereign Way, Hillside VIC 3037": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
   },
   "26 Spraypoint Drive, Point Cook VIC 3030": {
     "first_seen": "2026-11-07",
@@ -8031,6 +8047,10 @@
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16"
   },
+  "405 Silverling Drive, Bonnie Brook VIC 3335": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
   "40505 14 Wallaga Road, Truganina VIC 3029": {
     "first_seen": "2026-08-23",
     "last_seen": "2026-11-23"
@@ -9754,6 +9774,10 @@
   "6 Coral Court, Craigieburn VIC 3064": {
     "first_seen": "2026-10-31",
     "last_seen": "2026-11-05"
+  },
+  "6 Coronado Avenue, Craigieburn VIC 3064": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
   },
   "6 Coronet Street, Flemington VIC 3031": {
     "first_seen": "2026-08-16",
@@ -13155,8 +13179,16 @@
     "first_seen": "2026-08-16",
     "last_seen": "2026-12-16"
   },
+  "Lot 106 Tandao Road (titles q3 2027), Tarneit VIC 3029": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
   "Lot 107 Tandao Road, Tarneit VIC 3029": {
     "first_seen": "2026-12-14",
+    "last_seen": "2026-12-16"
+  },
+  "Lot 110 Tandao Road, Tarneit VIC 3029": {
+    "first_seen": "2026-12-16",
     "last_seen": "2026-12-16"
   },
   "Lot 110 Vicuna Street, Craigieburn VIC 3064": {
@@ -14075,6 +14107,10 @@
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16"
   },
+  "Lot 508 Sailors Street, Diggers Rest VIC 3427": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
   "Lot 50861 Mt Atkinson Estate (Titled), Truganina VIC 3029": {
     "first_seen": "2026-08-16",
     "last_seen": "2026-08-17"
@@ -14097,7 +14133,7 @@
   },
   "Lot 51440 Danube Road, Truganina VIC 3029": {
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   "Lot 51442 Danube Rd, Truganina VIC 3029": {
     "first_seen": "2026-12-11",
@@ -14105,7 +14141,7 @@
   },
   "Lot 51442 Danube Road, Truganina VIC 3029": {
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   "Lot 517 Rosehill, Rockbank VIC 3335": {
     "first_seen": "2026-11-02",
