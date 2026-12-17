@@ -1,9 +1,9 @@
-# Melbourne deal scan — 2026-12-17
+# Melbourne deal scan — 2026-12-18
 
 Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs assume a 20% deposit). Sources: homely.com.au + view.com.au, 8 suburbs scanned (preference for western suburbs, marked with a bonus below).
 
 ## 31 Rosina Drive, Melton VIC 3337
-[View listing](https://www.homely.com.au/homes/31-rosina-drive-melton-vic-3337/13784811)
+[View listing](https://view.com.au/property/vic/melton-3337/31-rosina-drive-18339789/)
 **Score: 75/100 (+5 west-side bonus)** · $589,000–$647,900 (agent: “$589,000 - $647,900”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
 
 - Land: 724m² (need 400m²+)
@@ -32,6 +32,21 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
+## 18 Spearfelt Street, Kurunjang VIC 3337 🆕 **NEW SINCE LAST RUN**
+[View listing](https://www.homely.com.au/homes/18-spearfelt-street-kurunjang-vic-3337/13791230)
+**Score: 71/100** · $635,000–$665,000 (agent: “$635,000 - $665,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+
+- Land: 613m² (need 400m²+)
+- Beds/baths/car: 4 / 2 / 2
+- Independent value estimate: Not available from this source
+- Overlay flags: Not available from this source
+
+**Score breakdown (points, not facts)** — land/size 25.6/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
+
+**Est. upfront cash needed**: $143,807 (deposit $130,000 + stamp duty $11,357 + LMI $0 + other costs $2,450)
+
+---
+
 ## LOT 2530 Yucamane Drive, Truganina VIC 3029
 [View listing](https://www.homely.com.au/homes/lot-2530-yucamane-drive-truganina-vic-3029/13775888)
 **Score: 59/100 (+5 west-side bonus)** · $706,752–$706,752 (agent: “$706,752”) · ✅ Available · 🆕 New build · ✅ fits criteria
@@ -47,22 +62,7 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## LOT 2523 Westdahl Street, Truganina VIC 3029
-[View listing](https://www.homely.com.au/homes/lot-2523-westdahl-street-truganina-vic-3029/13775890)
-**Score: 58/100 (+5 west-side bonus)** · $689,920–$689,920 (agent: “$689,920”) · ✅ Available · 🆕 New build · ✅ fits criteria
-
-- Land: 427m² (need 400m²+)
-- Beds/baths/car: 4 / 2 / 2
-- Independent value estimate: Not available from this source
-- Overlay flags: Not available from this source
-
-**Score breakdown (points, not facts)** — land/size 3.2/30, value vs estimate 15.0/30, build condition 20/20, availability 20/20
-
-**Est. upfront cash needed**: $162,294 (deposit $137,984 + stamp duty $21,860 + LMI $0 + other costs $2,450)
-
----
-
-## 149 Greens Road, Wyndham Vale VIC 3024 🆕 **NEW SINCE LAST RUN**
+## 149 Greens Road, Wyndham Vale VIC 3024
 [View listing](https://www.homely.com.au/homes/149-greens-road-wyndham-vale-vic-3024/13786651)
 **Score: 58/100 (+5 west-side bonus)** · $600,000–$660,000 (agent: “$600,000 - $660,000 | 4 Livings, 544sqm Land”) · 🔨 Auction scheduled · 🏗️ Build year unknown · ✅ fits criteria
 
@@ -124,7 +124,7 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ## 10 Archie Drive, Bonnie Brook VIC 3335
 [View listing](https://www.homely.com.au/homes/10-archie-drive-bonnie-brook-vic-3335/12368044)
-**Score: 58/100** · $696,701–$696,701 (agent: “Contact Agent”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+**Score: 58/100** · $696,310–$696,310 (agent: “Contact Agent”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
 
 - Land: 512m² (need 400m²+)
 - Beds/baths/car: 4 / 2 / 2
@@ -133,7 +133,7 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 **Score breakdown (points, not facts)** — land/size 13.4/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
-**Est. upfront cash needed**: $165,561 (deposit $139,340 + stamp duty $23,770 + LMI $0 + other costs $2,450)
+**Est. upfront cash needed**: $165,371 (deposit $139,262 + stamp duty $23,659 + LMI $0 + other costs $2,450)
 
 ---
 
