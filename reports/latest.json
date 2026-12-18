@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T23:27:18+00:00",
- "date": "2026-12-18",
+ "generated_at": "2026-12-18T23:28:07+00:00",
+ "date": "2026-12-19",
  "fetch_failed": false,
  "criteria": {
   "budget_min": 600000,
@@ -26,7 +26,7 @@
  },
  "listings": [
   {
-   "idx": 66,
+   "idx": 67,
    "address": "11 Denbigh Court, Keilor VIC 3036",
    "url": "https://www.homely.com.au/homes/11-denbigh-court-keilor-vic-3036/13170144",
    "score": 75,
@@ -523,15 +523,15 @@
    "is_new": false
   },
   {
-   "idx": 70,
+   "idx": 71,
    "address": "2 feathertop Drive, Wyndham Vale VIC 3024",
    "url": "https://www.homely.com.au/homes/2-feathertop-drive-wyndham-vale-vic-3024/13789463",
    "score": 71,
    "bonus": 5,
    "total": 76,
-   "price_low": 425000.0,
-   "price_high": 455000.0,
-   "price_display": "Private Sale | $425,000 - $455,000",
+   "price_low": 440000.0,
+   "price_high": 480000.0,
+   "price_display": "Private Sale | $440,000 - $480,000",
    "land": 615,
    "beds": 3,
    "baths": 1,
@@ -551,7 +551,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 90450,
+   "upfront": 94450,
    "fits": true,
    "lat": -37.8906288,
    "lon": 144.6244306,
@@ -560,8 +560,8 @@
     "homely"
    ],
    "suburb": "Wyndham Vale",
-   "price_mid": 440000.0,
-   "is_new": true
+   "price_mid": 460000.0,
+   "is_new": false
   },
   {
    "idx": 250,
@@ -687,7 +687,7 @@
    "is_new": false
   },
   {
-   "idx": 214,
+   "idx": 212,
    "address": "68 Yarcombe Cresent, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/68-yarcombe-cresent-18301517/",
    "score": 75,
@@ -728,7 +728,7 @@
    "is_new": false
   },
   {
-   "idx": 242,
+   "idx": 241,
    "address": "2 Queensferry Place, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/2-queensferry-place-18343522/",
    "score": 75,
@@ -766,90 +766,7 @@
    ],
    "suburb": "Greenvale",
    "price_mid": 4400000.0,
-   "is_new": true
-  },
-  {
-   "idx": 241,
-   "address": "13 Silvan Tce, Greenvale VIC 3059",
-   "url": "https://www.homely.com.au/homes/13-silvan-tce-greenvale-vic-3059/13741677",
-   "score": 73,
-   "bonus": 0,
-   "total": 73,
-   "price_low": 856849,
-   "price_high": 856849,
-   "price_display": "Private Sale !! Taking Offers !!",
-   "land": 637,
-   "beds": 5,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 28.4,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 220301,
-   "fits": false,
-   "lat": -37.6117376,
-   "lon": 144.9067978,
-   "listed_on": "2026-11-25",
-   "sources": [
-    "homely",
-    "view.com.au"
-   ],
-   "suburb": "Greenvale",
-   "price_mid": 856849.0,
    "is_new": false
-  },
-  {
-   "idx": 69,
-   "address": "18 Spearfelt Street, Kurunjang VIC 3337",
-   "url": "https://www.homely.com.au/homes/18-spearfelt-street-kurunjang-vic-3337/13791230",
-   "score": 71,
-   "bonus": 0,
-   "total": 71,
-   "price_low": 635000.0,
-   "price_high": 665000.0,
-   "price_display": "$635,000 - $665,000",
-   "land": 613,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 25.6,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 143807,
-   "fits": true,
-   "lat": -37.6556786,
-   "lon": 144.5900316,
-   "listed_on": null,
-   "sources": [
-    "homely"
-   ],
-   "suburb": "Kurunjang",
-   "price_mid": 650000.0,
-   "is_new": true
   },
   {
    "idx": 190,
@@ -894,14 +811,14 @@
    "is_new": false
   },
   {
-   "idx": 207,
+   "idx": 204,
    "address": "8 Mitford Crescent, Craigieburn VIC 3064",
-   "url": "https://view.com.au/property/vic/craigieburn-3064/8-mitford-crescent-18310488/",
+   "url": "https://www.homely.com.au/homes/8-mitford-crescent-craigieburn-vic-3064/13744241",
    "score": 71,
    "bonus": 0,
    "total": 71,
-   "price_low": 650000,
-   "price_high": 650000,
+   "price_low": 711890,
+   "price_high": 711890,
    "price_display": "Auction ( Unless Sold Prior)",
    "land": 646,
    "beds": 3,
@@ -922,17 +839,60 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 143807,
+   "upfront": 173012,
    "fits": true,
-   "lat": -37.605857,
-   "lon": 144.93772,
+   "lat": -37.6058581,
+   "lon": 144.9377066,
    "listed_on": "2026-11-26",
    "sources": [
+    "homely",
     "view.com.au"
    ],
    "suburb": "Craigieburn",
-   "price_mid": 650000.0,
+   "price_mid": 711890.0,
    "is_new": false
+  },
+  {
+   "idx": 218,
+   "address": "10 Inverness Mews, Greenvale VIC 3059",
+   "url": "https://www.homely.com.au/homes/10-inverness-mews-greenvale-vic-3059/13793336",
+   "score": 71,
+   "bonus": 0,
+   "total": 71,
+   "price_low": 2700000.0,
+   "price_high": 2900000.0,
+   "price_display": "$2,700,000 - $2,900,000",
+   "land": 2256,
+   "beds": 4,
+   "baths": 3,
+   "cars": 15,
+   "status": "Auction scheduled",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 30,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 16.0
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 724450,
+   "fits": false,
+   "lat": -37.6462074,
+   "lon": 144.8877262,
+   "listed_on": "2026-12-18",
+   "sources": [
+    "homely",
+    "view.com.au"
+   ],
+   "suburb": "Greenvale",
+   "price_mid": 2800000.0,
+   "is_new": true
   },
   {
    "idx": 257,
@@ -974,6 +934,47 @@
    ],
    "suburb": "Point Cook",
    "price_mid": 865000.0,
+   "is_new": false
+  },
+  {
+   "idx": 70,
+   "address": "18 Spearfelt Street, Kurunjang VIC 3337",
+   "url": "https://www.homely.com.au/homes/18-spearfelt-street-kurunjang-vic-3337/13791230",
+   "score": 70,
+   "bonus": 0,
+   "total": 70,
+   "price_low": 635000.0,
+   "price_high": 665000.0,
+   "price_display": "$635,000 - $665,000",
+   "land": 612,
+   "beds": 4,
+   "baths": 2,
+   "cars": 4,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 25.4,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 143807,
+   "fits": true,
+   "lat": -37.6556786,
+   "lon": 144.5900316,
+   "listed_on": null,
+   "sources": [
+    "homely"
+   ],
+   "suburb": "Kurunjang",
+   "price_mid": 650000.0,
    "is_new": false
   },
   {
@@ -1183,7 +1184,7 @@
    "is_new": false
   },
   {
-   "idx": 212,
+   "idx": 210,
    "address": "3 Bertrand Court, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/3-bertrand-court-18302828/",
    "score": 66,
@@ -1263,7 +1264,7 @@
    ],
    "suburb": "Williams Landing",
    "price_mid": 795000.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 265,
@@ -1392,7 +1393,7 @@
    "is_new": false
   },
   {
-   "idx": 79,
+   "idx": 80,
    "address": "149 Greens Road, Wyndham Vale VIC 3024",
    "url": "https://www.homely.com.au/homes/149-greens-road-wyndham-vale-vic-3024/13786651",
    "score": 58,
@@ -1517,7 +1518,7 @@
    "is_new": false
   },
   {
-   "idx": 204,
+   "idx": 203,
    "address": "32 Wattleglen Street, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/32-wattleglen-street-craigieburn-vic-3064/13744343",
    "score": 63,
@@ -1765,7 +1766,7 @@
    "is_new": false
   },
   {
-   "idx": 72,
+   "idx": 73,
    "address": "33 Mankina Circuit, Delahey VIC 3037",
    "url": "https://www.homely.com.au/homes/33-mankina-circuit-delahey-vic-3037/13788800",
    "score": 56,
@@ -1803,10 +1804,10 @@
    ],
    "suburb": "Delahey",
    "price_mid": 615000.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 77,
+   "idx": 78,
    "address": "93 Springlake Avenue, Caroline Springs VIC 3023",
    "url": "https://www.homely.com.au/homes/93-springlake-avenue-caroline-springs-vic-302/13787582",
    "score": 56,
@@ -2346,7 +2347,7 @@
    "is_new": false
   },
   {
-   "idx": 39,
+   "idx": 40,
    "address": "Lot 120 Socket Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/lot-120-socket-drive-rockbank-vic-3335/13776787",
    "score": 55,
@@ -2388,7 +2389,7 @@
    "is_new": false
   },
   {
-   "idx": 46,
+   "idx": 47,
    "address": "Lot 120 Atlas estate (Q1,27), Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/lot-120-atlas-estate-q127-rockbank-vic-3335/13707947",
    "score": 55,
@@ -2430,7 +2431,7 @@
    "is_new": false
   },
   {
-   "idx": 47,
+   "idx": 48,
    "address": "119 Socket Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/119-socket-drive-rockbank-vic-3335/13703365",
    "score": 55,
@@ -2472,7 +2473,7 @@
    "is_new": false
   },
   {
-   "idx": 48,
+   "idx": 49,
    "address": "123 Socket Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/123-socket-drive-rockbank-vic-3335/13703187",
    "score": 55,
@@ -2513,7 +2514,7 @@
    "is_new": false
   },
   {
-   "idx": 49,
+   "idx": 50,
    "address": "128 Socket Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/128-socket-drive-rockbank-vic-3335/13703137",
    "score": 55,
@@ -2545,17 +2546,16 @@
    "fits": false,
    "lat": -37.6930201,
    "lon": 144.6671051,
-   "listed_on": "2026-11-03",
+   "listed_on": null,
    "sources": [
-    "homely",
-    "view.com.au"
+    "homely"
    ],
    "suburb": "Rockbank",
    "price_mid": 668870.0,
    "is_new": false
   },
   {
-   "idx": 73,
+   "idx": 74,
    "address": "Lot 4 Placid Way, Wyndham Vale VIC 3024",
    "url": "https://www.homely.com.au/homes/lot-4-placid-way-wyndham-vale-vic-3024/13788708",
    "score": 55,
@@ -2593,7 +2593,7 @@
    ],
    "suburb": "Wyndham Vale",
    "price_mid": 559880.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 137,
@@ -2635,7 +2635,7 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 550460.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 138,
@@ -2677,7 +2677,7 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 541460.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 139,
@@ -2718,7 +2718,7 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 550460.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 140,
@@ -2759,7 +2759,7 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 585000.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 141,
@@ -2800,7 +2800,7 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 541460.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 145,
@@ -2932,8 +2932,8 @@
    "score": 55,
    "bonus": 5,
    "total": 60,
-   "price_low": 670572,
-   "price_high": 670572,
+   "price_low": 670441,
+   "price_high": 670441,
    "price_display": "EAST FACING/NEW HOME/10K FHOG",
    "land": 346,
    "beds": 4,
@@ -2954,7 +2954,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 153174,
+   "upfront": 153114,
    "fits": false,
    "lat": -37.849406,
    "lon": 144.6247334,
@@ -2964,7 +2964,7 @@
     "view.com.au"
    ],
    "suburb": "Tarneit",
-   "price_mid": 670572.0,
+   "price_mid": 670441.0,
    "is_new": false
   },
   {
@@ -3418,7 +3418,7 @@
    ],
    "suburb": "Truganina",
    "price_mid": 710000.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 105,
@@ -3589,14 +3589,14 @@
    "is_new": false
   },
   {
-   "idx": 76,
+   "idx": 77,
    "address": "10 Archie Drive, Bonnie Brook VIC 3335",
    "url": "https://www.homely.com.au/homes/10-archie-drive-bonnie-brook-vic-3335/12368044",
    "score": 58,
    "bonus": 0,
    "total": 58,
-   "price_low": 696310,
-   "price_high": 696310,
+   "price_low": 696701,
+   "price_high": 696701,
    "price_display": "Contact Agent",
    "land": 512,
    "beds": 4,
@@ -3617,7 +3617,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 165371,
+   "upfront": 165561,
    "fits": true,
    "lat": -37.7130072,
    "lon": 144.6815289,
@@ -3627,7 +3627,7 @@
     "view.com.au"
    ],
    "suburb": "Bonnie Brook",
-   "price_mid": 696310.0,
+   "price_mid": 696701.0,
    "is_new": false
   },
   {
@@ -3919,7 +3919,7 @@
    "is_new": false
   },
   {
-   "idx": 64,
+   "idx": 65,
    "address": "14 Carnation Drive, Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/14-carnation-drive-18266731/",
    "score": 51,
@@ -4207,7 +4207,7 @@
    "is_new": false
   },
   {
-   "idx": 271,
+   "idx": 270,
    "address": "14 Everly Way, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/14-everly-way-18320215/",
    "score": 51,
@@ -4371,7 +4371,7 @@
    "is_new": false
   },
   {
-   "idx": 78,
+   "idx": 79,
    "address": "12 Oliveleaf Walk -, Diggers Rest VIC 3427",
    "url": "https://www.homely.com.au/homes/12-oliveleaf-walk---diggers-rest-vic-3427/13787302",
    "score": 55,
@@ -5163,7 +5163,7 @@
    "is_new": false
   },
   {
-   "idx": 243,
+   "idx": 242,
    "address": "4 Sonia Crescent, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/4-sonia-crescent-18316175/",
    "score": 54,
@@ -5245,7 +5245,7 @@
    "is_new": false
   },
   {
-   "idx": 75,
+   "idx": 76,
    "address": "23 Yellow Gum Road, Delahey VIC 3037",
    "url": "https://www.homely.com.au/homes/23-yellow-gum-road-delahey-vic-3037/13787695",
    "score": 48,
@@ -5450,7 +5450,7 @@
    "is_new": false
   },
   {
-   "idx": 43,
+   "idx": 44,
    "address": "99 Fuchsia Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/99-fuchsia-drive-rockbank-vic-3335/13739162",
    "score": 47,
@@ -5615,7 +5615,7 @@
    "is_new": false
   },
   {
-   "idx": 71,
+   "idx": 72,
    "address": "11 Stevo Way, Fraser Rise VIC 3336",
    "url": "https://www.homely.com.au/homes/11-stevo-way-fraser-rise-vic-3336/13789239",
    "score": 51,
@@ -5654,7 +5654,7 @@
    ],
    "suburb": "Fraser Rise",
    "price_mid": 815000.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 112,
@@ -5783,48 +5783,7 @@
    "is_new": false
   },
   {
-   "idx": 201,
-   "address": "50 Kinglake Crescent, Craigieburn VIC 3064",
-   "url": "https://www.homely.com.au/homes/50-kinglake-crescent-craigieburn-vic-3064/13748614",
-   "score": 51,
-   "bonus": 0,
-   "total": 51,
-   "price_low": 749000.0,
-   "price_high": 789000.0,
-   "price_display": "$749,000-$789,000",
-   "land": 448,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 5.8,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 197460,
-   "fits": false,
-   "lat": -37.5849052,
-   "lon": 144.9126148,
-   "listed_on": null,
-   "sources": [
-    "homely"
-   ],
-   "suburb": "Craigieburn",
-   "price_mid": 769000.0,
-   "is_new": false
-  },
-  {
-   "idx": 208,
+   "idx": 207,
    "address": "3  Coulee Street, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/3-coulee-street-18310436/",
    "score": 51,
@@ -5865,7 +5824,7 @@
    "is_new": false
   },
   {
-   "idx": 211,
+   "idx": 209,
    "address": "23 Geyser Street, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/23-geyser-street-18307084/",
    "score": 51,
@@ -5912,8 +5871,8 @@
    "score": 45,
    "bonus": 5,
    "total": 50,
-   "price_low": 678255,
-   "price_high": 678255,
+   "price_low": 677504,
+   "price_high": 677504,
    "price_display": "Contact Agent",
    "land": 377,
    "beds": null,
@@ -5934,7 +5893,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 156760,
+   "upfront": 156407,
    "fits": false,
    "lat": -37.8248334,
    "lon": 144.7486991,
@@ -5943,7 +5902,7 @@
     "homely"
    ],
    "suburb": "Truganina",
-   "price_mid": 678255.0,
+   "price_mid": 677504.0,
    "is_new": false
   },
   {
@@ -5955,7 +5914,7 @@
    "total": 50,
    "price_low": 889999.0,
    "price_high": 949999.0,
-   "price_display": "$889999 - $949999",
+   "price_display": "$889,999 - $949,999",
    "land": null,
    "beds": 5,
    "baths": 3,
@@ -5986,7 +5945,7 @@
    ],
    "suburb": "Truganina",
    "price_mid": 919999.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 3,
@@ -6028,7 +5987,7 @@
    ],
    "suburb": "Truganina",
    "price_mid": null,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 4,
@@ -6119,8 +6078,8 @@
    "score": 45,
    "bonus": 5,
    "total": 50,
-   "price_low": 678255,
-   "price_high": 678255,
+   "price_low": 677504,
+   "price_high": 677504,
    "price_display": "Contact Agent",
    "land": 350,
    "beds": 4,
@@ -6141,7 +6100,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 156760,
+   "upfront": 156407,
    "fits": false,
    "lat": -37.8435694,
    "lon": 144.7426182,
@@ -6150,7 +6109,7 @@
     "homely"
    ],
    "suburb": "Truganina",
-   "price_mid": 678255.0,
+   "price_mid": 677504.0,
    "is_new": false
   },
   {
@@ -6160,8 +6119,8 @@
    "score": 45,
    "bonus": 5,
    "total": 50,
-   "price_low": 678255,
-   "price_high": 678255,
+   "price_low": 677504,
+   "price_high": 677504,
    "price_display": "B. NEW/2MASTER BEDS/3BATHS",
    "land": null,
    "beds": 4,
@@ -6182,7 +6141,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 156760,
+   "upfront": 156407,
    "fits": false,
    "lat": -37.7527762,
    "lon": 144.6734804,
@@ -6191,7 +6150,7 @@
     "homely"
    ],
    "suburb": "Truganina",
-   "price_mid": 678255.0,
+   "price_mid": 677504.0,
    "is_new": false
   },
   {
@@ -6201,8 +6160,8 @@
    "score": 45,
    "bonus": 5,
    "total": 50,
-   "price_low": 678255,
-   "price_high": 678255,
+   "price_low": 677504,
+   "price_high": 677504,
    "price_display": "Contact Ajay on 0422 968 698!",
    "land": 168,
    "beds": 3,
@@ -6223,7 +6182,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 156760,
+   "upfront": 156407,
    "fits": false,
    "lat": -37.8216359,
    "lon": 144.717318,
@@ -6233,7 +6192,7 @@
     "view.com.au"
    ],
    "suburb": "Truganina",
-   "price_mid": 678255.0,
+   "price_mid": 677504.0,
    "is_new": false
   },
   {
@@ -6525,13 +6484,55 @@
   },
   {
    "idx": 37,
+   "address": "5 Distinctive Drive, Rockbank VIC 3335",
+   "url": "https://www.homely.com.au/homes/5-distinctive-drive-rockbank-vic-3335/13793415",
+   "score": 45,
+   "bonus": 5,
+   "total": 50,
+   "price_low": 690000.0,
+   "price_high": 730000.0,
+   "price_display": "$690,000-$730,000",
+   "land": 400,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 172075,
+   "fits": true,
+   "lat": -37.7373865,
+   "lon": 144.6635513,
+   "listed_on": "2026-12-18",
+   "sources": [
+    "homely",
+    "view.com.au"
+   ],
+   "suburb": "Rockbank",
+   "price_mid": 710000.0,
+   "is_new": true
+  },
+  {
+   "idx": 38,
    "address": "40 Plymouth Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/40-plymouth-drive-rockbank-vic-3335/13789278",
    "score": 45,
    "bonus": 5,
    "total": 50,
-   "price_low": 631307,
-   "price_high": 631307,
+   "price_low": 632532,
+   "price_high": 632532,
    "price_display": "Contact Vish - 0449 919 191!",
    "land": 376,
    "beds": 4,
@@ -6552,7 +6553,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 135588,
+   "upfront": 136118,
    "fits": false,
    "lat": -37.7234228,
    "lon": 144.6398892,
@@ -6561,18 +6562,18 @@
     "homely"
    ],
    "suburb": "Rockbank",
-   "price_mid": 631307.0,
-   "is_new": true
+   "price_mid": 632532.0,
+   "is_new": false
   },
   {
-   "idx": 38,
+   "idx": 39,
    "address": "27 Noyce Way, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/27-noyce-way-rockbank-vic-3335/13788950",
    "score": 45,
    "bonus": 5,
    "total": 50,
-   "price_low": 631307,
-   "price_high": 631307,
+   "price_low": 632532,
+   "price_high": 632532,
    "price_display": "Contact Komal",
    "land": 400,
    "beds": 4,
@@ -6593,7 +6594,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 135588,
+   "upfront": 136118,
    "fits": true,
    "lat": -37.736,
    "lon": 144.6629418,
@@ -6603,11 +6604,11 @@
     "view.com.au"
    ],
    "suburb": "Rockbank",
-   "price_mid": 631307.0,
-   "is_new": true
+   "price_mid": 632532.0,
+   "is_new": false
   },
   {
-   "idx": 40,
+   "idx": 41,
    "address": "13 Kallis Way, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/13-kallis-way-rockbank-vic-3335/13775003",
    "score": 45,
@@ -6649,7 +6650,7 @@
    "is_new": false
   },
   {
-   "idx": 41,
+   "idx": 42,
    "address": "6 Coolalee Street, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/6-coolalee-street-rockbank-vic-3335/13764509",
    "score": 45,
@@ -6691,7 +6692,7 @@
    "is_new": false
   },
   {
-   "idx": 42,
+   "idx": 43,
    "address": "5 Posy Street, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/5-posy-street-rockbank-vic-3335/13743277",
    "score": 45,
@@ -6733,7 +6734,7 @@
    "is_new": false
   },
   {
-   "idx": 44,
+   "idx": 45,
    "address": "12 Sobers Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/12-sobers-drive-rockbank-vic-3335/13735055",
    "score": 45,
@@ -6774,7 +6775,7 @@
    "is_new": false
   },
   {
-   "idx": 45,
+   "idx": 46,
    "address": "20 Wildacre Way, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/20-wildacre-way-rockbank-vic-3335/13727800",
    "score": 45,
@@ -6813,48 +6814,6 @@
    ],
    "suburb": "Rockbank",
    "price_mid": 637500.0,
-   "is_new": false
-  },
-  {
-   "idx": 50,
-   "address": "84 Bluebottle Parade, Rockbank VIC 3335",
-   "url": "https://www.homely.com.au/homes/84-bluebottle-parade-rockbank-vic-3335/13692715",
-   "score": 45,
-   "bonus": 5,
-   "total": 50,
-   "price_low": 500000.0,
-   "price_high": 550000.0,
-   "price_display": "$500,000 - $550,000",
-   "land": null,
-   "beds": 3,
-   "baths": 2,
-   "cars": 1,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 107450,
-   "fits": false,
-   "lat": -37.7427095,
-   "lon": 144.6428703,
-   "listed_on": "2026-11-12",
-   "sources": [
-    "homely",
-    "view.com.au"
-   ],
-   "suburb": "Rockbank",
-   "price_mid": 525000.0,
    "is_new": false
   },
   {
@@ -7391,7 +7350,48 @@
    "is_new": false
   },
   {
-   "idx": 65,
+   "idx": 64,
+   "address": "84 Bluebottle Parade, Rockbank VIC 3335",
+   "url": "https://view.com.au/property/vic/rockbank-3335/84-bluebottle-parade-18281459/",
+   "score": 45,
+   "bonus": 5,
+   "total": 50,
+   "price_low": 500000.0,
+   "price_high": 550000.0,
+   "price_display": "$500,000 - $550,000",
+   "land": null,
+   "beds": 3,
+   "baths": 2,
+   "cars": 1,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 107450,
+   "fits": false,
+   "lat": -37.742732,
+   "lon": 144.642872,
+   "listed_on": "2026-11-12",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Rockbank",
+   "price_mid": 525000.0,
+   "is_new": false
+  },
+  {
+   "idx": 66,
    "address": "Lot 266 Collette Circuit, Plumpton VIC 3335",
    "url": "https://www.homely.com.au/homes/lot-266-collette-circuit-plumpton-vic-3335/11865904",
    "score": 45,
@@ -7433,7 +7433,7 @@
    "is_new": false
   },
   {
-   "idx": 67,
+   "idx": 68,
    "address": "8 Fragrance Terrace, Manor Lakes VIC 3024",
    "url": "https://www.homely.com.au/homes/8-fragrance-terrace-manor-lakes-vic-3024/12667779",
    "score": 45,
@@ -7474,7 +7474,7 @@
    "is_new": false
   },
   {
-   "idx": 68,
+   "idx": 69,
    "address": "15 Vessey Walk, Wyndham Vale VIC 3024",
    "url": "https://www.homely.com.au/homes/15-vessey-walk-wyndham-vale-vic-3024/12646086",
    "score": 45,
@@ -7515,14 +7515,14 @@
    "is_new": false
   },
   {
-   "idx": 74,
+   "idx": 75,
    "address": "23 Calico Court, Wyndham Vale VIC 3024",
    "url": "https://www.homely.com.au/homes/23-calico-court-wyndham-vale-vic-3024/12985137",
    "score": 45,
    "bonus": 5,
    "total": 50,
-   "price_low": 624158,
-   "price_high": 624158,
+   "price_low": 621486,
+   "price_high": 621486,
    "price_display": "CONTACT AGENTS",
    "land": null,
    "beds": 4,
@@ -7543,7 +7543,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 132519,
+   "upfront": 131382,
    "fits": false,
    "lat": -37.8669875,
    "lon": 144.616388,
@@ -7552,7 +7552,7 @@
     "homely"
    ],
    "suburb": "Wyndham Vale",
-   "price_mid": 624158.0,
+   "price_mid": 621486.0,
    "is_new": false
   },
   {
@@ -8588,7 +8588,7 @@
    ],
    "suburb": "Williams Landing",
    "price_mid": 850000.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 130,
@@ -9534,7 +9534,7 @@
    "is_new": false
   },
   {
-   "idx": 244,
+   "idx": 243,
    "address": "50 Bologna Crescent, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/50-bologna-crescent-18310202/",
    "score": 50,
@@ -9573,6 +9573,47 @@
    "suburb": "Greenvale",
    "price_mid": 920000.0,
    "is_new": false
+  },
+  {
+   "idx": 244,
+   "address": "11 Livingstone Square, Point Cook VIC 3030",
+   "url": "https://www.homely.com.au/homes/11-livingstone-square-point-cook-vic-3030/13792201",
+   "score": 45,
+   "bonus": 5,
+   "total": 50,
+   "price_low": 695000.0,
+   "price_high": 745000.0,
+   "price_display": "$695,000-$745,000",
+   "land": 360,
+   "beds": 3,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 177066,
+   "fits": false,
+   "lat": -37.8902157,
+   "lon": 144.7470024,
+   "listed_on": null,
+   "sources": [
+    "homely"
+   ],
+   "suburb": "Point Cook",
+   "price_mid": 720000.0,
+   "is_new": true
   },
   {
    "idx": 246,
@@ -9989,48 +10030,6 @@
   },
   {
    "idx": 269,
-   "address": "12 Saltmarsh Crescent, Point Cook VIC 3030",
-   "url": "https://www.homely.com.au/homes/12-saltmarsh-crescent-point-cook-vic-3030/13750742",
-   "score": 45,
-   "bonus": 5,
-   "total": 50,
-   "price_low": 735000.0,
-   "price_high": 775000.0,
-   "price_display": "$735,000 - $775,000",
-   "land": null,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 193820,
-   "fits": false,
-   "lat": -37.9043134,
-   "lon": 144.7170616,
-   "listed_on": "2026-11-30",
-   "sources": [
-    "homely",
-    "view.com.au"
-   ],
-   "suburb": "Point Cook",
-   "price_mid": 755000.0,
-   "is_new": false
-  },
-  {
-   "idx": 270,
    "address": "28 Scenic Drive, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/28-scenic-drive-18338685/",
    "score": 45,
@@ -10068,6 +10067,47 @@
    ],
    "suburb": "Point Cook",
    "price_mid": 805000.0,
+   "is_new": false
+  },
+  {
+   "idx": 271,
+   "address": "12 Saltmarsh Crescent, Point Cook VIC 3030",
+   "url": "https://view.com.au/property/vic/point-cook-3030/12-saltmarsh-crescent-18314680/",
+   "score": 45,
+   "bonus": 5,
+   "total": 50,
+   "price_low": 735000.0,
+   "price_high": 775000.0,
+   "price_display": "$735,000 - $775,000",
+   "land": null,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 193820,
+   "fits": false,
+   "lat": -37.904366,
+   "lon": 144.716915,
+   "listed_on": "2026-11-30",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Point Cook",
+   "price_mid": 755000.0,
    "is_new": false
   },
   {
@@ -10315,47 +10355,6 @@
    ],
    "suburb": "Greenvale",
    "price_mid": 950000.0,
-   "is_new": false
-  },
-  {
-   "idx": 80,
-   "address": "18 Potala Avenue, Bonnie Brook VIC 3335",
-   "url": "https://www.homely.com.au/homes/18-potala-avenue-bonnie-brook-vic-3335/13003088",
-   "score": 45,
-   "bonus": 0,
-   "total": 45,
-   "price_low": 795000.0,
-   "price_high": 8745000.0,
-   "price_display": "$795,000 - $874,5000",
-   "land": 400,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 1246500,
-   "fits": false,
-   "lat": -37.7103718,
-   "lon": 144.6893078,
-   "listed_on": null,
-   "sources": [
-    "homely"
-   ],
-   "suburb": "Bonnie Brook",
-   "price_mid": 4770000.0,
    "is_new": false
   },
   {
@@ -10736,8 +10735,8 @@
    "score": 45,
    "bonus": 0,
    "total": 45,
-   "price_low": 711220,
-   "price_high": 711220,
+   "price_low": 711890,
+   "price_high": 711890,
    "price_display": "Space, Comfort & Versatile Living",
    "land": null,
    "beds": 4,
@@ -10758,7 +10757,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 172679,
+   "upfront": 173012,
    "fits": false,
    "lat": -37.5758802,
    "lon": 144.8946207,
@@ -10768,7 +10767,7 @@
     "view.com.au"
    ],
    "suburb": "Craigieburn",
-   "price_mid": 711220.0,
+   "price_mid": 711890.0,
    "is_new": false
   },
   {
@@ -10901,8 +10900,8 @@
    "score": 45,
    "bonus": 0,
    "total": 45,
-   "price_low": 711220,
-   "price_high": 711220,
+   "price_low": 711890,
+   "price_high": 711890,
    "price_display": "WALKING DISTANCE TO SENOL MALL",
    "land": null,
    "beds": 4,
@@ -10923,7 +10922,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 172679,
+   "upfront": 173012,
    "fits": false,
    "lat": -37.5828445,
    "lon": 144.8956381,
@@ -10933,7 +10932,7 @@
     "view.com.au"
    ],
    "suburb": "Craigieburn",
-   "price_mid": 711220.0,
+   "price_mid": 711890.0,
    "is_new": false
   },
   {
@@ -11061,7 +11060,7 @@
    "is_new": false
   },
   {
-   "idx": 210,
+   "idx": 208,
    "address": "82 Hamilton Hume Parade, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/82-hamilton-hume-parade-18309690/",
    "score": 45,
@@ -11102,7 +11101,7 @@
    "is_new": false
   },
   {
-   "idx": 213,
+   "idx": 211,
    "address": "67 Mareeba Way, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/67-mareeba-way-18302248/",
    "score": 45,
@@ -11143,7 +11142,7 @@
    "is_new": false
   },
   {
-   "idx": 216,
+   "idx": 214,
    "address": "Lot 251 Gallantry Avenue, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/lot-251-gallantry-avenue-18300429/",
    "score": 45,
@@ -11184,7 +11183,7 @@
    "is_new": false
   },
   {
-   "idx": 217,
+   "idx": 215,
    "address": "Lot 252 Gallantry Avenue, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/lot-252-gallantry-avenue-18300389/",
    "score": 45,
@@ -11225,7 +11224,48 @@
    "is_new": false
   },
   {
-   "idx": 218,
+   "idx": 216,
+   "address": "Lot 249 Gallantry Avenue, Craigieburn VIC 3064",
+   "url": "https://view.com.au/property/vic/craigieburn-3064/lot-249-gallantry-avenue-18300388/",
+   "score": 45,
+   "bonus": 0,
+   "total": 45,
+   "price_low": 814798.0,
+   "price_high": 814798.0,
+   "price_display": "$814,798",
+   "land": 375,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 209367,
+   "fits": false,
+   "lat": -37.594508,
+   "lon": 144.889854,
+   "listed_on": "2026-11-21",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Craigieburn",
+   "price_mid": 814798.0,
+   "is_new": false
+  },
+  {
+   "idx": 217,
    "address": "13 Norcal Court, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/13-norcal-court-greenvale-vic-3059/12124191",
    "score": 45,
@@ -11475,7 +11515,7 @@
    "is_new": false
   },
   {
-   "idx": 202,
+   "idx": 201,
    "address": "8 Woodlea Crescent, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/8-woodlea-crescent-craigieburn-vic-3064/13748301",
    "score": 41,
@@ -11516,15 +11556,15 @@
    "is_new": false
   },
   {
-   "idx": 203,
+   "idx": 202,
    "address": "57 Moor Park Drive, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/57-moor-park-drive-craigieburn-vic-3064/13744890",
    "score": 41,
    "bonus": 0,
    "total": 41,
-   "price_low": 685000.0,
-   "price_high": 685000.0,
-   "price_display": "Reserve - $685,000",
+   "price_low": 711890,
+   "price_high": 711890,
+   "price_display": "AUCTION ON HOLD",
    "land": 353,
    "beds": 3,
    "baths": 2,
@@ -11544,7 +11584,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 159946,
+   "upfront": 173012,
    "fits": false,
    "lat": -37.5746223,
    "lon": 144.9057243,
@@ -11554,52 +11594,11 @@
     "view.com.au"
    ],
    "suburb": "Craigieburn",
-   "price_mid": 685000.0,
+   "price_mid": 711890.0,
    "is_new": false
   },
   {
-   "idx": 209,
-   "address": "11 Erindale Place, Craigieburn VIC 3064",
-   "url": "https://view.com.au/property/vic/craigieburn-3064/11-erindale-place-18310214/",
-   "score": 41,
-   "bonus": 0,
-   "total": 41,
-   "price_low": 619000.0,
-   "price_high": 619000.0,
-   "price_display": "RESERVE PRICE $619,000",
-   "land": 399,
-   "beds": 3,
-   "baths": 2,
-   "cars": 2,
-   "status": "Auction scheduled",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 16.0
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 130330,
-   "fits": false,
-   "lat": -37.608859,
-   "lon": 144.914655,
-   "listed_on": "2026-11-26",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Craigieburn",
-   "price_mid": 619000.0,
-   "is_new": false
-  },
-  {
-   "idx": 215,
+   "idx": 213,
    "address": "485 Grand Boulevard, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/485-grand-boulevard-18301059/",
    "score": 41,
