@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T23:28:07+00:00",
- "date": "2026-12-19",
+ "generated_at": "2026-12-19T22:52:35+00:00",
+ "date": "2026-12-20",
  "fetch_failed": false,
  "criteria": {
   "budget_min": 600000,
@@ -191,7 +191,7 @@
    "is_new": false
   },
   {
-   "idx": 256,
+   "idx": 255,
    "address": "5 Buckmaster Grange, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/5-buckmaster-grange-point-cook-vic-3030/13770135",
    "score": 75,
@@ -233,7 +233,7 @@
    "is_new": false
   },
   {
-   "idx": 267,
+   "idx": 266,
    "address": "5 Glastonbury Circuit, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/5-glastonbury-circuit-point-cook-vic-3030/13752082",
    "score": 75,
@@ -275,7 +275,7 @@
    "is_new": false
   },
   {
-   "idx": 268,
+   "idx": 267,
    "address": "16 Seaview Point, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/16-seaview-point-point-cook-vic-3030/13750988",
    "score": 75,
@@ -317,7 +317,7 @@
    "is_new": false
   },
   {
-   "idx": 279,
+   "idx": 278,
    "address": "8 Spinnaker Rise, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/8-spinnaker-rise-18309126/",
    "score": 75,
@@ -399,7 +399,7 @@
    "is_new": false
   },
   {
-   "idx": 248,
+   "idx": 247,
    "address": "40 Willowgreen Way, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/40-willowgreen-way-point-cook-vic-3030/13777859",
    "score": 74,
@@ -441,7 +441,7 @@
    "is_new": false
   },
   {
-   "idx": 249,
+   "idx": 248,
    "address": "4 Cooinda Way, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/4-cooinda-way-point-cook-vic-3030/13776826",
    "score": 74,
@@ -564,7 +564,7 @@
    "is_new": false
   },
   {
-   "idx": 250,
+   "idx": 249,
    "address": "33 Yuruga Boulevard, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/33-yuruga-boulevard-point-cook-vic-3030/13775572",
    "score": 71,
@@ -646,7 +646,7 @@
    "is_new": false
   },
   {
-   "idx": 187,
+   "idx": 186,
    "address": "44 Abercarn Avenue, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/44-abercarn-avenue-craigieburn-vic-3064/13606861",
    "score": 75,
@@ -687,7 +687,49 @@
    "is_new": false
   },
   {
-   "idx": 212,
+   "idx": 189,
+   "address": "16 Enfield Place, Craigieburn VIC 3064",
+   "url": "https://www.homely.com.au/homes/16-enfield-place-craigieburn-vic-3064/13765380",
+   "score": 75,
+   "bonus": 0,
+   "total": 75,
+   "price_low": 601000.0,
+   "price_high": 601000.0,
+   "price_display": "RESERVE PRICE $601,000",
+   "land": 646,
+   "beds": 3,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 29.5,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 122858,
+   "fits": true,
+   "lat": -37.5987302,
+   "lon": 144.9283741,
+   "listed_on": "2026-12-04",
+   "sources": [
+    "homely",
+    "view.com.au"
+   ],
+   "suburb": "Craigieburn",
+   "price_mid": 601000.0,
+   "is_new": false
+  },
+  {
+   "idx": 211,
    "address": "68 Yarcombe Cresent, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/68-yarcombe-cresent-18301517/",
    "score": 75,
@@ -726,6 +768,48 @@
    "suburb": "Craigieburn",
    "price_mid": 720000.0,
    "is_new": false
+  },
+  {
+   "idx": 217,
+   "address": "30 Arkley Drive, Greenvale VIC 3059",
+   "url": "https://www.homely.com.au/homes/30-arkley-drive-greenvale-vic-3059/13793604",
+   "score": 75,
+   "bonus": 0,
+   "total": 75,
+   "price_low": 940000.0,
+   "price_high": 995000.0,
+   "price_display": "$940,000 - $995,000",
+   "land": 924,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 30,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 249162,
+   "fits": false,
+   "lat": -37.6505811,
+   "lon": 144.9022391,
+   "listed_on": "2026-12-19",
+   "sources": [
+    "homely",
+    "view.com.au"
+   ],
+   "suburb": "Greenvale",
+   "price_mid": 967500.0,
+   "is_new": true
   },
   {
    "idx": 241,
@@ -769,49 +853,7 @@
    "is_new": false
   },
   {
-   "idx": 190,
-   "address": "16 Enfield Place, Craigieburn VIC 3064",
-   "url": "https://www.homely.com.au/homes/16-enfield-place-craigieburn-vic-3064/13765380",
-   "score": 71,
-   "bonus": 0,
-   "total": 71,
-   "price_low": 601000.0,
-   "price_high": 601000.0,
-   "price_display": "RESERVE PRICE $601,000",
-   "land": 646,
-   "beds": 3,
-   "baths": 2,
-   "cars": 2,
-   "status": "Auction scheduled",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 29.5,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 16.0
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 122858,
-   "fits": true,
-   "lat": -37.5987302,
-   "lon": 144.9283741,
-   "listed_on": "2026-12-04",
-   "sources": [
-    "homely",
-    "view.com.au"
-   ],
-   "suburb": "Craigieburn",
-   "price_mid": 601000.0,
-   "is_new": false
-  },
-  {
-   "idx": 204,
+   "idx": 203,
    "address": "8 Mitford Crescent, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/8-mitford-crescent-craigieburn-vic-3064/13744241",
    "score": 71,
@@ -892,10 +934,10 @@
    ],
    "suburb": "Greenvale",
    "price_mid": 2800000.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 257,
+   "idx": 256,
    "address": "8 Beaurepaire Drive, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/8-beaurepaire-drive-point-cook-vic-3030/13768622",
    "score": 66,
@@ -978,7 +1020,7 @@
    "is_new": false
   },
   {
-   "idx": 252,
+   "idx": 251,
    "address": "41 Bensonhurst Parade, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/41-bensonhurst-parade-point-cook-vic-3030/13772721",
    "score": 65,
@@ -1019,7 +1061,7 @@
    "is_new": false
   },
   {
-   "idx": 144,
+   "idx": 145,
    "address": "56 Holstein Crescent, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/56-holstein-crescent-tarneit-vic-3029/13786710",
    "score": 64,
@@ -1057,6 +1099,48 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 885000.0,
+   "is_new": false
+  },
+  {
+   "idx": 195,
+   "address": "8 Fairfield Glade, Craigieburn VIC 3064",
+   "url": "https://www.homely.com.au/homes/8-fairfield-glade-craigieburn-vic-3064/13757596",
+   "score": 68,
+   "bonus": 0,
+   "total": 68,
+   "price_low": 790000.0,
+   "price_high": 790000.0,
+   "price_display": "RESERVE - $790,000",
+   "land": 592,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 23.0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 202920,
+   "fits": false,
+   "lat": -37.5858236,
+   "lon": 144.9301291,
+   "listed_on": "2026-12-01",
+   "sources": [
+    "homely",
+    "view.com.au"
+   ],
+   "suburb": "Craigieburn",
+   "price_mid": 790000.0,
    "is_new": false
   },
   {
@@ -1102,7 +1186,7 @@
    "is_new": false
   },
   {
-   "idx": 155,
+   "idx": 156,
    "address": "5707 Dilly Drive, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/5707-dilly-drive-tarneit-vic-3029/13781177",
    "score": 61,
@@ -1143,7 +1227,7 @@
    "is_new": false
   },
   {
-   "idx": 157,
+   "idx": 158,
    "address": "5562 Launch Drive, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/5562-launch-drive-tarneit-vic-3029/13781172",
    "score": 61,
@@ -1184,7 +1268,7 @@
    "is_new": false
   },
   {
-   "idx": 210,
+   "idx": 209,
    "address": "3 Bertrand Court, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/3-bertrand-court-18302828/",
    "score": 66,
@@ -1267,7 +1351,7 @@
    "is_new": false
   },
   {
-   "idx": 265,
+   "idx": 264,
    "address": "1 Orpheus  Street, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/1-orpheus-street-point-cook-vic-3030/13756715",
    "score": 60,
@@ -1348,48 +1432,6 @@
    ],
    "suburb": "Truganina",
    "price_mid": 706752.0,
-   "is_new": false
-  },
-  {
-   "idx": 196,
-   "address": "8 Fairfield Glade, Craigieburn VIC 3064",
-   "url": "https://www.homely.com.au/homes/8-fairfield-glade-craigieburn-vic-3064/13757596",
-   "score": 64,
-   "bonus": 0,
-   "total": 64,
-   "price_low": 790000.0,
-   "price_high": 790000.0,
-   "price_display": "RESERVE - $790,000",
-   "land": 592,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Auction scheduled",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 23.0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 16.0
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 202920,
-   "fits": false,
-   "lat": -37.5858236,
-   "lon": 144.9301291,
-   "listed_on": "2026-12-01",
-   "sources": [
-    "homely",
-    "view.com.au"
-   ],
-   "suburb": "Craigieburn",
-   "price_mid": 790000.0,
    "is_new": false
   },
   {
@@ -1518,7 +1560,7 @@
    "is_new": false
   },
   {
-   "idx": 203,
+   "idx": 202,
    "address": "32 Wattleglen Street, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/32-wattleglen-street-craigieburn-vic-3064/13744343",
    "score": 63,
@@ -1560,7 +1602,7 @@
    "is_new": false
   },
   {
-   "idx": 245,
+   "idx": 244,
    "address": "16 Whitlam Green, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/16-whitlam-green-point-cook-vic-3030/13786784",
    "score": 58,
@@ -1602,7 +1644,7 @@
    "is_new": false
   },
   {
-   "idx": 261,
+   "idx": 260,
    "address": "7 Marrang Way, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/7-marrang-way-point-cook-vic-3030/13763494",
    "score": 58,
@@ -1643,7 +1685,7 @@
    "is_new": false
   },
   {
-   "idx": 277,
+   "idx": 276,
    "address": "21 Riverglades Drive, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/21-riverglades-drive-18312222/",
    "score": 58,
@@ -1684,7 +1726,7 @@
    "is_new": false
   },
   {
-   "idx": 189,
+   "idx": 188,
    "address": "20 Eagleview Way, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/20-eagleview-way-craigieburn-vic-3064/13428902",
    "score": 62,
@@ -1725,7 +1767,7 @@
    "is_new": false
   },
   {
-   "idx": 195,
+   "idx": 194,
    "address": "3 Bridgehaven Drive, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/3-bridgehaven-drive-craigieburn-vic-3064/13758382",
    "score": 62,
@@ -2596,7 +2638,7 @@
    "is_new": false
   },
   {
-   "idx": 137,
+   "idx": 138,
    "address": "Lot 128 Brynmill Boulevard, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-128-brynmill-boulevard-tarneit-vic-3029/13791563",
    "score": 55,
@@ -2638,7 +2680,7 @@
    "is_new": false
   },
   {
-   "idx": 138,
+   "idx": 139,
    "address": "Lot 135 Ferryside Crescent, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-135-ferryside-crescent-tarneit-vic-3029/13791561",
    "score": 55,
@@ -2680,7 +2722,7 @@
    "is_new": false
   },
   {
-   "idx": 139,
+   "idx": 140,
    "address": "Lot 129 Brynmill Boulevard, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-129-brynmill-boulevard-tarneit-vic-3029/13791560",
    "score": 55,
@@ -2721,7 +2763,7 @@
    "is_new": false
   },
   {
-   "idx": 140,
+   "idx": 141,
    "address": "Lot 915 Meerkat Road, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-915-meerkat-road-tarneit-vic-3029/13789368",
    "score": 55,
@@ -2762,7 +2804,7 @@
    "is_new": false
   },
   {
-   "idx": 141,
+   "idx": 142,
    "address": "Lot 134 Ferryside Crescent, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-134-ferryside-crescent-tarneit-vic-3029/13788724",
    "score": 55,
@@ -2803,7 +2845,7 @@
    "is_new": false
   },
   {
-   "idx": 145,
+   "idx": 146,
    "address": "Lot 106 Tandao Road (titles q3 2027), Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-106-tandao-road-titles-q3-2027-tarneit-vi/13786048",
    "score": 55,
@@ -2844,7 +2886,7 @@
    "is_new": false
   },
   {
-   "idx": 146,
+   "idx": 147,
    "address": "Lot 110 Tandao Road, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-110-tandao-road-tarneit-vic-3029/13786046",
    "score": 55,
@@ -2885,7 +2927,7 @@
    "is_new": false
   },
   {
-   "idx": 147,
+   "idx": 148,
    "address": "Lot 105 Tandao Road (Titles Q3 2027), Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-105-tandao-road-titles-q3-2027-tarneit-vi/13786030",
    "score": 55,
@@ -2926,14 +2968,14 @@
    "is_new": false
   },
   {
-   "idx": 148,
+   "idx": 149,
    "address": "25 PEPPERIDGE DRIVE, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/25-pepperidge-drive-tarneit-vic-3029/13783026",
    "score": 55,
    "bonus": 5,
    "total": 60,
-   "price_low": 670441,
-   "price_high": 670441,
+   "price_low": 670311,
+   "price_high": 670311,
    "price_display": "EAST FACING/NEW HOME/10K FHOG",
    "land": 346,
    "beds": 4,
@@ -2954,7 +2996,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 153114,
+   "upfront": 153053,
    "fits": false,
    "lat": -37.849406,
    "lon": 144.6247334,
@@ -2964,11 +3006,11 @@
     "view.com.au"
    ],
    "suburb": "Tarneit",
-   "price_mid": 670441.0,
+   "price_mid": 670311.0,
    "is_new": false
   },
   {
-   "idx": 149,
+   "idx": 150,
    "address": "Lot 107 Tandao Road, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-107-tandao-road-tarneit-vic-3029/13782496",
    "score": 55,
@@ -3009,7 +3051,7 @@
    "is_new": false
   },
   {
-   "idx": 150,
+   "idx": 151,
    "address": "Lot 103 Tandao Road, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-103-tandao-road-tarneit-vic-3029/13782458",
    "score": 55,
@@ -3050,7 +3092,7 @@
    "is_new": false
   },
   {
-   "idx": 151,
+   "idx": 152,
    "address": "Lot 102 Tandao Road ( Q3 2027), Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-102-tandao-road-q3-2027-tarneit-vic-3029/13782425",
    "score": 55,
@@ -3091,7 +3133,7 @@
    "is_new": false
   },
   {
-   "idx": 152,
+   "idx": 153,
    "address": "Lot 1606 Viridis Drive, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-1606-viridis-drive-tarneit-vic-3029/13782185",
    "score": 55,
@@ -3132,7 +3174,7 @@
    "is_new": false
   },
   {
-   "idx": 153,
+   "idx": 154,
    "address": "5748 Nautical Circuit, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/5748-nautical-circuit-tarneit-vic-3029/13781180",
    "score": 55,
@@ -3174,7 +3216,7 @@
    "is_new": false
   },
   {
-   "idx": 154,
+   "idx": 155,
    "address": "5730 Hoist Drive, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/5730-hoist-drive-tarneit-vic-3029/13781179",
    "score": 55,
@@ -3215,7 +3257,7 @@
    "is_new": false
   },
   {
-   "idx": 156,
+   "idx": 157,
    "address": "5604 Narrowboat Circuit, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/5604-narrowboat-circuit-tarneit-vic-3029/13781175",
    "score": 55,
@@ -3256,7 +3298,7 @@
    "is_new": false
   },
   {
-   "idx": 158,
+   "idx": 159,
    "address": "Lot 702 Jira Crescent, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-702-jira-crescent-tarneit-vic-3029/13780963",
    "score": 55,
@@ -3297,48 +3339,7 @@
    "is_new": false
   },
   {
-   "idx": 159,
-   "address": "202 Mamber Avenue, Tarneit VIC 3029",
-   "url": "https://www.homely.com.au/homes/202-mamber-avenue-tarneit-vic-3029/13780958",
-   "score": 55,
-   "bonus": 5,
-   "total": 60,
-   "price_low": 628266.0,
-   "price_high": 628266.0,
-   "price_display": "$628,266",
-   "land": 325,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": true,
-   "breakdown": {
-    "land": 0,
-    "build": 20,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 134278,
-   "fits": false,
-   "lat": -37.8208705,
-   "lon": 144.6944256,
-   "listed_on": null,
-   "sources": [
-    "homely"
-   ],
-   "suburb": "Tarneit",
-   "price_mid": 628266.0,
-   "is_new": false
-  },
-  {
-   "idx": 280,
+   "idx": 279,
    "address": "15 Carmen Road, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/15-carmen-road-18305106/",
    "score": 55,
@@ -3505,7 +3506,7 @@
    "is_new": false
   },
   {
-   "idx": 247,
+   "idx": 246,
    "address": "131 Tom Roberts Parade, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/131-tom-roberts-parade-point-cook-vic-3030/13777862",
    "score": 54,
@@ -3547,7 +3548,7 @@
    "is_new": false
   },
   {
-   "idx": 251,
+   "idx": 250,
    "address": "8 Winjeel Avenue, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/8-winjeel-avenue-point-cook-vic-3030/13774967",
    "score": 54,
@@ -3595,8 +3596,8 @@
    "score": 58,
    "bonus": 0,
    "total": 58,
-   "price_low": 696701,
-   "price_high": 696701,
+   "price_low": 696310,
+   "price_high": 696310,
    "price_display": "Contact Agent",
    "land": 512,
    "beds": 4,
@@ -3617,7 +3618,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 165561,
+   "upfront": 165371,
    "fits": true,
    "lat": -37.7130072,
    "lon": 144.6815289,
@@ -3627,11 +3628,11 @@
     "view.com.au"
    ],
    "suburb": "Bonnie Brook",
-   "price_mid": 696701.0,
+   "price_mid": 696310.0,
    "is_new": false
   },
   {
-   "idx": 281,
+   "idx": 280,
    "address": "24 Maldive Grove, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/24-maldive-grove-18302957/",
    "score": 53,
@@ -3796,7 +3797,7 @@
    "is_new": false
   },
   {
-   "idx": 253,
+   "idx": 252,
    "address": "23 Alverton Drive, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/23-alverton-drive-point-cook-vic-3030/13771650",
    "score": 52,
@@ -4125,7 +4126,7 @@
    "is_new": false
   },
   {
-   "idx": 143,
+   "idx": 144,
    "address": "15 Elsmore Street, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/15-elsmore-street-tarneit-vic-3029/13787616",
    "score": 51,
@@ -4207,7 +4208,7 @@
    "is_new": false
   },
   {
-   "idx": 270,
+   "idx": 269,
    "address": "14 Everly Way, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/14-everly-way-18320215/",
    "score": 51,
@@ -4248,7 +4249,7 @@
    "is_new": false
   },
   {
-   "idx": 273,
+   "idx": 272,
    "address": "71 Middleton Drive, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/71-middleton-drive-18313657/",
    "score": 51,
@@ -4289,7 +4290,7 @@
    "is_new": false
   },
   {
-   "idx": 274,
+   "idx": 273,
    "address": "23 Cabrini Street, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/23-cabrini-street-18313082/",
    "score": 51,
@@ -4412,7 +4413,49 @@
    "is_new": false
   },
   {
-   "idx": 197,
+   "idx": 183,
+   "address": "16 Liverpool Circuit, Craigieburn VIC 3064",
+   "url": "https://www.homely.com.au/homes/16-liverpool-circuit-craigieburn-vic-3064/13778004",
+   "score": 55,
+   "bonus": 0,
+   "total": 55,
+   "price_low": 745000.0,
+   "price_high": 745000.0,
+   "price_display": "$745,000",
+   "land": 483,
+   "beds": 4,
+   "baths": 2,
+   "cars": 4,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 10.0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 189894,
+   "fits": true,
+   "lat": -37.5817754,
+   "lon": 144.9387618,
+   "listed_on": "2026-12-10",
+   "sources": [
+    "homely",
+    "view.com.au"
+   ],
+   "suburb": "Craigieburn",
+   "price_mid": 745000.0,
+   "is_new": false
+  },
+  {
+   "idx": 196,
    "address": "Lot 162 Georgette Grove, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/lot-162-georgette-grove-craigieburn-vic-3064/13443644",
    "score": 55,
@@ -4453,7 +4496,7 @@
    "is_new": false
   },
   {
-   "idx": 198,
+   "idx": 197,
    "address": "Lot 110 Vicuna Street, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/lot-110-vicuna-street-craigieburn-vic-3064/13443629",
    "score": 55,
@@ -4494,7 +4537,7 @@
    "is_new": false
   },
   {
-   "idx": 199,
+   "idx": 198,
    "address": "Lot 106 Georgette Grove, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/lot-106-georgette-grove-craigieburn-vic-3064/13411937",
    "score": 55,
@@ -4535,7 +4578,7 @@
    "is_new": false
   },
   {
-   "idx": 200,
+   "idx": 199,
    "address": "Lot 45320 Diamond Street, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/lot-45320-diamond-street-craigieburn-vic-3064/13749507",
    "score": 55,
@@ -5080,48 +5123,6 @@
    "is_new": false
   },
   {
-   "idx": 240,
-   "address": "Lot 311 Veristic Drive, Greenvale VIC 3059",
-   "url": "https://www.homely.com.au/homes/lot-311-veristic-drive-greenvale-vic-3059/13745333",
-   "score": 55,
-   "bonus": 0,
-   "total": 55,
-   "price_low": 937379.0,
-   "price_high": 937379.0,
-   "price_display": "$937,379",
-   "land": 400,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": true,
-   "breakdown": {
-    "land": 0,
-    "build": 20,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 241239,
-   "fits": false,
-   "lat": -37.6365401,
-   "lon": 144.8797379,
-   "listed_on": "2026-11-26",
-   "sources": [
-    "homely",
-    "view.com.au"
-   ],
-   "suburb": "Greenvale",
-   "price_mid": 937379.0,
-   "is_new": false
-  },
-  {
    "idx": 99,
    "address": "21 Manikato Drive, Bonnie Brook VIC 3335",
    "url": "https://view.com.au/property/vic/bonnie-brook-3335/21-manikato-drive-18339234/",
@@ -5532,7 +5533,7 @@
    "is_new": false
   },
   {
-   "idx": 142,
+   "idx": 143,
    "address": "38 Winona Circuit, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/38-winona-circuit-tarneit-vic-3029/13787635",
    "score": 47,
@@ -5699,7 +5700,7 @@
    "is_new": false
   },
   {
-   "idx": 181,
+   "idx": 180,
    "address": "6 Coronado Avenue, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/6-coronado-avenue-craigieburn-vic-3064/13786492",
    "score": 51,
@@ -5741,49 +5742,7 @@
    "is_new": false
   },
   {
-   "idx": 184,
-   "address": "16 Liverpool Circuit, Craigieburn VIC 3064",
-   "url": "https://www.homely.com.au/homes/16-liverpool-circuit-craigieburn-vic-3064/13778004",
-   "score": 51,
-   "bonus": 0,
-   "total": 51,
-   "price_low": 745000.0,
-   "price_high": 745000.0,
-   "price_display": "$745,000",
-   "land": 483,
-   "beds": 4,
-   "baths": 2,
-   "cars": 4,
-   "status": "Auction scheduled",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 10.0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 16.0
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 189894,
-   "fits": true,
-   "lat": -37.5817754,
-   "lon": 144.9387618,
-   "listed_on": "2026-12-10",
-   "sources": [
-    "homely",
-    "view.com.au"
-   ],
-   "suburb": "Craigieburn",
-   "price_mid": 745000.0,
-   "is_new": false
-  },
-  {
-   "idx": 207,
+   "idx": 206,
    "address": "3  Coulee Street, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/3-coulee-street-18310436/",
    "score": 51,
@@ -5824,7 +5783,7 @@
    "is_new": false
   },
   {
-   "idx": 209,
+   "idx": 208,
    "address": "23 Geyser Street, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/23-geyser-street-18307084/",
    "score": 51,
@@ -6522,7 +6481,7 @@
    ],
    "suburb": "Rockbank",
    "price_mid": 710000.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 38,
@@ -7521,8 +7480,8 @@
    "score": 45,
    "bonus": 5,
    "total": 50,
-   "price_low": 621486,
-   "price_high": 621486,
+   "price_low": 621539,
+   "price_high": 621539,
    "price_display": "CONTACT AGENTS",
    "land": null,
    "beds": 4,
@@ -7543,7 +7502,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 131382,
+   "upfront": 131405,
    "fits": false,
    "lat": -37.8669875,
    "lon": 144.616388,
@@ -7552,7 +7511,7 @@
     "homely"
    ],
    "suburb": "Wyndham Vale",
-   "price_mid": 621486.0,
+   "price_mid": 621539.0,
    "is_new": false
   },
   {
@@ -8755,6 +8714,48 @@
    "is_new": false
   },
   {
+   "idx": 137,
+   "address": "6 Paulo Street, Tarneit VIC 3029",
+   "url": "https://www.homely.com.au/homes/6-paulo-street-tarneit-vic-3029/13793605",
+   "score": 45,
+   "bonus": 5,
+   "total": 50,
+   "price_low": 520000.0,
+   "price_high": 540000.0,
+   "price_display": "Selling Now $520,000 - $540,000",
+   "land": 348,
+   "beds": 3,
+   "baths": 1,
+   "cars": 1,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 108450,
+   "fits": false,
+   "lat": -37.8431506,
+   "lon": 144.6599394,
+   "listed_on": "2026-12-19",
+   "sources": [
+    "homely",
+    "view.com.au"
+   ],
+   "suburb": "Tarneit",
+   "price_mid": 530000.0,
+   "is_new": true
+  },
+  {
    "idx": 160,
    "address": "LOT 112 Nascent Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-112-nascent-drive-18336694/",
@@ -9493,89 +9494,7 @@
    "is_new": false
   },
   {
-   "idx": 180,
-   "address": "3 Bucco Drive, Tarneit VIC 3029",
-   "url": "https://view.com.au/property/vic/tarneit-3029/3-bucco-drive-18323630/",
-   "score": 45,
-   "bonus": 5,
-   "total": 50,
-   "price_low": 790000.0,
-   "price_high": 840000.0,
-   "price_display": "$790,000-$840,000",
-   "land": null,
-   "beds": 5,
-   "baths": 3,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 209420,
-   "fits": false,
-   "lat": -37.850184,
-   "lon": 144.622991,
-   "listed_on": "2026-12-03",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Tarneit",
-   "price_mid": 815000.0,
-   "is_new": false
-  },
-  {
    "idx": 243,
-   "address": "50 Bologna Crescent, Greenvale VIC 3059",
-   "url": "https://view.com.au/property/vic/greenvale-3059/50-bologna-crescent-18310202/",
-   "score": 50,
-   "bonus": 0,
-   "total": 50,
-   "price_low": 920000.0,
-   "price_high": 920000.0,
-   "price_display": "AUCTION THIS SATURDAY | Reserve Price $920,000",
-   "land": 474,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Auction scheduled",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 8.9,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 16.0
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 236720,
-   "fits": false,
-   "lat": -37.625689,
-   "lon": 144.891438,
-   "listed_on": "2026-11-26",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Greenvale",
-   "price_mid": 920000.0,
-   "is_new": false
-  },
-  {
-   "idx": 244,
    "address": "11 Livingstone Square, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/11-livingstone-square-point-cook-vic-3030/13792201",
    "score": 45,
@@ -9613,10 +9532,10 @@
    ],
    "suburb": "Point Cook",
    "price_mid": 720000.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 246,
+   "idx": 245,
    "address": "94 Waterheaven Boulevard, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/94-waterheaven-boulevard-point-cook-vic-3030/13782316",
    "score": 45,
@@ -9657,7 +9576,7 @@
    "is_new": false
   },
   {
-   "idx": 254,
+   "idx": 253,
    "address": "14 Silverbay Avenue, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/14-silverbay-avenue-point-cook-vic-3030/13771433",
    "score": 45,
@@ -9699,7 +9618,7 @@
    "is_new": false
   },
   {
-   "idx": 255,
+   "idx": 254,
    "address": "5 Pilatus Crescent, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/5-pilatus-crescent-point-cook-vic-3030/13771093",
    "score": 45,
@@ -9740,7 +9659,7 @@
    "is_new": false
   },
   {
-   "idx": 258,
+   "idx": 257,
    "address": "7 Marshall Terrace, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/7-marshall-terrace-point-cook-vic-3030/13764417",
    "score": 45,
@@ -9781,7 +9700,7 @@
    "is_new": false
   },
   {
-   "idx": 259,
+   "idx": 258,
    "address": "5 Esperance Place, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/5-esperance-place-point-cook-vic-3030/13763585",
    "score": 45,
@@ -9822,7 +9741,7 @@
    "is_new": false
   },
   {
-   "idx": 260,
+   "idx": 259,
    "address": "21 Tackle Drive, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/21-tackle-drive-point-cook-vic-3030/13763495",
    "score": 45,
@@ -9863,7 +9782,7 @@
    "is_new": false
   },
   {
-   "idx": 262,
+   "idx": 261,
    "address": "39 Dargy Amble, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/39-dargy-amble-point-cook-vic-3030/13758167",
    "score": 45,
@@ -9905,7 +9824,7 @@
    "is_new": false
   },
   {
-   "idx": 263,
+   "idx": 262,
    "address": "13a Tennant Street, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/13a-tennant-street-point-cook-vic-3030/13759703",
    "score": 45,
@@ -9947,7 +9866,7 @@
    "is_new": false
   },
   {
-   "idx": 264,
+   "idx": 263,
    "address": "35 Columbus Street, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/35-columbus-street-point-cook-vic-3030/13758538",
    "score": 45,
@@ -9988,7 +9907,7 @@
    "is_new": false
   },
   {
-   "idx": 266,
+   "idx": 265,
    "address": "14 Palace Road, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/14-palace-road-point-cook-vic-3030/13752208",
    "score": 45,
@@ -10029,7 +9948,7 @@
    "is_new": false
   },
   {
-   "idx": 269,
+   "idx": 268,
    "address": "28 Scenic Drive, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/28-scenic-drive-18338685/",
    "score": 45,
@@ -10070,7 +9989,7 @@
    "is_new": false
   },
   {
-   "idx": 271,
+   "idx": 270,
    "address": "12 Saltmarsh Crescent, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/12-saltmarsh-crescent-18314680/",
    "score": 45,
@@ -10111,7 +10030,7 @@
    "is_new": false
   },
   {
-   "idx": 272,
+   "idx": 271,
    "address": "24 Bensonhurst Parade, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/24-bensonhurst-parade-18314173/",
    "score": 45,
@@ -10152,7 +10071,7 @@
    "is_new": false
   },
   {
-   "idx": 275,
+   "idx": 274,
    "address": "18 Malaga Street, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/18-malaga-street-18312687/",
    "score": 45,
@@ -10193,7 +10112,7 @@
    "is_new": false
   },
   {
-   "idx": 276,
+   "idx": 275,
    "address": "7 Foxall Walk, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/7-foxall-walk-18312228/",
    "score": 45,
@@ -10234,7 +10153,7 @@
    "is_new": false
   },
   {
-   "idx": 278,
+   "idx": 277,
    "address": "58 Bliss Street, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/58-bliss-street-18309781/",
    "score": 45,
@@ -10604,7 +10523,7 @@
    "is_new": false
   },
   {
-   "idx": 182,
+   "idx": 181,
    "address": "17 Scolopia Street, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/17-scolopia-street-craigieburn-vic-3064/13782295",
    "score": 45,
@@ -10646,7 +10565,7 @@
    "is_new": false
   },
   {
-   "idx": 183,
+   "idx": 182,
    "address": "118 Bluebell Drive, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/118-bluebell-drive-craigieburn-vic-3064/13779373",
    "score": 45,
@@ -10687,7 +10606,7 @@
    "is_new": false
   },
   {
-   "idx": 185,
+   "idx": 184,
    "address": "13 Brecon Nook, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/13-brecon-nook-craigieburn-vic-3064/13775254",
    "score": 45,
@@ -10729,7 +10648,7 @@
    "is_new": false
   },
   {
-   "idx": 186,
+   "idx": 185,
    "address": "17 Labichea Street, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/17-labichea-street-craigieburn-vic-3064/13772126",
    "score": 45,
@@ -10771,7 +10690,7 @@
    "is_new": false
   },
   {
-   "idx": 188,
+   "idx": 187,
    "address": "4 Toongabbie Place, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/4-toongabbie-place-craigieburn-vic-3064/13770336",
    "score": 45,
@@ -10812,7 +10731,7 @@
    "is_new": false
   },
   {
-   "idx": 191,
+   "idx": 190,
    "address": "15 Honour Street, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/15-honour-street-craigieburn-vic-3064/13764342",
    "score": 45,
@@ -10853,7 +10772,7 @@
    "is_new": false
   },
   {
-   "idx": 192,
+   "idx": 191,
    "address": "15 Lygon Drive, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/15-lygon-drive-craigieburn-vic-3064/13763318",
    "score": 45,
@@ -10894,7 +10813,7 @@
    "is_new": false
   },
   {
-   "idx": 193,
+   "idx": 192,
    "address": "296 Marathon Boulevard, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/296-marathon-boulevard-craigieburn-vic-3064/13762245",
    "score": 45,
@@ -10936,7 +10855,7 @@
    "is_new": false
   },
   {
-   "idx": 194,
+   "idx": 193,
    "address": "27 Gossia Avenue, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/27-gossia-avenue-craigieburn-vic-3064/13761642",
    "score": 45,
@@ -10978,7 +10897,90 @@
    "is_new": false
   },
   {
-   "idx": 205,
+   "idx": 200,
+   "address": "8 Woodlea Crescent, Craigieburn VIC 3064",
+   "url": "https://www.homely.com.au/homes/8-woodlea-crescent-craigieburn-vic-3064/13748301",
+   "score": 45,
+   "bonus": 0,
+   "total": 45,
+   "price_low": 659000.0,
+   "price_high": 659000.0,
+   "price_display": "RESERVE PRICE - $659,000",
+   "land": 400,
+   "beds": 3,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 147863,
+   "fits": true,
+   "lat": -37.5880377,
+   "lon": 144.9311533,
+   "listed_on": null,
+   "sources": [
+    "homely"
+   ],
+   "suburb": "Craigieburn",
+   "price_mid": 659000.0,
+   "is_new": false
+  },
+  {
+   "idx": 201,
+   "address": "57 Moor Park Drive, Craigieburn VIC 3064",
+   "url": "https://www.homely.com.au/homes/57-moor-park-drive-craigieburn-vic-3064/13744890",
+   "score": 45,
+   "bonus": 0,
+   "total": 45,
+   "price_low": 711890,
+   "price_high": 711890,
+   "price_display": "AUCTION ON HOLD",
+   "land": 353,
+   "beds": 3,
+   "baths": 2,
+   "cars": 4,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 173012,
+   "fits": false,
+   "lat": -37.5746223,
+   "lon": 144.9057243,
+   "listed_on": "2026-11-26",
+   "sources": [
+    "homely",
+    "view.com.au"
+   ],
+   "suburb": "Craigieburn",
+   "price_mid": 711890.0,
+   "is_new": false
+  },
+  {
+   "idx": 204,
    "address": "35 Bowenia Avenue, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/35-bowenia-avenue-18337301/",
    "score": 45,
@@ -11019,7 +11021,7 @@
    "is_new": false
   },
   {
-   "idx": 206,
+   "idx": 205,
    "address": "Lot 117 Mohit Rise, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/lot-117-mohit-rise-18316339/",
    "score": 45,
@@ -11060,7 +11062,7 @@
    "is_new": false
   },
   {
-   "idx": 208,
+   "idx": 207,
    "address": "82 Hamilton Hume Parade, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/82-hamilton-hume-parade-18309690/",
    "score": 45,
@@ -11101,7 +11103,7 @@
    "is_new": false
   },
   {
-   "idx": 211,
+   "idx": 210,
    "address": "67 Mareeba Way, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/67-mareeba-way-18302248/",
    "score": 45,
@@ -11142,7 +11144,48 @@
    "is_new": false
   },
   {
-   "idx": 214,
+   "idx": 212,
+   "address": "485 Grand Boulevard, Craigieburn VIC 3064",
+   "url": "https://view.com.au/property/vic/craigieburn-3064/485-grand-boulevard-18301059/",
+   "score": 45,
+   "bonus": 0,
+   "total": 45,
+   "price_low": 600000.0,
+   "price_high": 600000.0,
+   "price_display": "$600,000",
+   "land": 336,
+   "beds": 3,
+   "baths": 2,
+   "cars": 1,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 122450,
+   "fits": false,
+   "lat": -37.57114,
+   "lon": 144.904514,
+   "listed_on": "2026-11-23",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Craigieburn",
+   "price_mid": 600000.0,
+   "is_new": false
+  },
+  {
+   "idx": 213,
    "address": "Lot 251 Gallantry Avenue, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/lot-251-gallantry-avenue-18300429/",
    "score": 45,
@@ -11183,7 +11226,7 @@
    "is_new": false
   },
   {
-   "idx": 215,
+   "idx": 214,
    "address": "Lot 252 Gallantry Avenue, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/lot-252-gallantry-avenue-18300389/",
    "score": 45,
@@ -11224,7 +11267,7 @@
    "is_new": false
   },
   {
-   "idx": 216,
+   "idx": 215,
    "address": "Lot 249 Gallantry Avenue, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/lot-249-gallantry-avenue-18300388/",
    "score": 45,
@@ -11265,14 +11308,14 @@
    "is_new": false
   },
   {
-   "idx": 217,
+   "idx": 216,
    "address": "13 Norcal Court, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/13-norcal-court-greenvale-vic-3059/12124191",
    "score": 45,
    "bonus": 0,
    "total": 45,
-   "price_low": 856849,
-   "price_high": 856849,
+   "price_low": 858689,
+   "price_high": 858689,
    "price_display": "*No longer selling",
    "land": 388,
    "beds": 5,
@@ -11293,7 +11336,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 220301,
+   "upfront": 220779,
    "fits": false,
    "lat": -37.6530135,
    "lon": 144.9024809,
@@ -11302,7 +11345,7 @@
     "homely"
    ],
    "suburb": "Greenvale",
-   "price_mid": 856849.0,
+   "price_mid": 858689.0,
    "is_new": false
   },
   {
@@ -11438,8 +11481,8 @@
    "score": 45,
    "bonus": 0,
    "total": 45,
-   "price_low": 856849,
-   "price_high": 856849,
+   "price_low": 858689,
+   "price_high": 858689,
    "price_display": "Contact Agent",
    "land": null,
    "beds": 4,
@@ -11460,7 +11503,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 220301,
+   "upfront": 220779,
    "fits": false,
    "lat": -37.6173351,
    "lon": 144.9107261,
@@ -11469,7 +11512,7 @@
     "homely"
    ],
    "suburb": "Greenvale",
-   "price_mid": 856849.0,
+   "price_mid": 858689.0,
    "is_new": false
   },
   {
@@ -11479,8 +11522,8 @@
    "score": 45,
    "bonus": 0,
    "total": 45,
-   "price_low": 856849,
-   "price_high": 856849,
+   "price_low": 858689,
+   "price_high": 858689,
    "price_display": "Contact Agent",
    "land": 225,
    "beds": 4,
@@ -11501,7 +11544,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 220301,
+   "upfront": 220779,
    "fits": false,
    "lat": -37.6454887,
    "lon": 144.8841246,
@@ -11511,31 +11554,31 @@
     "view.com.au"
    ],
    "suburb": "Greenvale",
-   "price_mid": 856849.0,
+   "price_mid": 858689.0,
    "is_new": false
   },
   {
-   "idx": 201,
-   "address": "8 Woodlea Crescent, Craigieburn VIC 3064",
-   "url": "https://www.homely.com.au/homes/8-woodlea-crescent-craigieburn-vic-3064/13748301",
-   "score": 41,
+   "idx": 240,
+   "address": "212 Verdenia Drive, Greenvale VIC 3059",
+   "url": "https://view.com.au/property/vic/greenvale-3059/212-verdenia-drive-18345553/",
+   "score": 45,
    "bonus": 0,
-   "total": 41,
-   "price_low": 659000.0,
-   "price_high": 659000.0,
-   "price_display": "RESERVE PRICE - $659,000",
+   "total": 45,
+   "price_low": 864843.0,
+   "price_high": 864843.0,
+   "price_display": "$864,843",
    "land": 400,
-   "beds": 3,
+   "beds": 4,
    "baths": 2,
    "cars": 2,
-   "status": "Auction scheduled",
+   "status": "Available",
    "build_year": null,
    "is_new_home": false,
    "breakdown": {
     "land": 0,
     "build": 10.0,
     "value": 15.0,
-    "status": 16.0
+    "status": 20
    },
    "weights": {
     "land_and_size": 30,
@@ -11543,99 +11586,16 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 147863,
-   "fits": true,
-   "lat": -37.5880377,
-   "lon": 144.9311533,
-   "listed_on": null,
-   "sources": [
-    "homely"
-   ],
-   "suburb": "Craigieburn",
-   "price_mid": 659000.0,
-   "is_new": false
-  },
-  {
-   "idx": 202,
-   "address": "57 Moor Park Drive, Craigieburn VIC 3064",
-   "url": "https://www.homely.com.au/homes/57-moor-park-drive-craigieburn-vic-3064/13744890",
-   "score": 41,
-   "bonus": 0,
-   "total": 41,
-   "price_low": 711890,
-   "price_high": 711890,
-   "price_display": "AUCTION ON HOLD",
-   "land": 353,
-   "beds": 3,
-   "baths": 2,
-   "cars": 4,
-   "status": "Auction scheduled",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 16.0
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 173012,
+   "upfront": 222379,
    "fits": false,
-   "lat": -37.5746223,
-   "lon": 144.9057243,
-   "listed_on": "2026-11-26",
-   "sources": [
-    "homely",
-    "view.com.au"
-   ],
-   "suburb": "Craigieburn",
-   "price_mid": 711890.0,
-   "is_new": false
-  },
-  {
-   "idx": 213,
-   "address": "485 Grand Boulevard, Craigieburn VIC 3064",
-   "url": "https://view.com.au/property/vic/craigieburn-3064/485-grand-boulevard-18301059/",
-   "score": 41,
-   "bonus": 0,
-   "total": 41,
-   "price_low": 600000.0,
-   "price_high": 600000.0,
-   "price_display": "Reserve Price $600,000",
-   "land": 336,
-   "beds": 3,
-   "baths": 2,
-   "cars": 1,
-   "status": "Auction scheduled",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 16.0
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 122450,
-   "fits": false,
-   "lat": -37.57114,
-   "lon": 144.904514,
-   "listed_on": "2026-11-23",
+   "lat": -37.650621,
+   "lon": 144.896136,
+   "listed_on": "2026-12-19",
    "sources": [
     "view.com.au"
    ],
-   "suburb": "Craigieburn",
-   "price_mid": 600000.0,
+   "suburb": "Greenvale",
+   "price_mid": 864843.0,
    "is_new": false
   },
   {
