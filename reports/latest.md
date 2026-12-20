@@ -1,4 +1,4 @@
-# Melbourne deal scan — 2026-12-20
+# Melbourne deal scan — 2026-12-21
 
 Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs assume a 20% deposit). Sources: homely.com.au + view.com.au, 8 suburbs scanned (preference for western suburbs, marked with a bonus below).
 
@@ -59,21 +59,6 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 **Score breakdown (points, not facts)** — land/size 4.1/30, value vs estimate 15.0/30, build condition 20/20, availability 20/20
 
 **Est. upfront cash needed**: $170,471 (deposit $141,350 + stamp duty $26,670 + LMI $0 + other costs $2,450)
-
----
-
-## 149 Greens Road, Wyndham Vale VIC 3024
-[View listing](https://www.homely.com.au/homes/149-greens-road-wyndham-vale-vic-3024/13786651)
-**Score: 58/100 (+5 west-side bonus)** · $600,000–$660,000 (agent: “$600,000 - $660,000 | 4 Livings, 544sqm Land”) · 🔨 Auction scheduled · 🏗️ Build year unknown · ✅ fits criteria
-
-- Land: 544m² (need 400m²+)
-- Beds/baths/car: 4 / 2 / 2
-- Independent value estimate: Not available from this source
-- Overlay flags: Not available from this source
-
-**Score breakdown (points, not facts)** — land/size 17.3/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 16.0/20
-
-**Est. upfront cash needed**: $135,024 (deposit $126,000 + stamp duty $6,574 + LMI $0 + other costs $2,450)
 
 ---
 
@@ -179,5 +164,20 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 **Score breakdown (points, not facts)** — land/size 10.0/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
 **Est. upfront cash needed**: $189,894 (deposit $149,000 + stamp duty $38,444 + LMI $0 + other costs $2,450)
+
+---
+
+## 21 Manikato Drive, Bonnie Brook VIC 3335
+[View listing](https://view.com.au/property/vic/bonnie-brook-3335/21-manikato-drive-18339234/)
+**Score: 54/100** · $690,000–$740,000 (agent: “$690,000- $740,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+
+- Land: 477m² (need 400m²+)
+- Beds/baths/car: 4 / 2 / 2
+- Independent value estimate: Not available from this source
+- Overlay flags: Not available from this source
+
+**Score breakdown (points, not facts)** — land/size 9.2/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
+
+**Est. upfront cash needed**: $174,560 (deposit $143,000 + stamp duty $29,110 + LMI $0 + other costs $2,450)
 
 ---

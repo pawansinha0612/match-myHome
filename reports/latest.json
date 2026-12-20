@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T22:52:35+00:00",
- "date": "2026-12-20",
+ "generated_at": "2026-12-20T23:12:28+00:00",
+ "date": "2026-12-21",
  "fetch_failed": false,
  "criteria": {
   "budget_min": 600000,
@@ -191,7 +191,7 @@
    "is_new": false
   },
   {
-   "idx": 255,
+   "idx": 256,
    "address": "5 Buckmaster Grange, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/5-buckmaster-grange-point-cook-vic-3030/13770135",
    "score": 75,
@@ -233,7 +233,7 @@
    "is_new": false
   },
   {
-   "idx": 266,
+   "idx": 267,
    "address": "5 Glastonbury Circuit, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/5-glastonbury-circuit-point-cook-vic-3030/13752082",
    "score": 75,
@@ -275,7 +275,7 @@
    "is_new": false
   },
   {
-   "idx": 267,
+   "idx": 268,
    "address": "16 Seaview Point, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/16-seaview-point-point-cook-vic-3030/13750988",
    "score": 75,
@@ -317,7 +317,7 @@
    "is_new": false
   },
   {
-   "idx": 278,
+   "idx": 279,
    "address": "8 Spinnaker Rise, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/8-spinnaker-rise-18309126/",
    "score": 75,
@@ -399,7 +399,7 @@
    "is_new": false
   },
   {
-   "idx": 247,
+   "idx": 248,
    "address": "40 Willowgreen Way, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/40-willowgreen-way-point-cook-vic-3030/13777859",
    "score": 74,
@@ -441,7 +441,7 @@
    "is_new": false
   },
   {
-   "idx": 248,
+   "idx": 249,
    "address": "4 Cooinda Way, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/4-cooinda-way-point-cook-vic-3030/13776826",
    "score": 74,
@@ -523,7 +523,7 @@
    "is_new": false
   },
   {
-   "idx": 71,
+   "idx": 72,
    "address": "2 feathertop Drive, Wyndham Vale VIC 3024",
    "url": "https://www.homely.com.au/homes/2-feathertop-drive-wyndham-vale-vic-3024/13789463",
    "score": 71,
@@ -564,7 +564,7 @@
    "is_new": false
   },
   {
-   "idx": 249,
+   "idx": 250,
    "address": "33 Yuruga Boulevard, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/33-yuruga-boulevard-point-cook-vic-3030/13775572",
    "score": 71,
@@ -809,10 +809,10 @@
    ],
    "suburb": "Greenvale",
    "price_mid": 967500.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 241,
+   "idx": 242,
    "address": "2 Queensferry Place, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/2-queensferry-place-18343522/",
    "score": 75,
@@ -937,7 +937,7 @@
    "is_new": false
   },
   {
-   "idx": 256,
+   "idx": 257,
    "address": "8 Beaurepaire Drive, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/8-beaurepaire-drive-point-cook-vic-3030/13768622",
    "score": 66,
@@ -979,7 +979,7 @@
    "is_new": false
   },
   {
-   "idx": 70,
+   "idx": 71,
    "address": "18 Spearfelt Street, Kurunjang VIC 3337",
    "url": "https://www.homely.com.au/homes/18-spearfelt-street-kurunjang-vic-3337/13791230",
    "score": 70,
@@ -1020,7 +1020,7 @@
    "is_new": false
   },
   {
-   "idx": 251,
+   "idx": 252,
    "address": "41 Bensonhurst Parade, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/41-bensonhurst-parade-point-cook-vic-3030/13772721",
    "score": 65,
@@ -1351,7 +1351,7 @@
    "is_new": false
   },
   {
-   "idx": 264,
+   "idx": 265,
    "address": "1 Orpheus  Street, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/1-orpheus-street-point-cook-vic-3030/13756715",
    "score": 60,
@@ -1432,47 +1432,6 @@
    ],
    "suburb": "Truganina",
    "price_mid": 706752.0,
-   "is_new": false
-  },
-  {
-   "idx": 80,
-   "address": "149 Greens Road, Wyndham Vale VIC 3024",
-   "url": "https://www.homely.com.au/homes/149-greens-road-wyndham-vale-vic-3024/13786651",
-   "score": 58,
-   "bonus": 5,
-   "total": 63,
-   "price_low": 600000.0,
-   "price_high": 660000.0,
-   "price_display": "$600,000 - $660,000 | 4 Livings, 544sqm Land",
-   "land": 544,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Auction scheduled",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 17.3,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 16.0
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 135024,
-   "fits": true,
-   "lat": -37.8878061,
-   "lon": 144.6114017,
-   "listed_on": null,
-   "sources": [
-    "homely"
-   ],
-   "suburb": "Wyndham Vale",
-   "price_mid": 630000.0,
    "is_new": false
   },
   {
@@ -1602,7 +1561,7 @@
    "is_new": false
   },
   {
-   "idx": 244,
+   "idx": 245,
    "address": "16 Whitlam Green, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/16-whitlam-green-point-cook-vic-3030/13786784",
    "score": 58,
@@ -1644,7 +1603,7 @@
    "is_new": false
   },
   {
-   "idx": 260,
+   "idx": 261,
    "address": "7 Marrang Way, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/7-marrang-way-point-cook-vic-3030/13763494",
    "score": 58,
@@ -1685,7 +1644,7 @@
    "is_new": false
   },
   {
-   "idx": 276,
+   "idx": 277,
    "address": "21 Riverglades Drive, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/21-riverglades-drive-18312222/",
    "score": 58,
@@ -1808,7 +1767,7 @@
    "is_new": false
   },
   {
-   "idx": 73,
+   "idx": 74,
    "address": "33 Mankina Circuit, Delahey VIC 3037",
    "url": "https://www.homely.com.au/homes/33-mankina-circuit-delahey-vic-3037/13788800",
    "score": 56,
@@ -1849,7 +1808,7 @@
    "is_new": false
   },
   {
-   "idx": 78,
+   "idx": 79,
    "address": "93 Springlake Avenue, Caroline Springs VIC 3023",
    "url": "https://www.homely.com.au/homes/93-springlake-avenue-caroline-springs-vic-302/13787582",
    "score": 56,
@@ -2597,7 +2556,7 @@
    "is_new": false
   },
   {
-   "idx": 74,
+   "idx": 75,
    "address": "Lot 4 Placid Way, Wyndham Vale VIC 3024",
    "url": "https://www.homely.com.au/homes/lot-4-placid-way-wyndham-vale-vic-3024/13788708",
    "score": 55,
@@ -3339,7 +3298,7 @@
    "is_new": false
   },
   {
-   "idx": 279,
+   "idx": 280,
    "address": "15 Carmen Road, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/15-carmen-road-18305106/",
    "score": 55,
@@ -3506,7 +3465,7 @@
    "is_new": false
   },
   {
-   "idx": 246,
+   "idx": 247,
    "address": "131 Tom Roberts Parade, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/131-tom-roberts-parade-point-cook-vic-3030/13777862",
    "score": 54,
@@ -3548,7 +3507,7 @@
    "is_new": false
   },
   {
-   "idx": 250,
+   "idx": 251,
    "address": "8 Winjeel Avenue, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/8-winjeel-avenue-point-cook-vic-3030/13774967",
    "score": 54,
@@ -3590,7 +3549,7 @@
    "is_new": false
   },
   {
-   "idx": 77,
+   "idx": 78,
    "address": "10 Archie Drive, Bonnie Brook VIC 3335",
    "url": "https://www.homely.com.au/homes/10-archie-drive-bonnie-brook-vic-3335/12368044",
    "score": 58,
@@ -3632,7 +3591,7 @@
    "is_new": false
   },
   {
-   "idx": 280,
+   "idx": 281,
    "address": "24 Maldive Grove, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/24-maldive-grove-18302957/",
    "score": 53,
@@ -3797,7 +3756,7 @@
    "is_new": false
   },
   {
-   "idx": 252,
+   "idx": 253,
    "address": "23 Alverton Drive, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/23-alverton-drive-point-cook-vic-3030/13771650",
    "score": 52,
@@ -4208,7 +4167,7 @@
    "is_new": false
   },
   {
-   "idx": 269,
+   "idx": 270,
    "address": "14 Everly Way, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/14-everly-way-18320215/",
    "score": 51,
@@ -4249,7 +4208,7 @@
    "is_new": false
   },
   {
-   "idx": 272,
+   "idx": 273,
    "address": "71 Middleton Drive, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/71-middleton-drive-18313657/",
    "score": 51,
@@ -4290,7 +4249,7 @@
    "is_new": false
   },
   {
-   "idx": 273,
+   "idx": 274,
    "address": "23 Cabrini Street, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/23-cabrini-street-18313082/",
    "score": 51,
@@ -4372,7 +4331,7 @@
    "is_new": false
   },
   {
-   "idx": 79,
+   "idx": 80,
    "address": "12 Oliveleaf Walk -, Diggers Rest VIC 3427",
    "url": "https://www.homely.com.au/homes/12-oliveleaf-walk---diggers-rest-vic-3427/13787302",
    "score": 55,
@@ -5113,10 +5072,9 @@
    "fits": false,
    "lat": -37.6365401,
    "lon": 144.8797379,
-   "listed_on": "2026-11-27",
+   "listed_on": null,
    "sources": [
-    "homely",
-    "view.com.au"
+    "homely"
    ],
    "suburb": "Greenvale",
    "price_mid": 920266.0,
@@ -5164,7 +5122,7 @@
    "is_new": false
   },
   {
-   "idx": 242,
+   "idx": 243,
    "address": "4 Sonia Crescent, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/4-sonia-crescent-18316175/",
    "score": 54,
@@ -5246,7 +5204,7 @@
    "is_new": false
   },
   {
-   "idx": 76,
+   "idx": 77,
    "address": "23 Yellow Gum Road, Delahey VIC 3037",
    "url": "https://www.homely.com.au/homes/23-yellow-gum-road-delahey-vic-3037/13787695",
    "score": 48,
@@ -5616,7 +5574,7 @@
    "is_new": false
   },
   {
-   "idx": 72,
+   "idx": 73,
    "address": "11 Stevo Way, Fraser Rise VIC 3336",
    "url": "https://www.homely.com.au/homes/11-stevo-way-fraser-rise-vic-3336/13789239",
    "score": 51,
@@ -7474,14 +7432,14 @@
    "is_new": false
   },
   {
-   "idx": 75,
+   "idx": 76,
    "address": "23 Calico Court, Wyndham Vale VIC 3024",
    "url": "https://www.homely.com.au/homes/23-calico-court-wyndham-vale-vic-3024/12985137",
    "score": 45,
    "bonus": 5,
    "total": 50,
-   "price_low": 621539,
-   "price_high": 621539,
+   "price_low": 621486,
+   "price_high": 621486,
    "price_display": "CONTACT AGENTS",
    "land": null,
    "beds": 4,
@@ -7502,7 +7460,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 131405,
+   "upfront": 131382,
    "fits": false,
    "lat": -37.8669875,
    "lon": 144.616388,
@@ -7511,7 +7469,7 @@
     "homely"
    ],
    "suburb": "Wyndham Vale",
-   "price_mid": 621539.0,
+   "price_mid": 621486.0,
    "is_new": false
   },
   {
@@ -8753,7 +8711,7 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 530000.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 160,
@@ -9494,7 +9452,7 @@
    "is_new": false
   },
   {
-   "idx": 243,
+   "idx": 244,
    "address": "11 Livingstone Square, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/11-livingstone-square-point-cook-vic-3030/13792201",
    "score": 45,
@@ -9535,7 +9493,7 @@
    "is_new": false
   },
   {
-   "idx": 245,
+   "idx": 246,
    "address": "94 Waterheaven Boulevard, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/94-waterheaven-boulevard-point-cook-vic-3030/13782316",
    "score": 45,
@@ -9576,7 +9534,7 @@
    "is_new": false
   },
   {
-   "idx": 253,
+   "idx": 254,
    "address": "14 Silverbay Avenue, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/14-silverbay-avenue-point-cook-vic-3030/13771433",
    "score": 45,
@@ -9618,7 +9576,7 @@
    "is_new": false
   },
   {
-   "idx": 254,
+   "idx": 255,
    "address": "5 Pilatus Crescent, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/5-pilatus-crescent-point-cook-vic-3030/13771093",
    "score": 45,
@@ -9659,7 +9617,7 @@
    "is_new": false
   },
   {
-   "idx": 257,
+   "idx": 258,
    "address": "7 Marshall Terrace, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/7-marshall-terrace-point-cook-vic-3030/13764417",
    "score": 45,
@@ -9700,7 +9658,7 @@
    "is_new": false
   },
   {
-   "idx": 258,
+   "idx": 259,
    "address": "5 Esperance Place, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/5-esperance-place-point-cook-vic-3030/13763585",
    "score": 45,
@@ -9741,7 +9699,7 @@
    "is_new": false
   },
   {
-   "idx": 259,
+   "idx": 260,
    "address": "21 Tackle Drive, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/21-tackle-drive-point-cook-vic-3030/13763495",
    "score": 45,
@@ -9782,7 +9740,7 @@
    "is_new": false
   },
   {
-   "idx": 261,
+   "idx": 262,
    "address": "39 Dargy Amble, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/39-dargy-amble-point-cook-vic-3030/13758167",
    "score": 45,
@@ -9824,7 +9782,7 @@
    "is_new": false
   },
   {
-   "idx": 262,
+   "idx": 263,
    "address": "13a Tennant Street, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/13a-tennant-street-point-cook-vic-3030/13759703",
    "score": 45,
@@ -9866,7 +9824,7 @@
    "is_new": false
   },
   {
-   "idx": 263,
+   "idx": 264,
    "address": "35 Columbus Street, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/35-columbus-street-point-cook-vic-3030/13758538",
    "score": 45,
@@ -9907,7 +9865,7 @@
    "is_new": false
   },
   {
-   "idx": 265,
+   "idx": 266,
    "address": "14 Palace Road, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/14-palace-road-point-cook-vic-3030/13752208",
    "score": 45,
@@ -9948,7 +9906,7 @@
    "is_new": false
   },
   {
-   "idx": 268,
+   "idx": 269,
    "address": "28 Scenic Drive, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/28-scenic-drive-18338685/",
    "score": 45,
@@ -9989,7 +9947,7 @@
    "is_new": false
   },
   {
-   "idx": 270,
+   "idx": 271,
    "address": "12 Saltmarsh Crescent, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/12-saltmarsh-crescent-18314680/",
    "score": 45,
@@ -10030,7 +9988,7 @@
    "is_new": false
   },
   {
-   "idx": 271,
+   "idx": 272,
    "address": "24 Bensonhurst Parade, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/24-bensonhurst-parade-18314173/",
    "score": 45,
@@ -10071,7 +10029,7 @@
    "is_new": false
   },
   {
-   "idx": 274,
+   "idx": 275,
    "address": "18 Malaga Street, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/18-malaga-street-18312687/",
    "score": 45,
@@ -10112,7 +10070,7 @@
    "is_new": false
   },
   {
-   "idx": 275,
+   "idx": 276,
    "address": "7 Foxall Walk, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/7-foxall-walk-18312228/",
    "score": 45,
@@ -10153,7 +10111,7 @@
    "is_new": false
   },
   {
-   "idx": 277,
+   "idx": 278,
    "address": "58 Bliss Street, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/58-bliss-street-18309781/",
    "score": 45,
@@ -10275,6 +10233,47 @@
    "suburb": "Greenvale",
    "price_mid": 950000.0,
    "is_new": false
+  },
+  {
+   "idx": 70,
+   "address": "29 Banks Drive, Diggers Rest VIC 3427",
+   "url": "https://www.homely.com.au/homes/29-banks-drive-diggers-rest-vic-3427/13793986",
+   "score": 45,
+   "bonus": 0,
+   "total": 45,
+   "price_low": 570000.0,
+   "price_high": 600000.0,
+   "price_display": "$570,000 - $600,000",
+   "land": null,
+   "beds": 3,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 119450,
+   "fits": false,
+   "lat": -37.6193903,
+   "lon": 144.7017318,
+   "listed_on": null,
+   "sources": [
+    "homely"
+   ],
+   "suburb": "Diggers Rest",
+   "price_mid": 585000.0,
+   "is_new": true
   },
   {
    "idx": 93,
@@ -10612,9 +10611,9 @@
    "score": 45,
    "bonus": 0,
    "total": 45,
-   "price_low": 595000.0,
-   "price_high": 625000.0,
-   "price_display": "E.S.R $595,000 - $625,000",
+   "price_low": 711890,
+   "price_high": 711890,
+   "price_display": "Open Tuesday at 5:30 pm",
    "land": null,
    "beds": 3,
    "baths": 2,
@@ -10634,7 +10633,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 126561,
+   "upfront": 173012,
    "fits": false,
    "lat": -37.6091575,
    "lon": 144.9238894,
@@ -10644,7 +10643,7 @@
     "view.com.au"
    ],
    "suburb": "Craigieburn",
-   "price_mid": 610000.0,
+   "price_mid": 711890.0,
    "is_new": false
   },
   {
@@ -11559,6 +11558,47 @@
   },
   {
    "idx": 240,
+   "address": "522 Vintage Street, Greenvale VIC 3059",
+   "url": "https://view.com.au/property/vic/greenvale-3059/522-vintage-street-18345648/",
+   "score": 45,
+   "bonus": 0,
+   "total": 45,
+   "price_low": 844108.0,
+   "price_high": 844108.0,
+   "price_display": "$844,108",
+   "land": 350,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 216988,
+   "fits": false,
+   "lat": -37.636528,
+   "lon": 144.879744,
+   "listed_on": "2026-12-20",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Greenvale",
+   "price_mid": 844108.0,
+   "is_new": false
+  },
+  {
+   "idx": 241,
    "address": "212 Verdenia Drive, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/212-verdenia-drive-18345553/",
    "score": 45,
@@ -11605,9 +11645,9 @@
    "score": 29,
    "bonus": 0,
    "total": 29,
-   "price_low": 599000.0,
+   "price_low": 595000.0,
    "price_high": 599000.0,
-   "price_display": "Under Offer | $599,000",
+   "price_display": "SOLD $595k! | $599,000",
    "land": 144,
    "beds": 3,
    "baths": 2,
@@ -11627,7 +11667,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 122250,
+   "upfront": 121850,
    "fits": false,
    "lat": -37.6225335,
    "lon": 144.8911424,
@@ -11637,7 +11677,7 @@
     "view.com.au"
    ],
    "suburb": "Greenvale",
-   "price_mid": 599000.0,
+   "price_mid": 597000.0,
    "is_new": false
   }
  ]
