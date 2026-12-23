@@ -1,4 +1,4 @@
-# Melbourne deal scan — 2026-12-22
+# Melbourne deal scan — 2026-12-23
 
 Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs assume a 20% deposit). Sources: homely.com.au + view.com.au, 8 suburbs scanned (preference for western suburbs, marked with a bonus below).
 
@@ -14,21 +14,6 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 **Score breakdown (points, not facts)** — land/size 30/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
 **Est. upfront cash needed**: $130,098 (deposit $123,690 + stamp duty $3,958 + LMI $0 + other costs $2,450)
-
----
-
-## 44 Abercarn Avenue, Craigieburn VIC 3064
-[View listing](https://www.homely.com.au/homes/44-abercarn-avenue-craigieburn-vic-3064/13606861)
-**Score: 75/100** · $730,000–$760,000 (agent: “$730,000 - $760,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
-
-- Land: 650m² (need 400m²+)
-- Beds/baths/car: 4 / 2 / 2
-- Independent value estimate: Not available from this source
-- Overlay flags: Not available from this source
-
-**Score breakdown (points, not facts)** — land/size 30/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
-
-**Est. upfront cash needed**: $189,894 (deposit $149,000 + stamp duty $38,444 + LMI $0 + other costs $2,450)
 
 ---
 
@@ -62,21 +47,6 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## LOT 2246 Hunza Road, Truganina VIC 3029
-[View listing](https://www.homely.com.au/homes/lot-2246-hunza-road-truganina-vic-3029/13775889)
-**Score: 55/100 (+5 west-side bonus)** · $719,156–$719,156 (agent: “$719,156”) · ✅ Available · 🆕 New build · ✅ fits criteria
-
-- Land: 400m² (need 400m²+)
-- Beds/baths/car: 4 / 2 / 2
-- Independent value estimate: Not available from this source
-- Overlay flags: Not available from this source
-
-**Score breakdown (points, not facts)** — land/size 0/30, value vs estimate 15.0/30, build condition 20/20, availability 20/20
-
-**Est. upfront cash needed**: $176,642 (deposit $143,831 + stamp duty $30,360 + LMI $0 + other costs $2,450)
-
----
-
 ## 49 Mcdougall Place, Truganina VIC 3029
 [View listing](https://www.homely.com.au/homes/49-mcdougall-place-truganina-vic-3029/13791433)
 **Score: 54/100 (+5 west-side bonus)** · $690,000–$730,000 (agent: “$690,000 - $730,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
@@ -92,18 +62,18 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## 10 Archie Drive, Bonnie Brook VIC 3335
-[View listing](https://www.homely.com.au/homes/10-archie-drive-bonnie-brook-vic-3335/12368044)
-**Score: 58/100** · $696,819–$696,819 (agent: “Contact Agent”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+## 44 Abercarn Avenue, Craigieburn VIC 3064
+[View listing](https://www.homely.com.au/homes/44-abercarn-avenue-craigieburn-vic-3064/13606861)
+**Score: 59/100** · $730,000–$760,000 (agent: “$730,000 - $760,000”) · ⚠️ Under offer · 🏗️ Build year unknown · ✅ fits criteria
 
-- Land: 512m² (need 400m²+)
+- Land: 650m² (need 400m²+)
 - Beds/baths/car: 4 / 2 / 2
 - Independent value estimate: Not available from this source
 - Overlay flags: Not available from this source
 
-**Score breakdown (points, not facts)** — land/size 13.4/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
+**Score breakdown (points, not facts)** — land/size 30/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 4.0/20
 
-**Est. upfront cash needed**: $165,618 (deposit $139,364 + stamp duty $23,804 + LMI $0 + other costs $2,450)
+**Est. upfront cash needed**: $189,894 (deposit $149,000 + stamp duty $38,444 + LMI $0 + other costs $2,450)
 
 ---
 
@@ -179,5 +149,35 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 **Score breakdown (points, not facts)** — land/size 9.2/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
 **Est. upfront cash needed**: $174,560 (deposit $143,000 + stamp duty $29,110 + LMI $0 + other costs $2,450)
+
+---
+
+## LOT 2523 Westdahl Street, Truganina VIC 3029
+[View listing](https://view.com.au/property/vic/truganina-3029/lot-2523-westdahl-street-18332738/)
+**Score: 48/100 (+5 west-side bonus)** · $689,920–$689,920 (agent: “$689,920”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+
+- Land: 427m² (need 400m²+)
+- Beds/baths/car: 4 / 2 / 2
+- Independent value estimate: Not available from this source
+- Overlay flags: Not available from this source
+
+**Score breakdown (points, not facts)** — land/size 3.2/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
+
+**Est. upfront cash needed**: $162,294 (deposit $137,984 + stamp duty $21,860 + LMI $0 + other costs $2,450)
+
+---
+
+## 26 Laurence Way, Tarneit VIC 3029
+[View listing](https://www.homely.com.au/homes/26-laurence-way-tarneit-vic-3029/12579869)
+**Score: 48/100 (+5 west-side bonus)** · $599,000–$640,000 (agent: “$599,000 - $640,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+
+- Land: 421m² (need 400m²+)
+- Beds/baths/car: 4 / 2 / 2
+- Independent value estimate: Not available from this source
+- Overlay flags: Not available from this source
+
+**Score breakdown (points, not facts)** — land/size 2.5/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
+
+**Est. upfront cash needed**: $130,541 (deposit $123,900 + stamp duty $4,191 + LMI $0 + other costs $2,450)
 
 ---
