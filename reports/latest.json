@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T00:00:00+00:00",
- "date": "2026-12-25",
+ "generated_at": "2026-12-25T23:47:38+00:00",
+ "date": "2026-12-26",
  "fetch_failed": false,
  "criteria": {
   "budget_min": 600000,
@@ -26,7 +26,7 @@
  },
  "listings": [
   {
-   "idx": 67,
+   "idx": 66,
    "address": "11 Denbigh Court, Keilor VIC 3036",
    "url": "https://www.homely.com.au/homes/11-denbigh-court-keilor-vic-3036/13170144",
    "score": 75,
@@ -67,7 +67,7 @@
    "is_new": false
   },
   {
-   "idx": 73,
+   "idx": 79,
    "address": "11 Sica Court, Sydenham VIC 3037",
    "url": "https://www.homely.com.au/homes/11-sica-court-sydenham-vic-3037/13799186",
    "score": 75,
@@ -105,10 +105,10 @@
    ],
    "suburb": "Sydenham",
    "price_mid": 900000.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 105,
+   "idx": 106,
    "address": "31 Rosina Drive, Melton VIC 3337",
    "url": "https://view.com.au/property/vic/melton-3337/31-rosina-drive-18339789/",
    "score": 75,
@@ -149,7 +149,7 @@
    "is_new": false
   },
   {
-   "idx": 141,
+   "idx": 142,
    "address": "9 MacLean Court, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/9-maclean-court-tarneit-vic-3029/11844570",
    "score": 75,
@@ -190,7 +190,7 @@
    "is_new": false
   },
   {
-   "idx": 263,
+   "idx": 265,
    "address": "5 Buckmaster Grange, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/5-buckmaster-grange-point-cook-vic-3030/13770135",
    "score": 75,
@@ -232,7 +232,7 @@
    "is_new": false
   },
   {
-   "idx": 274,
+   "idx": 276,
    "address": "5 Glastonbury Circuit, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/5-glastonbury-circuit-point-cook-vic-3030/13752082",
    "score": 75,
@@ -274,7 +274,7 @@
    "is_new": false
   },
   {
-   "idx": 277,
+   "idx": 279,
    "address": "16 Seaview Point, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/16-seaview-point-18314806/",
    "score": 75,
@@ -315,7 +315,7 @@
    "is_new": false
   },
   {
-   "idx": 284,
+   "idx": 286,
    "address": "8 Spinnaker Rise, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/8-spinnaker-rise-18309126/",
    "score": 75,
@@ -356,7 +356,7 @@
    "is_new": false
   },
   {
-   "idx": 80,
+   "idx": 85,
    "address": "5 Alvaston Street, Deer Park VIC 3023",
    "url": "https://www.homely.com.au/homes/5-alvaston-street-deer-park-vic-3023/13798092",
    "score": 74,
@@ -394,10 +394,10 @@
    ],
    "suburb": "Deer Park",
    "price_mid": 690000.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 183,
+   "idx": 184,
    "address": "31 Azure Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/31-azure-drive-18326199/",
    "score": 74,
@@ -438,7 +438,7 @@
    "is_new": false
   },
   {
-   "idx": 255,
+   "idx": 257,
    "address": "40 Willowgreen Way, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/40-willowgreen-way-point-cook-vic-3030/13777859",
    "score": 74,
@@ -480,7 +480,7 @@
    "is_new": false
   },
   {
-   "idx": 256,
+   "idx": 258,
    "address": "4 Cooinda Way, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/4-cooinda-way-point-cook-vic-3030/13776826",
    "score": 74,
@@ -521,7 +521,7 @@
    "is_new": false
   },
   {
-   "idx": 116,
+   "idx": 117,
    "address": "19 Waterways Boulevard, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/19-waterways-boulevard-williams-landing-vic-3/13629378",
    "score": 72,
@@ -562,7 +562,130 @@
    "is_new": false
   },
   {
-   "idx": 257,
+   "idx": 71,
+   "address": "17 Wakool Avenue, Deer Park VIC 3023",
+   "url": "https://www.homely.com.au/homes/17-wakool-avenue-deer-park-vic-3023/13800430",
+   "score": 71,
+   "bonus": 5,
+   "total": 76,
+   "price_low": 690000,
+   "price_high": 690000,
+   "price_display": "Grand Open Saturday 9th at 10:45am - 11:30am",
+   "land": 697,
+   "beds": 4,
+   "baths": 2,
+   "cars": 7,
+   "status": "Auction scheduled",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 30,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 16.0
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 162332,
+   "fits": true,
+   "lat": -37.7744134,
+   "lon": 144.7677642,
+   "listed_on": null,
+   "sources": [
+    "homely"
+   ],
+   "suburb": "Deer Park",
+   "price_mid": 690000.0,
+   "is_new": true
+  },
+  {
+   "idx": 72,
+   "address": "1 Wood Street, Deer Park VIC 3023",
+   "url": "https://www.homely.com.au/homes/1-wood-street-deer-park-vic-3023/13237705",
+   "score": 71,
+   "bonus": 5,
+   "total": 76,
+   "price_low": 690000,
+   "price_high": 690000,
+   "price_display": "Grand open Saturday 9th at 12:15pm - 12:45pm",
+   "land": 1015,
+   "beds": 5,
+   "baths": 1,
+   "cars": 9,
+   "status": "Auction scheduled",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 30,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 16.0
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 162332,
+   "fits": true,
+   "lat": -37.7762839,
+   "lon": 144.7731741,
+   "listed_on": null,
+   "sources": [
+    "homely"
+   ],
+   "suburb": "Deer Park",
+   "price_mid": 690000.0,
+   "is_new": true
+  },
+  {
+   "idx": 73,
+   "address": "8 Edward Street, Deer Park VIC 3023",
+   "url": "https://www.homely.com.au/homes/8-edward-street-deer-park-vic-3023/13522717",
+   "score": 71,
+   "bonus": 5,
+   "total": 76,
+   "price_low": 690000,
+   "price_high": 690000,
+   "price_display": "Grand Open Saturday 9th 11:30am - 12:00pm",
+   "land": 702,
+   "beds": 3,
+   "baths": 1,
+   "cars": 2,
+   "status": "Auction scheduled",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 30,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 16.0
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 162332,
+   "fits": true,
+   "lat": -37.774915,
+   "lon": 144.7670589,
+   "listed_on": null,
+   "sources": [
+    "homely"
+   ],
+   "suburb": "Deer Park",
+   "price_mid": 690000.0,
+   "is_new": true
+  },
+  {
+   "idx": 259,
    "address": "33 Yuruga Boulevard, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/33-yuruga-boulevard-point-cook-vic-3030/13775572",
    "score": 71,
@@ -603,7 +726,7 @@
    "is_new": false
   },
   {
-   "idx": 212,
+   "idx": 213,
    "address": "68 Yarcombe Cresent, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/68-yarcombe-cresent-18301517/",
    "score": 75,
@@ -644,7 +767,7 @@
    "is_new": false
   },
   {
-   "idx": 216,
+   "idx": 217,
    "address": "1 Corringa Way, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/1-corringa-way-18299216/",
    "score": 75,
@@ -685,7 +808,7 @@
    "is_new": false
   },
   {
-   "idx": 218,
+   "idx": 219,
    "address": "111 Bridgewater Road, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/111-bridgewater-road-18298631/",
    "score": 75,
@@ -726,7 +849,7 @@
    "is_new": false
   },
   {
-   "idx": 220,
+   "idx": 221,
    "address": "36 Stockton Street, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/36-stockton-street-18293891/",
    "score": 75,
@@ -767,7 +890,7 @@
    "is_new": false
   },
   {
-   "idx": 223,
+   "idx": 224,
    "address": "30 Arkley Drive, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/30-arkley-drive-greenvale-vic-3059/13793604",
    "score": 75,
@@ -809,7 +932,7 @@
    "is_new": false
   },
   {
-   "idx": 248,
+   "idx": 250,
    "address": "2 Queensferry Place, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/2-queensferry-place-18343522/",
    "score": 75,
@@ -850,7 +973,7 @@
    "is_new": false
   },
   {
-   "idx": 244,
+   "idx": 245,
    "address": "13 Silvan Tce, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/13-silvan-tce-greenvale-vic-3059/13741677",
    "score": 73,
@@ -891,24 +1014,24 @@
    "is_new": false
   },
   {
-   "idx": 85,
-   "address": "24 Galilee Boulevard, Harkness VIC 3337",
-   "url": "https://www.homely.com.au/homes/24-galilee-boulevard-harkness-vic-3337/13795078",
-   "score": 71,
-   "bonus": 0,
+   "idx": 69,
+   "address": "44 Hemsley Drive, Deer Park VIC 3023",
+   "url": "https://www.homely.com.au/homes/44-hemsley-drive-deer-park-vic-3023/13800433",
+   "score": 66,
+   "bonus": 5,
    "total": 71,
-   "price_low": 549000.0,
-   "price_high": 599000.0,
-   "price_display": "$549,000 - $599,000",
-   "land": 682,
-   "beds": 3,
+   "price_low": 690000,
+   "price_high": 690000,
+   "price_display": "Grand open Saturday 9th at 10am - 10:45am",
+   "land": 607,
+   "beds": 4,
    "baths": 2,
-   "cars": 1,
+   "cars": 2,
    "status": "Auction scheduled",
    "build_year": null,
    "is_new_home": false,
    "breakdown": {
-    "land": 30,
+    "land": 24.8,
     "build": 10.0,
     "value": 15.0,
     "status": 16.0
@@ -919,20 +1042,20 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 117250,
+   "upfront": 162332,
    "fits": true,
-   "lat": -37.6698979,
-   "lon": 144.5649804,
+   "lat": -37.7767683,
+   "lon": 144.7673592,
    "listed_on": null,
    "sources": [
     "homely"
    ],
-   "suburb": "Harkness",
-   "price_mid": 574000.0,
-   "is_new": false
+   "suburb": "Deer Park",
+   "price_mid": 690000.0,
+   "is_new": true
   },
   {
-   "idx": 204,
+   "idx": 205,
    "address": "8 Mitford Crescent, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/8-mitford-crescent-craigieburn-vic-3064/13744241",
    "score": 71,
@@ -974,7 +1097,7 @@
    "is_new": false
   },
   {
-   "idx": 224,
+   "idx": 225,
    "address": "10 Inverness Mews, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/10-inverness-mews-greenvale-vic-3059/13793336",
    "score": 71,
@@ -1016,7 +1139,7 @@
    "is_new": false
   },
   {
-   "idx": 264,
+   "idx": 266,
    "address": "8 Beaurepaire Drive, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/8-beaurepaire-drive-point-cook-vic-3030/13768622",
    "score": 66,
@@ -1058,7 +1181,48 @@
    "is_new": false
   },
   {
-   "idx": 259,
+   "idx": 70,
+   "address": "96 Millbank Drive, Deer Park VIC 3023",
+   "url": "https://www.homely.com.au/homes/96-millbank-drive-deer-park-vic-3023/13800429",
+   "score": 65,
+   "bonus": 5,
+   "total": 70,
+   "price_low": 690000,
+   "price_high": 690000,
+   "price_display": "Grand Open Saturday 9th at 11:30am - 12:15pm",
+   "land": 604,
+   "beds": 4,
+   "baths": 1,
+   "cars": 2,
+   "status": "Auction scheduled",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 24.5,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 16.0
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 162332,
+   "fits": true,
+   "lat": -37.7632478,
+   "lon": 144.7656634,
+   "listed_on": null,
+   "sources": [
+    "homely"
+   ],
+   "suburb": "Deer Park",
+   "price_mid": 690000.0,
+   "is_new": true
+  },
+  {
+   "idx": 261,
    "address": "41 Bensonhurst Parade, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/41-bensonhurst-parade-point-cook-vic-3030/13772721",
    "score": 65,
@@ -1099,7 +1263,7 @@
    "is_new": false
   },
   {
-   "idx": 160,
+   "idx": 162,
    "address": "56 Holstein Crescent, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/56-holstein-crescent-tarneit-vic-3029/13786710",
    "score": 64,
@@ -1140,7 +1304,7 @@
    "is_new": false
   },
   {
-   "idx": 199,
+   "idx": 200,
    "address": "3 Bridgehaven Drive, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/3-bridgehaven-drive-craigieburn-vic-3064/13758382",
    "score": 66,
@@ -1181,7 +1345,7 @@
    "is_new": false
   },
   {
-   "idx": 109,
+   "idx": 110,
    "address": "2 Thornbury Way, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/2-thornbury-way-williams-landing-vic-3027/13788882",
    "score": 60,
@@ -1223,7 +1387,7 @@
    "is_new": false
   },
   {
-   "idx": 272,
+   "idx": 274,
    "address": "1 Orpheus  Street, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/1-orpheus-street-point-cook-vic-3030/13756715",
    "score": 60,
@@ -1265,7 +1429,7 @@
    "is_new": false
   },
   {
-   "idx": 128,
+   "idx": 129,
    "address": "80 Urban Drive, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/80-urban-drive-williams-landing-vic-3027/13403561",
    "score": 59,
@@ -1307,7 +1471,7 @@
    "is_new": false
   },
   {
-   "idx": 110,
+   "idx": 111,
    "address": "19 Quadrant approach, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/19-quadrant-approach-williams-landing-vic-302/13787971",
    "score": 58,
@@ -1349,7 +1513,7 @@
    "is_new": false
   },
   {
-   "idx": 121,
+   "idx": 122,
    "address": "18 Mallard Close, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/18-mallard-close-williams-landing-vic-3027/13527415",
    "score": 58,
@@ -1391,7 +1555,7 @@
    "is_new": false
   },
   {
-   "idx": 143,
+   "idx": 145,
    "address": "7 Redcliffe Parade, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/7-redcliffe-parade-tarneit-vic-3029/13799985",
    "score": 58,
@@ -1429,10 +1593,10 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 720000.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 252,
+   "idx": 254,
    "address": "16 Whitlam Green, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/16-whitlam-green-point-cook-vic-3030/13786784",
    "score": 58,
@@ -1474,7 +1638,7 @@
    "is_new": false
   },
   {
-   "idx": 268,
+   "idx": 270,
    "address": "7 Marrang Way, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/7-marrang-way-point-cook-vic-3030/13763494",
    "score": 58,
@@ -1515,7 +1679,7 @@
    "is_new": false
   },
   {
-   "idx": 283,
+   "idx": 285,
    "address": "21 Riverglades Drive, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/21-riverglades-drive-18312222/",
    "score": 58,
@@ -1556,7 +1720,7 @@
    "is_new": false
   },
   {
-   "idx": 194,
+   "idx": 195,
    "address": "20 Eagleview Way, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/20-eagleview-way-craigieburn-vic-3064/13428902",
    "score": 62,
@@ -1597,7 +1761,7 @@
    "is_new": false
   },
   {
-   "idx": 75,
+   "idx": 81,
    "address": "Lot 251 Jackfruit Street, Thornhill Park VIC 3335",
    "url": "https://www.homely.com.au/homes/lot-251-jackfruit-street-thornhill-park-vic-3/13799044",
    "score": 61,
@@ -1635,10 +1799,52 @@
    ],
    "suburb": "Thornhill Park",
    "price_mid": 730969.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 1,
+   "address": "Lot 2417 Craycroft Road, Truganina VIC 3029",
+   "url": "https://www.homely.com.au/homes/lot-2417-craycroft-road-truganina-vic-3029/13800248",
+   "score": 55,
+   "bonus": 5,
+   "total": 60,
+   "price_low": 697120.0,
+   "price_high": 697120.0,
+   "price_display": "$697,120",
+   "land": 389,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": true,
+   "breakdown": {
+    "land": 0,
+    "build": 20,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 165764,
+   "fits": false,
+   "lat": -37.8208705,
+   "lon": 144.6944256,
+   "listed_on": "2026-12-25",
+   "sources": [
+    "homely",
+    "view.com.au"
+   ],
+   "suburb": "Truganina",
+   "price_mid": 697120.0,
+   "is_new": false
+  },
+  {
+   "idx": 2,
    "address": "14 Aliso Street, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/14-aliso-street-truganina-vic-3029/13796678",
    "score": 55,
@@ -1680,7 +1886,7 @@
    "is_new": false
   },
   {
-   "idx": 2,
+   "idx": 3,
    "address": "Lot 2514 13 Amiata Drive, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-2514-13-amiata-drive-truganina-vic-3029/13796386",
    "score": 55,
@@ -1722,7 +1928,7 @@
    "is_new": false
   },
   {
-   "idx": 11,
+   "idx": 12,
    "address": "1738 14 Lahar Road, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/1738-14-lahar-road-truganina-vic-3029/13781182",
    "score": 55,
@@ -1764,7 +1970,7 @@
    "is_new": false
   },
   {
-   "idx": 12,
+   "idx": 13,
    "address": "2246 9 Hunza Road, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/2246-9-hunza-road-truganina-vic-3029/13781181",
    "score": 55,
@@ -1806,7 +2012,7 @@
    "is_new": false
   },
   {
-   "idx": 13,
+   "idx": 14,
    "address": "2324 Kalanka Avenue, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/2324-kalanka-avenue-truganina-vic-3029/13780957",
    "score": 55,
@@ -1847,7 +2053,7 @@
    "is_new": false
   },
   {
-   "idx": 14,
+   "idx": 15,
    "address": "Lot 51324 Yamuna Street (Mar-May 27), Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-51324-yamuna-street-mar-may-27-truganina/13780809",
    "score": 55,
@@ -1888,7 +2094,7 @@
    "is_new": false
   },
   {
-   "idx": 15,
+   "idx": 16,
    "address": "Lot 51440 Danube Rd, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-51440-danube-rd-truganina-vic-3029/13780704",
    "score": 55,
@@ -1930,7 +2136,7 @@
    "is_new": false
   },
   {
-   "idx": 16,
+   "idx": 17,
    "address": "2340 Pandini Drive, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/2340-pandini-drive-truganina-vic-3029/13780324",
    "score": 55,
@@ -1971,7 +2177,7 @@
    "is_new": false
   },
   {
-   "idx": 17,
+   "idx": 18,
    "address": "3121 Aracar Street, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/3121-aracar-street-truganina-vic-3029/13780304",
    "score": 55,
@@ -2012,7 +2218,7 @@
    "is_new": false
   },
   {
-   "idx": 18,
+   "idx": 19,
    "address": "2418 Craycroft Road, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/2418-craycroft-road-truganina-vic-3029/13780305",
    "score": 55,
@@ -2054,7 +2260,7 @@
    "is_new": false
   },
   {
-   "idx": 19,
+   "idx": 20,
    "address": "51364 Willard Road, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/51364-willard-road-truganina-vic-3029/13780303",
    "score": 55,
@@ -2096,7 +2302,7 @@
    "is_new": false
   },
   {
-   "idx": 20,
+   "idx": 21,
    "address": "Lot 51442 Danube Rd, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-51442-danube-rd-truganina-vic-3029/13778477",
    "score": 55,
@@ -2138,48 +2344,7 @@
    "is_new": false
   },
   {
-   "idx": 23,
-   "address": "LOT 2213 Tursuli Drive, Truganina VIC 3029",
-   "url": "https://www.homely.com.au/homes/lot-2213-tursuli-drive-truganina-vic-3029/13775897",
-   "score": 55,
-   "bonus": 5,
-   "total": 60,
-   "price_low": 676920.0,
-   "price_high": 676920.0,
-   "price_display": "$676,920",
-   "land": 350,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": true,
-   "breakdown": {
-    "land": 0,
-    "build": 20,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 156133,
-   "fits": false,
-   "lat": -37.8208705,
-   "lon": 144.6944256,
-   "listed_on": null,
-   "sources": [
-    "homely"
-   ],
-   "suburb": "Truganina",
-   "price_mid": 676920.0,
-   "is_new": false
-  },
-  {
-   "idx": 40,
+   "idx": 39,
    "address": "Lot 120 Socket Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/lot-120-socket-drive-rockbank-vic-3335/13776787",
    "score": 55,
@@ -2221,7 +2386,7 @@
    "is_new": false
   },
   {
-   "idx": 47,
+   "idx": 46,
    "address": "Lot 120 Atlas estate (Q1,27), Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/lot-120-atlas-estate-q127-rockbank-vic-3335/13707947",
    "score": 55,
@@ -2263,7 +2428,7 @@
    "is_new": false
   },
   {
-   "idx": 48,
+   "idx": 47,
    "address": "119 Socket Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/119-socket-drive-rockbank-vic-3335/13703365",
    "score": 55,
@@ -2305,7 +2470,7 @@
    "is_new": false
   },
   {
-   "idx": 49,
+   "idx": 48,
    "address": "123 Socket Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/123-socket-drive-rockbank-vic-3335/13703187",
    "score": 55,
@@ -2346,7 +2511,7 @@
    "is_new": false
   },
   {
-   "idx": 50,
+   "idx": 49,
    "address": "128 Socket Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/128-socket-drive-rockbank-vic-3335/13703137",
    "score": 55,
@@ -2387,7 +2552,48 @@
    "is_new": false
   },
   {
-   "idx": 71,
+   "idx": 74,
+   "address": "Lot 4327 Draycott Street, Wyndham Vale VIC 3024",
+   "url": "https://www.homely.com.au/homes/lot-4327-draycott-street-wyndham-vale-vic-302/13800251",
+   "score": 55,
+   "bonus": 5,
+   "total": 60,
+   "price_low": 673776.0,
+   "price_high": 673776.0,
+   "price_display": "$673,776",
+   "land": 263,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": true,
+   "breakdown": {
+    "land": 0,
+    "build": 20,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 154664,
+   "fits": false,
+   "lat": -37.8383852,
+   "lon": 144.5976673,
+   "listed_on": null,
+   "sources": [
+    "homely"
+   ],
+   "suburb": "Wyndham Vale",
+   "price_mid": 673776.0,
+   "is_new": false
+  },
+  {
+   "idx": 77,
    "address": "9 Sherwood Place, Melton West VIC 3337",
    "url": "https://www.homely.com.au/homes/9-sherwood-place-melton-west-vic-3337/13799494",
    "score": 55,
@@ -2425,10 +2631,10 @@
    ],
    "suburb": "Melton West",
    "price_mid": 594000.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 79,
+   "idx": 84,
    "address": "Lot 121 Climbing Drive, Wyndham Vale VIC 3024",
    "url": "https://www.homely.com.au/homes/lot-121-climbing-drive-wyndham-vale-vic-3024/13798300",
    "score": 55,
@@ -2466,10 +2672,51 @@
    ],
    "suburb": "Wyndham Vale",
    "price_mid": 640000.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 144,
+   "address": "Lot 173 Nascent Drive, Tarneit VIC 3029",
+   "url": "https://www.homely.com.au/homes/lot-173-nascent-drive-tarneit-vic-3029/13800363",
+   "score": 55,
+   "bonus": 5,
+   "total": 60,
+   "price_low": 665701.0,
+   "price_high": 665701.0,
+   "price_display": "$665,701",
+   "land": 326,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": true,
+   "breakdown": {
+    "land": 0,
+    "build": 20,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 150926,
+   "fits": false,
+   "lat": -37.8208705,
+   "lon": 144.6944256,
+   "listed_on": null,
+   "sources": [
+    "homely"
+   ],
+   "suburb": "Tarneit",
+   "price_mid": 665701.0,
+   "is_new": false
+  },
+  {
+   "idx": 146,
    "address": "Lot 840 Lomatia Road, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-840-lomatia-road-tarneit-vic-3029/13799089",
    "score": 55,
@@ -2510,7 +2757,7 @@
    "is_new": false
   },
   {
-   "idx": 145,
+   "idx": 147,
    "address": "Lot 2418 Asteroid Street, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-2418-asteroid-street-tarneit-vic-3029/13799088",
    "score": 55,
@@ -2551,7 +2798,7 @@
    "is_new": false
   },
   {
-   "idx": 146,
+   "idx": 148,
    "address": "Lot 5704 Dilly Drive, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-5704-dilly-drive-tarneit-vic-3029/13799087",
    "score": 55,
@@ -2593,7 +2840,7 @@
    "is_new": false
   },
   {
-   "idx": 147,
+   "idx": 149,
    "address": "Lot 1130 Plumcot Loop, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-1130-plumcot-loop-tarneit-vic-3029/13798974",
    "score": 55,
@@ -2635,7 +2882,7 @@
    "is_new": false
   },
   {
-   "idx": 149,
+   "idx": 151,
    "address": "Lot 2440 Cathcart Ave, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-2440-cathcart-ave-tarneit-vic-3029/13798546",
    "score": 55,
@@ -2676,7 +2923,7 @@
    "is_new": false
   },
   {
-   "idx": 153,
+   "idx": 155,
    "address": "Lot 128 Brynmill Boulevard, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-128-brynmill-boulevard-tarneit-vic-3029/13791563",
    "score": 55,
@@ -2718,7 +2965,7 @@
    "is_new": false
   },
   {
-   "idx": 154,
+   "idx": 156,
    "address": "Lot 135 Ferryside Crescent, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-135-ferryside-crescent-tarneit-vic-3029/13791561",
    "score": 55,
@@ -2760,7 +3007,7 @@
    "is_new": false
   },
   {
-   "idx": 155,
+   "idx": 157,
    "address": "Lot 129 Brynmill Boulevard, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-129-brynmill-boulevard-tarneit-vic-3029/13791560",
    "score": 55,
@@ -2801,7 +3048,7 @@
    "is_new": false
   },
   {
-   "idx": 156,
+   "idx": 158,
    "address": "Lot 915 Meerkat Road, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-915-meerkat-road-tarneit-vic-3029/13789368",
    "score": 55,
@@ -2842,7 +3089,7 @@
    "is_new": false
   },
   {
-   "idx": 157,
+   "idx": 159,
    "address": "Lot 134 Ferryside Crescent, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-134-ferryside-crescent-tarneit-vic-3029/13788724",
    "score": 55,
@@ -2883,7 +3130,7 @@
    "is_new": false
   },
   {
-   "idx": 161,
+   "idx": 163,
    "address": "Lot 106 Tandao Road (titles q3 2027), Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-106-tandao-road-titles-q3-2027-tarneit-vi/13786048",
    "score": 55,
@@ -2924,7 +3171,7 @@
    "is_new": false
   },
   {
-   "idx": 162,
+   "idx": 164,
    "address": "Lot 105 Tandao Road (Titles Q3 2027), Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-105-tandao-road-titles-q3-2027-tarneit-vi/13786030",
    "score": 55,
@@ -2965,7 +3212,7 @@
    "is_new": false
   },
   {
-   "idx": 163,
+   "idx": 165,
    "address": "Lot 107 Tandao Road, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-107-tandao-road-tarneit-vic-3029/13782496",
    "score": 55,
@@ -3006,7 +3253,7 @@
    "is_new": false
   },
   {
-   "idx": 164,
+   "idx": 166,
    "address": "Lot 103 Tandao Road, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/lot-103-tandao-road-tarneit-vic-3029/13782458",
    "score": 55,
@@ -3047,48 +3294,7 @@
    "is_new": false
   },
   {
-   "idx": 165,
-   "address": "Lot 102 Tandao Road ( Q3 2027), Tarneit VIC 3029",
-   "url": "https://www.homely.com.au/homes/lot-102-tandao-road-q3-2027-tarneit-vic-3029/13782425",
-   "score": 55,
-   "bonus": 5,
-   "total": 60,
-   "price_low": 576464.0,
-   "price_high": 576464.0,
-   "price_display": "$576,464",
-   "land": 263,
-   "beds": 3,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": true,
-   "breakdown": {
-    "land": 0,
-    "build": 20,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 117743,
-   "fits": false,
-   "lat": -37.8208705,
-   "lon": 144.6944256,
-   "listed_on": null,
-   "sources": [
-    "homely"
-   ],
-   "suburb": "Tarneit",
-   "price_mid": 576464.0,
-   "is_new": false
-  },
-  {
-   "idx": 285,
+   "idx": 287,
    "address": "15 Carmen Road, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/15-carmen-road-18305106/",
    "score": 55,
@@ -3129,7 +3335,7 @@
    "is_new": false
   },
   {
-   "idx": 4,
+   "idx": 5,
    "address": "49 Mcdougall Place, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/49-mcdougall-place-truganina-vic-3029/13791433",
    "score": 54,
@@ -3171,7 +3377,7 @@
    "is_new": false
   },
   {
-   "idx": 111,
+   "idx": 112,
    "address": "64 Urban Drive, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/64-urban-drive-williams-landing-vic-3027/13737437",
    "score": 54,
@@ -3213,7 +3419,7 @@
    "is_new": false
   },
   {
-   "idx": 192,
+   "idx": 193,
    "address": "44 Abercarn Avenue, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/44-abercarn-avenue-craigieburn-vic-3064/13606861",
    "score": 59,
@@ -3254,7 +3460,7 @@
    "is_new": false
   },
   {
-   "idx": 237,
+   "idx": 238,
    "address": "6 Hawick Court, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/6-hawick-court-greenvale-vic-3059/13752572",
    "score": 59,
@@ -3296,7 +3502,7 @@
    "is_new": false
   },
   {
-   "idx": 254,
+   "idx": 256,
    "address": "131 Tom Roberts Parade, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/131-tom-roberts-parade-point-cook-vic-3030/13777862",
    "score": 54,
@@ -3338,7 +3544,7 @@
    "is_new": false
   },
   {
-   "idx": 258,
+   "idx": 260,
    "address": "8 Winjeel Avenue, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/8-winjeel-avenue-point-cook-vic-3030/13774967",
    "score": 54,
@@ -3380,48 +3586,7 @@
    "is_new": false
   },
   {
-   "idx": 82,
-   "address": "12 Willandra Loop, Caroline Springs VIC 3023",
-   "url": "https://www.homely.com.au/homes/12-willandra-loop-caroline-springs-vic-3023/13796567",
-   "score": 53,
-   "bonus": 5,
-   "total": 58,
-   "price_low": 770000.0,
-   "price_high": 840000.0,
-   "price_display": "$770,000 - $840,000",
-   "land": 504,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Auction scheduled",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 12.5,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 16.0
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 206820,
-   "fits": false,
-   "lat": -37.7520702,
-   "lon": 144.7328512,
-   "listed_on": null,
-   "sources": [
-    "homely"
-   ],
-   "suburb": "Caroline Springs",
-   "price_mid": 805000.0,
-   "is_new": false
-  },
-  {
-   "idx": 103,
+   "idx": 104,
    "address": "10 Archie Drive, Bonnie Brook VIC 3335",
    "url": "https://view.com.au/property/vic/bonnie-brook-3335/10-archie-drive-18340428/",
    "score": 58,
@@ -3462,7 +3627,48 @@
    "is_new": false
   },
   {
-   "idx": 286,
+   "idx": 246,
+   "address": "78 Blossom Drive, Greenvale VIC 3059",
+   "url": "https://view.com.au/property/vic/greenvale-3059/78-blossom-drive-18350956/",
+   "score": 58,
+   "bonus": 0,
+   "total": 58,
+   "price_low": 840000.0,
+   "price_high": 880000.0,
+   "price_display": "$840,000 - $880,000",
+   "land": 541,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Auction scheduled",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 16.9,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 16.0
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 221120,
+   "fits": false,
+   "lat": -37.627668,
+   "lon": 144.877876,
+   "listed_on": "2026-12-25",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Greenvale",
+   "price_mid": 860000.0,
+   "is_new": true
+  },
+  {
+   "idx": 288,
    "address": "24 Maldive Grove, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/24-maldive-grove-18302957/",
    "score": 53,
@@ -3544,7 +3750,7 @@
    "is_new": false
   },
   {
-   "idx": 131,
+   "idx": 132,
    "address": "95 Urban Drive, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/95-urban-drive-williams-landing-vic-3027/13236124",
    "score": 52,
@@ -3586,7 +3792,7 @@
    "is_new": false
   },
   {
-   "idx": 138,
+   "idx": 139,
    "address": "7 Greenfinch Court, Williams Landing VIC 3027",
    "url": "https://view.com.au/property/vic/williams-landing-3027/7-greenfinch-court-17855609/",
    "score": 52,
@@ -3627,7 +3833,7 @@
    "is_new": false
   },
   {
-   "idx": 260,
+   "idx": 262,
    "address": "23 Alverton Drive, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/23-alverton-drive-point-cook-vic-3030/13771650",
    "score": 52,
@@ -3668,7 +3874,7 @@
    "is_new": false
   },
   {
-   "idx": 21,
+   "idx": 22,
    "address": "27 Clearwater Rise Parade, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/27-clearwater-rise-parade-truganina-vic-3029/13778042",
    "score": 51,
@@ -3791,7 +3997,7 @@
    "is_new": false
   },
   {
-   "idx": 65,
+   "idx": 64,
    "address": "14 Carnation Drive, Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/14-carnation-drive-18266731/",
    "score": 51,
@@ -3832,7 +4038,7 @@
    "is_new": false
   },
   {
-   "idx": 86,
+   "idx": 87,
    "address": "49 Aspire Boulevard, Plumpton VIC 3335",
    "url": "https://view.com.au/property/vic/plumpton-3335/49-aspire-boulevard-17901060/",
    "score": 51,
@@ -3873,7 +4079,7 @@
    "is_new": false
   },
   {
-   "idx": 87,
+   "idx": 88,
    "address": "65 Litoria Drive, Plumpton VIC 3335",
    "url": "https://view.com.au/property/vic/plumpton-3335/65-litoria-drive-17846822/",
    "score": 51,
@@ -3914,7 +4120,7 @@
    "is_new": false
   },
   {
-   "idx": 91,
+   "idx": 92,
    "address": "42 Surround Circuit, Plumpton VIC 3335",
    "url": "https://view.com.au/property/vic/plumpton-3335/42-surround-circuit-17697750/",
    "score": 51,
@@ -3955,7 +4161,7 @@
    "is_new": false
   },
   {
-   "idx": 108,
+   "idx": 109,
    "address": "29 Hawker Street, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/29-hawker-street-williams-landing-vic-3027/13799399",
    "score": 51,
@@ -3996,7 +4202,7 @@
    "is_new": false
   },
   {
-   "idx": 159,
+   "idx": 161,
    "address": "15 Elsmore Street, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/15-elsmore-street-tarneit-vic-3029/13787616",
    "score": 51,
@@ -4037,7 +4243,7 @@
    "is_new": false
   },
   {
-   "idx": 174,
+   "idx": 175,
    "address": "10 Generosa Grove, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/10-generosa-grove-18334575/",
    "score": 51,
@@ -4078,7 +4284,7 @@
    "is_new": false
   },
   {
-   "idx": 250,
+   "idx": 252,
    "address": "93 Tristania Drive, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/93-tristania-drive-point-cook-vic-3030/13794277",
    "score": 51,
@@ -4120,7 +4326,7 @@
    "is_new": false
   },
   {
-   "idx": 276,
+   "idx": 278,
    "address": "14 Everly Way, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/14-everly-way-18320215/",
    "score": 51,
@@ -4161,7 +4367,7 @@
    "is_new": false
   },
   {
-   "idx": 280,
+   "idx": 282,
    "address": "23 Cabrini Street, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/23-cabrini-street-18313082/",
    "score": 51,
@@ -4202,7 +4408,7 @@
    "is_new": false
   },
   {
-   "idx": 3,
+   "idx": 4,
    "address": "Address available on request",
    "url": "https://www.homely.com.au/homes/truganina-vic-3029/13795713",
    "score": 55,
@@ -4243,7 +4449,7 @@
    "is_new": false
   },
   {
-   "idx": 70,
+   "idx": 76,
    "address": "Lot 506 Kibris Avenue, Fraser Rise VIC 3336",
    "url": "https://www.homely.com.au/homes/lot-506-kibris-avenue-fraser-rise-vic-3336/13799887",
    "score": 55,
@@ -4282,10 +4488,10 @@
    ],
    "suburb": "Fraser Rise",
    "price_mid": 579342.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 74,
+   "idx": 80,
    "address": "Lot 234 Yolanda Grove, Thornhill Park VIC 3335",
    "url": "https://www.homely.com.au/homes/lot-234-yolanda-grove-thornhill-park-vic-3335/13799046",
    "score": 55,
@@ -4323,51 +4529,10 @@
    ],
    "suburb": "Thornhill Park",
    "price_mid": 679075.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 76,
-   "address": "Lot 420 Racecourse Road, Fraser Rise VIC 3336",
-   "url": "https://www.homely.com.au/homes/lot-420-racecourse-road-fraser-rise-vic-3336/13798743",
-   "score": 55,
-   "bonus": 0,
-   "total": 55,
-   "price_low": 515460.0,
-   "price_high": 515460.0,
-   "price_display": "$515,460",
-   "land": 179,
-   "beds": 3,
-   "baths": 2,
-   "cars": 1,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": true,
-   "breakdown": {
-    "land": 0,
-    "build": 20,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 105542,
-   "fits": false,
-   "lat": -37.7194356,
-   "lon": 144.6993236,
-   "listed_on": null,
-   "sources": [
-    "homely"
-   ],
-   "suburb": "Fraser Rise",
-   "price_mid": 515460.0,
-   "is_new": true
-  },
-  {
-   "idx": 77,
+   "idx": 82,
    "address": "Lot 301 Pear Parade, Fraser Rise VIC 3336",
    "url": "https://www.homely.com.au/homes/lot-301-pear-parade-fraser-rise-vic-3336/13798742",
    "score": 55,
@@ -4409,7 +4574,7 @@
    "is_new": false
   },
   {
-   "idx": 78,
+   "idx": 83,
    "address": "Lot 430 Mesaros Drive, Fraser Rise VIC 3336",
    "url": "https://www.homely.com.au/homes/lot-430-mesaros-drive-fraser-rise-vic-3336/13798741",
    "score": 55,
@@ -4447,10 +4612,10 @@
    ],
    "suburb": "Fraser Rise",
    "price_mid": 582378.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 200,
+   "idx": 201,
    "address": "Lot 162 Georgette Grove, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/lot-162-georgette-grove-craigieburn-vic-3064/13443644",
    "score": 55,
@@ -4491,7 +4656,7 @@
    "is_new": false
   },
   {
-   "idx": 201,
+   "idx": 202,
    "address": "Lot 110 Vicuna Street, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/lot-110-vicuna-street-craigieburn-vic-3064/13443629",
    "score": 55,
@@ -4532,7 +4697,7 @@
    "is_new": false
   },
   {
-   "idx": 202,
+   "idx": 203,
    "address": "Lot 106 Georgette Grove, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/lot-106-georgette-grove-craigieburn-vic-3064/13411937",
    "score": 55,
@@ -4573,7 +4738,7 @@
    "is_new": false
   },
   {
-   "idx": 225,
+   "idx": 226,
    "address": "TURNKEY 60 Ava - Carroll Lane, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/turnkey-60-ava---carroll-lane-greenvale-vic-3/13780849",
    "score": 55,
@@ -4615,7 +4780,7 @@
    "is_new": false
   },
   {
-   "idx": 226,
+   "idx": 227,
    "address": "TURNKEY 62 Ava - Carroll Lane, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/turnkey-62-ava---carroll-lane-greenvale-vic-3/13780845",
    "score": 55,
@@ -4657,7 +4822,7 @@
    "is_new": false
   },
   {
-   "idx": 227,
+   "idx": 228,
    "address": "TURNKEY 30 Ava - Road 2, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/turnkey-30-ava---road-2-greenvale-vic-3059/13780842",
    "score": 55,
@@ -4699,7 +4864,7 @@
    "is_new": false
   },
   {
-   "idx": 228,
+   "idx": 229,
    "address": "TURNKEY 34 Road 2, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/turnkey-34-road-2-greenvale-vic-3059/13780839",
    "score": 55,
@@ -4741,7 +4906,7 @@
    "is_new": false
   },
   {
-   "idx": 229,
+   "idx": 230,
    "address": "TURNKEY 61 Carroll Lane, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/turnkey-61-carroll-lane-greenvale-vic-3059/13780836",
    "score": 55,
@@ -4783,7 +4948,7 @@
    "is_new": false
   },
   {
-   "idx": 231,
+   "idx": 232,
    "address": "108 Baileyana Road, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/108-baileyana-road-greenvale-vic-3059/13767376",
    "score": 55,
@@ -4824,7 +4989,7 @@
    "is_new": false
   },
   {
-   "idx": 235,
+   "idx": 236,
    "address": "124 Montana Street, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/124-montana-street-greenvale-vic-3059/13753092",
    "score": 55,
@@ -4866,7 +5031,7 @@
    "is_new": false
   },
   {
-   "idx": 236,
+   "idx": 237,
    "address": "231 Glider Street, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/231-glider-street-greenvale-vic-3059/13753050",
    "score": 55,
@@ -4908,7 +5073,7 @@
    "is_new": false
   },
   {
-   "idx": 241,
+   "idx": 242,
    "address": "16 Glider Street, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/16-glider-street-greenvale-vic-3059/13751539",
    "score": 55,
@@ -4950,7 +5115,7 @@
    "is_new": false
   },
   {
-   "idx": 242,
+   "idx": 243,
    "address": "Lot 308 Veristic Drive, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/lot-308-veristic-drive-greenvale-vic-3059/13746882",
    "score": 55,
@@ -4982,17 +5147,16 @@
    "fits": false,
    "lat": -37.6365401,
    "lon": 144.8797379,
-   "listed_on": "2026-11-27",
+   "listed_on": null,
    "sources": [
-    "homely",
-    "view.com.au"
+    "homely"
    ],
    "suburb": "Greenvale",
    "price_mid": 920266.0,
    "is_new": false
   },
   {
-   "idx": 243,
+   "idx": 244,
    "address": "Lot 311 Veristic Drive, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/lot-311-veristic-drive-greenvale-vic-3059/13745333",
    "score": 55,
@@ -5074,7 +5238,7 @@
    "is_new": false
   },
   {
-   "idx": 106,
+   "idx": 107,
    "address": "21 Manikato Drive, Bonnie Brook VIC 3335",
    "url": "https://view.com.au/property/vic/bonnie-brook-3335/21-manikato-drive-18339234/",
    "score": 54,
@@ -5115,7 +5279,7 @@
    "is_new": false
   },
   {
-   "idx": 249,
+   "idx": 251,
    "address": "4 Sonia Crescent, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/4-sonia-crescent-18316175/",
    "score": 54,
@@ -5197,7 +5361,7 @@
    "is_new": false
   },
   {
-   "idx": 122,
+   "idx": 123,
    "address": "91 Waterways Boulevard, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/91-waterways-boulevard-williams-landing-vic-3/13495835",
    "score": 48,
@@ -5238,7 +5402,7 @@
    "is_new": false
   },
   {
-   "idx": 142,
+   "idx": 143,
    "address": "26 Laurence Way, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/26-laurence-way-tarneit-vic-3029/12579869",
    "score": 48,
@@ -5361,7 +5525,7 @@
    "is_new": false
   },
   {
-   "idx": 44,
+   "idx": 43,
    "address": "99 Fuchsia Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/99-fuchsia-drive-rockbank-vic-3335/13739162",
    "score": 47,
@@ -5402,7 +5566,7 @@
    "is_new": false
   },
   {
-   "idx": 134,
+   "idx": 135,
    "address": "6 Rocket Road, Williams Landing VIC 3027",
    "url": "https://view.com.au/property/vic/williams-landing-3027/6-rocket-road-17988712/",
    "score": 47,
@@ -5443,7 +5607,7 @@
    "is_new": false
   },
   {
-   "idx": 158,
+   "idx": 160,
    "address": "38 Winona Circuit, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/38-winona-circuit-tarneit-vic-3029/13787635",
    "score": 47,
@@ -5484,7 +5648,7 @@
    "is_new": false
   },
   {
-   "idx": 238,
+   "idx": 239,
    "address": "21 Topographical Crescent, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/21-topographical-crescent-greenvale-vic-3059/13752042",
    "score": 52,
@@ -5526,7 +5690,7 @@
    "is_new": false
   },
   {
-   "idx": 101,
+   "idx": 102,
    "address": "11 Stevo Way, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/11-stevo-way-18343259/",
    "score": 51,
@@ -5567,7 +5731,7 @@
    "is_new": false
   },
   {
-   "idx": 187,
+   "idx": 188,
    "address": "6 Coronado Avenue, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/6-coronado-avenue-craigieburn-vic-3064/13786492",
    "score": 51,
@@ -5609,14 +5773,14 @@
    "is_new": false
   },
   {
-   "idx": 205,
+   "idx": 206,
    "address": "3 Coulee Street, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/3-coulee-street-craigieburn-vic-3064/13744193",
    "score": 51,
    "bonus": 0,
    "total": 51,
-   "price_low": 713620,
-   "price_high": 713620,
+   "price_low": 713020,
+   "price_high": 713020,
    "price_display": "Contact Agent",
    "land": 448,
    "beds": 4,
@@ -5637,7 +5801,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 173872,
+   "upfront": 173574,
    "fits": true,
    "lat": -37.6078554,
    "lon": 144.9104332,
@@ -5647,18 +5811,18 @@
     "view.com.au"
    ],
    "suburb": "Craigieburn",
-   "price_mid": 713620.0,
+   "price_mid": 713020.0,
    "is_new": false
   },
   {
-   "idx": 208,
+   "idx": 209,
    "address": "23 Geyser Street, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/23-geyser-street-craigieburn-vic-3064/13738648",
    "score": 51,
    "bonus": 0,
    "total": 51,
-   "price_low": 713620,
-   "price_high": 713620,
+   "price_low": 713020,
+   "price_high": 713020,
    "price_display": "Contact Agent",
    "land": 448,
    "beds": 4,
@@ -5679,7 +5843,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 173872,
+   "upfront": 173574,
    "fits": true,
    "lat": -37.5882926,
    "lon": 144.8913204,
@@ -5689,7 +5853,7 @@
     "view.com.au"
    ],
    "suburb": "Craigieburn",
-   "price_mid": 713620.0,
+   "price_mid": 713020.0,
    "is_new": false
   },
   {
@@ -5734,7 +5898,7 @@
    "is_new": false
   },
   {
-   "idx": 5,
+   "idx": 6,
    "address": "12 Hollis Way, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/12-hollis-way-truganina-vic-3029/13788946",
    "score": 45,
@@ -5776,7 +5940,7 @@
    "is_new": false
   },
   {
-   "idx": 6,
+   "idx": 7,
    "address": "24 Burbidge Street, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/24-burbidge-street-truganina-vic-3029/13788661",
    "score": 45,
@@ -5818,7 +5982,7 @@
    "is_new": false
   },
   {
-   "idx": 7,
+   "idx": 8,
    "address": "20 Panaia Boulevard, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/20-panaia-boulevard-truganina-vic-3029/13787585",
    "score": 45,
@@ -5859,7 +6023,7 @@
    "is_new": false
   },
   {
-   "idx": 8,
+   "idx": 9,
    "address": "6 Gila Way, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/6-gila-way-truganina-vic-3029/13787386",
    "score": 45,
@@ -5900,7 +6064,7 @@
    "is_new": false
   },
   {
-   "idx": 9,
+   "idx": 10,
    "address": "11 Ramsgate Crescent, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/11-ramsgate-crescent-truganina-vic-3029/13787358",
    "score": 45,
@@ -5941,7 +6105,7 @@
    "is_new": false
   },
   {
-   "idx": 10,
+   "idx": 11,
    "address": "16 Fencepost Drive, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/16-fencepost-drive-truganina-vic-3029/13786208",
    "score": 45,
@@ -5982,7 +6146,7 @@
    "is_new": false
   },
   {
-   "idx": 22,
+   "idx": 23,
    "address": "8 Artichoke Walk, Truganina VIC 3029",
    "url": "https://www.homely.com.au/homes/8-artichoke-walk-truganina-vic-3029/13776900",
    "score": 45,
@@ -6230,47 +6394,6 @@
   },
   {
    "idx": 36,
-   "address": "34 Madeira Drive, Truganina VIC 3029",
-   "url": "https://view.com.au/property/vic/truganina-3029/34-madeira-drive-18322602/",
-   "score": 45,
-   "bonus": 5,
-   "total": 50,
-   "price_low": 724900.0,
-   "price_high": 754900.0,
-   "price_display": "$724,900 to $754,900",
-   "land": 400,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 187237,
-   "fits": true,
-   "lat": -37.765437,
-   "lon": 144.684177,
-   "listed_on": "2026-12-03",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Truganina",
-   "price_mid": 739900.0,
-   "is_new": false
-  },
-  {
-   "idx": 37,
    "address": "5 Distinctive Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/5-distinctive-drive-rockbank-vic-3335/13793415",
    "score": 45,
@@ -6312,7 +6435,7 @@
    "is_new": false
   },
   {
-   "idx": 38,
+   "idx": 37,
    "address": "40 Plymouth Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/40-plymouth-drive-rockbank-vic-3335/13789278",
    "score": 45,
@@ -6353,7 +6476,7 @@
    "is_new": false
   },
   {
-   "idx": 39,
+   "idx": 38,
    "address": "27 Noyce Way, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/27-noyce-way-rockbank-vic-3335/13788950",
    "score": 45,
@@ -6395,7 +6518,7 @@
    "is_new": false
   },
   {
-   "idx": 41,
+   "idx": 40,
    "address": "13 Kallis Way, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/13-kallis-way-rockbank-vic-3335/13775003",
    "score": 45,
@@ -6437,7 +6560,7 @@
    "is_new": false
   },
   {
-   "idx": 42,
+   "idx": 41,
    "address": "6 Coolalee Street, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/6-coolalee-street-rockbank-vic-3335/13764509",
    "score": 45,
@@ -6479,7 +6602,7 @@
    "is_new": false
   },
   {
-   "idx": 43,
+   "idx": 42,
    "address": "5 Posy Street, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/5-posy-street-rockbank-vic-3335/13743277",
    "score": 45,
@@ -6521,7 +6644,7 @@
    "is_new": false
   },
   {
-   "idx": 45,
+   "idx": 44,
    "address": "12 Sobers Drive, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/12-sobers-drive-rockbank-vic-3335/13735055",
    "score": 45,
@@ -6562,7 +6685,7 @@
    "is_new": false
   },
   {
-   "idx": 46,
+   "idx": 45,
    "address": "20 Wildacre Way, Rockbank VIC 3335",
    "url": "https://www.homely.com.au/homes/20-wildacre-way-rockbank-vic-3335/13727800",
    "score": 45,
@@ -6604,7 +6727,7 @@
    "is_new": false
   },
   {
-   "idx": 51,
+   "idx": 50,
    "address": "117 Slide Place, Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/117-slide-place-18336533/",
    "score": 45,
@@ -6645,7 +6768,7 @@
    "is_new": false
   },
   {
-   "idx": 52,
+   "idx": 51,
    "address": "133 Hinge Street, Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/133-hinge-street-18336532/",
    "score": 45,
@@ -6686,7 +6809,7 @@
    "is_new": false
   },
   {
-   "idx": 53,
+   "idx": 52,
    "address": "125 Socket Drive, Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/125-socket-drive-18336369/",
    "score": 45,
@@ -6727,7 +6850,7 @@
    "is_new": false
   },
   {
-   "idx": 54,
+   "idx": 53,
    "address": "Listing 18295174 (address withheld), Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/18295174/",
    "score": 45,
@@ -6768,7 +6891,7 @@
    "is_new": false
   },
   {
-   "idx": 55,
+   "idx": 54,
    "address": "Listing 18295173 (address withheld), Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/18295173/",
    "score": 45,
@@ -6809,7 +6932,7 @@
    "is_new": false
   },
   {
-   "idx": 56,
+   "idx": 55,
    "address": "Listing 18295171 (address withheld), Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/18295171/",
    "score": 45,
@@ -6850,7 +6973,7 @@
    "is_new": false
   },
   {
-   "idx": 57,
+   "idx": 56,
    "address": "Listing 18295170 (address withheld), Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/18295170/",
    "score": 45,
@@ -6891,7 +7014,7 @@
    "is_new": false
   },
   {
-   "idx": 58,
+   "idx": 57,
    "address": "Listing 18294853 (address withheld), Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/18294853/",
    "score": 45,
@@ -6932,7 +7055,7 @@
    "is_new": false
   },
   {
-   "idx": 59,
+   "idx": 58,
    "address": "Listing 18294852 (address withheld), Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/18294852/",
    "score": 45,
@@ -6973,7 +7096,7 @@
    "is_new": false
   },
   {
-   "idx": 60,
+   "idx": 59,
    "address": "Listing 18294850 (address withheld), Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/18294850/",
    "score": 45,
@@ -7014,7 +7137,7 @@
    "is_new": false
   },
   {
-   "idx": 61,
+   "idx": 60,
    "address": "Listing 18292756 (address withheld), Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/18292756/",
    "score": 45,
@@ -7055,7 +7178,7 @@
    "is_new": false
   },
   {
-   "idx": 62,
+   "idx": 61,
    "address": "Listing 18290104 (address withheld), Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/18290104/",
    "score": 45,
@@ -7096,7 +7219,7 @@
    "is_new": false
   },
   {
-   "idx": 63,
+   "idx": 62,
    "address": "10 Waugh Street, Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/10-waugh-street-18281460/",
    "score": 45,
@@ -7137,7 +7260,7 @@
    "is_new": false
   },
   {
-   "idx": 64,
+   "idx": 63,
    "address": "84 Bluebottle Parade, Rockbank VIC 3335",
    "url": "https://view.com.au/property/vic/rockbank-3335/84-bluebottle-parade-18281459/",
    "score": 45,
@@ -7178,7 +7301,7 @@
    "is_new": false
   },
   {
-   "idx": 66,
+   "idx": 65,
    "address": "Lot 266 Collette Circuit, Plumpton VIC 3335",
    "url": "https://www.homely.com.au/homes/lot-266-collette-circuit-plumpton-vic-3335/11865904",
    "score": 45,
@@ -7220,7 +7343,7 @@
    "is_new": false
   },
   {
-   "idx": 68,
+   "idx": 67,
    "address": "8 Fragrance Terrace, Manor Lakes VIC 3024",
    "url": "https://www.homely.com.au/homes/8-fragrance-terrace-manor-lakes-vic-3024/12667779",
    "score": 45,
@@ -7261,7 +7384,7 @@
    "is_new": false
   },
   {
-   "idx": 69,
+   "idx": 68,
    "address": "15 Vessey Walk, Wyndham Vale VIC 3024",
    "url": "https://www.homely.com.au/homes/15-vessey-walk-wyndham-vale-vic-3024/12646086",
    "score": 45,
@@ -7302,7 +7425,48 @@
    "is_new": false
   },
   {
-   "idx": 81,
+   "idx": 75,
+   "address": "16 Bronte Court, Wyndham Vale VIC 3024",
+   "url": "https://www.homely.com.au/homes/16-bronte-court-wyndham-vale-vic-3024/13800192",
+   "score": 45,
+   "bonus": 5,
+   "total": 50,
+   "price_low": 500000.0,
+   "price_high": 550000.0,
+   "price_display": "$500,000 - $550,000",
+   "land": 267,
+   "beds": 3,
+   "baths": 1,
+   "cars": 1,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 107450,
+   "fits": false,
+   "lat": -37.8883921,
+   "lon": 144.622539,
+   "listed_on": null,
+   "sources": [
+    "homely"
+   ],
+   "suburb": "Wyndham Vale",
+   "price_mid": 525000.0,
+   "is_new": true
+  },
+  {
+   "idx": 86,
    "address": "20 Bursa Drive, Wyndham Vale VIC 3024",
    "url": "https://www.homely.com.au/homes/20-bursa-drive-wyndham-vale-vic-3024/13797306",
    "score": 45,
@@ -7343,7 +7507,7 @@
    "is_new": false
   },
   {
-   "idx": 88,
+   "idx": 89,
    "address": "47 Enterprise Circuit, Plumpton VIC 3335",
    "url": "https://view.com.au/property/vic/plumpton-3335/47-enterprise-circuit-17836348/",
    "score": 45,
@@ -7384,7 +7548,7 @@
    "is_new": false
   },
   {
-   "idx": 89,
+   "idx": 90,
    "address": "15 Dimitri Street, Plumpton VIC 3335",
    "url": "https://view.com.au/property/vic/plumpton-3335/15-dimitri-street-17819255/",
    "score": 45,
@@ -7425,7 +7589,7 @@
    "is_new": false
   },
   {
-   "idx": 90,
+   "idx": 91,
    "address": "26 Kalinda Avenue, Plumpton VIC 3335",
    "url": "https://view.com.au/property/vic/plumpton-3335/26-kalinda-avenue-17786320/",
    "score": 45,
@@ -7466,7 +7630,7 @@
    "is_new": false
   },
   {
-   "idx": 92,
+   "idx": 93,
    "address": "6 Messina Street, Plumpton VIC 3335",
    "url": "https://view.com.au/property/vic/plumpton-3335/6-messina-street-17657418/",
    "score": 45,
@@ -7507,7 +7671,7 @@
    "is_new": false
   },
   {
-   "idx": 93,
+   "idx": 94,
    "address": "85 Walkside Boulevard, Plumpton VIC 3335",
    "url": "https://view.com.au/property/vic/plumpton-3335/85-walkside-boulevard-17598695/",
    "score": 45,
@@ -7548,7 +7712,7 @@
    "is_new": false
   },
   {
-   "idx": 94,
+   "idx": 95,
    "address": "12 Friesian Street, Plumpton VIC 3335",
    "url": "https://view.com.au/property/vic/plumpton-3335/12-friesian-street-17592486/",
    "score": 45,
@@ -7589,7 +7753,7 @@
    "is_new": false
   },
   {
-   "idx": 95,
+   "idx": 96,
    "address": "14 Pippen Loop, Plumpton VIC 3335",
    "url": "https://view.com.au/property/vic/plumpton-3335/14-pippen-loop-17586143/",
    "score": 45,
@@ -7630,7 +7794,7 @@
    "is_new": false
   },
   {
-   "idx": 96,
+   "idx": 97,
    "address": "8 Annecy Boulevard, Plumpton VIC 3335",
    "url": "https://view.com.au/property/vic/plumpton-3335/8-annecy-boulevard-17508942/",
    "score": 45,
@@ -7671,7 +7835,7 @@
    "is_new": false
   },
   {
-   "idx": 97,
+   "idx": 98,
    "address": "10 Turin Avenue, Plumpton VIC 3335",
    "url": "https://view.com.au/property/vic/plumpton-3335/10-turin-avenue-17200489/",
    "score": 45,
@@ -7712,7 +7876,7 @@
    "is_new": false
   },
   {
-   "idx": 112,
+   "idx": 113,
    "address": "77 Stoneleigh Circuit, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/77-stoneleigh-circuit-williams-landing-vic-30/13733693",
    "score": 45,
@@ -7754,7 +7918,7 @@
    "is_new": false
   },
   {
-   "idx": 113,
+   "idx": 114,
    "address": "21 Opsum Way, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/21-opsum-way-williams-landing-vic-3027/13690141",
    "score": 45,
@@ -7796,7 +7960,7 @@
    "is_new": false
   },
   {
-   "idx": 114,
+   "idx": 115,
    "address": "15 Merryfield Circuit, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/15-merryfield-circuit-williams-landing-vic-30/13019548",
    "score": 45,
@@ -7837,7 +8001,7 @@
    "is_new": false
   },
   {
-   "idx": 115,
+   "idx": 116,
    "address": "20 Stoneleigh Circuit, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/20-stoneleigh-circuit-williams-landing-vic-30/13632528",
    "score": 45,
@@ -7879,7 +8043,7 @@
    "is_new": false
   },
   {
-   "idx": 117,
+   "idx": 118,
    "address": "24 Loon Drive, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/24-loon-drive-williams-landing-vic-3027/13601376",
    "score": 45,
@@ -7920,7 +8084,7 @@
    "is_new": false
   },
   {
-   "idx": 118,
+   "idx": 119,
    "address": "20 Ashcroft Avenue, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/20-ashcroft-avenue-williams-landing-vic-3027/13595402",
    "score": 45,
@@ -7962,7 +8126,7 @@
    "is_new": false
   },
   {
-   "idx": 119,
+   "idx": 120,
    "address": "37 Waterways Boulevard, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/37-waterways-boulevard-williams-landing-vic-3/13586907",
    "score": 45,
@@ -8004,7 +8168,7 @@
    "is_new": false
   },
   {
-   "idx": 120,
+   "idx": 121,
    "address": "60 Lukis Avenue, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/60-lukis-avenue-williams-landing-vic-3027/13545030",
    "score": 45,
@@ -8046,7 +8210,7 @@
    "is_new": false
   },
   {
-   "idx": 123,
+   "idx": 124,
    "address": "17 Freedman Avenue, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/17-freedman-avenue-williams-landing-vic-3027/13490854",
    "score": 45,
@@ -8088,7 +8252,7 @@
    "is_new": false
   },
   {
-   "idx": 124,
+   "idx": 125,
    "address": "47 Waterways Boulevard, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/47-waterways-boulevard-williams-landing-vic-3/13474810",
    "score": 45,
@@ -8130,7 +8294,7 @@
    "is_new": false
   },
   {
-   "idx": 125,
+   "idx": 126,
    "address": "12 Beckett Way, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/12-beckett-way-williams-landing-vic-3027/9957900",
    "score": 45,
@@ -8172,7 +8336,7 @@
    "is_new": false
   },
   {
-   "idx": 126,
+   "idx": 127,
    "address": "17 Wingfield Parkway, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/17-wingfield-parkway-williams-landing-vic-302/13414734",
    "score": 45,
@@ -8213,7 +8377,7 @@
    "is_new": false
   },
   {
-   "idx": 127,
+   "idx": 128,
    "address": "19 Electra Drive,, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/19-electra-drive-williams-landing-vic-3027/13407819",
    "score": 45,
@@ -8255,7 +8419,7 @@
    "is_new": false
   },
   {
-   "idx": 129,
+   "idx": 130,
    "address": "102/1 Clark Street, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/102-1-clark-street-williams-landing-vic-3027/13365689",
    "score": 45,
@@ -8296,7 +8460,7 @@
    "is_new": false
   },
   {
-   "idx": 130,
+   "idx": 131,
    "address": "21 Chessington Dr, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/21-chessington-dr-williams-landing-vic-3027/13351500",
    "score": 45,
@@ -8337,7 +8501,7 @@
    "is_new": false
   },
   {
-   "idx": 132,
+   "idx": 133,
    "address": "20 Coleridge Circuit, Williams Landing VIC 3027",
    "url": "https://www.homely.com.au/homes/20-coleridge-circuit-williams-landing-vic-302/13202832",
    "score": 45,
@@ -8379,7 +8543,7 @@
    "is_new": false
   },
   {
-   "idx": 133,
+   "idx": 134,
    "address": "12 Rothbury Parkway, Williams Landing VIC 3027",
    "url": "https://view.com.au/property/vic/williams-landing-3027/12-rothbury-parkway-18343839/",
    "score": 45,
@@ -8420,7 +8584,7 @@
    "is_new": false
   },
   {
-   "idx": 135,
+   "idx": 136,
    "address": "16 Gainsborough Road, Williams Landing VIC 3027",
    "url": "https://view.com.au/property/vic/williams-landing-3027/16-gainsborough-road-17956040/",
    "score": 45,
@@ -8461,7 +8625,7 @@
    "is_new": false
   },
   {
-   "idx": 136,
+   "idx": 137,
    "address": "21 Stoneleigh Circuit, Williams Landing VIC 3027",
    "url": "https://view.com.au/property/vic/williams-landing-3027/21-stoneleigh-circuit-17949907/",
    "score": 45,
@@ -8502,7 +8666,7 @@
    "is_new": false
   },
   {
-   "idx": 137,
+   "idx": 138,
    "address": "16 Flight Drive, Williams Landing VIC 3027",
    "url": "https://view.com.au/property/vic/williams-landing-3027/16-flight-drive-17863804/",
    "score": 45,
@@ -8543,7 +8707,7 @@
    "is_new": false
   },
   {
-   "idx": 139,
+   "idx": 140,
    "address": "82 Ashcroft Avenue, Williams Landing VIC 3027",
    "url": "https://view.com.au/property/vic/williams-landing-3027/82-ashcroft-avenue-17845240/",
    "score": 45,
@@ -8584,7 +8748,7 @@
    "is_new": false
   },
   {
-   "idx": 140,
+   "idx": 141,
    "address": "28 Hanworth Avenue, Williams Landing VIC 3027",
    "url": "https://view.com.au/property/vic/williams-landing-3027/28-hanworth-avenue-17835619/",
    "score": 45,
@@ -8625,7 +8789,7 @@
    "is_new": false
   },
   {
-   "idx": 148,
+   "idx": 150,
    "address": "11 Lowell Road, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/11-lowell-road-tarneit-vic-3029/13798748",
    "score": 45,
@@ -8663,10 +8827,10 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 660000.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 150,
+   "idx": 152,
    "address": "61A Babele Road, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/61a-babele-road-tarneit-vic-3029/13753771",
    "score": 45,
@@ -8707,7 +8871,7 @@
    "is_new": false
   },
   {
-   "idx": 151,
+   "idx": 153,
    "address": "3 Citron Street, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/3-citron-street-tarneit-vic-3029/13796458",
    "score": 45,
@@ -8748,7 +8912,7 @@
    "is_new": false
   },
   {
-   "idx": 152,
+   "idx": 154,
    "address": "6 Paulo Street, Tarneit VIC 3029",
    "url": "https://www.homely.com.au/homes/6-paulo-street-tarneit-vic-3029/13793605",
    "score": 45,
@@ -8790,7 +8954,7 @@
    "is_new": false
   },
   {
-   "idx": 166,
+   "idx": 167,
    "address": "Lot 1606 Viridis Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-1606-viridis-drive-18349346/",
    "score": 45,
@@ -8831,7 +8995,7 @@
    "is_new": false
   },
   {
-   "idx": 167,
+   "idx": 168,
    "address": "LOT 112 Nascent Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-112-nascent-drive-18336694/",
    "score": 45,
@@ -8872,7 +9036,7 @@
    "is_new": false
   },
   {
-   "idx": 168,
+   "idx": 169,
    "address": "LOT 110 Nascent Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-110-nascent-drive-18336692/",
    "score": 45,
@@ -8913,7 +9077,7 @@
    "is_new": false
   },
   {
-   "idx": 169,
+   "idx": 170,
    "address": "LOT 5542 Nautical Circuit, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-5542-nautical-circuit-18336680/",
    "score": 45,
@@ -8954,7 +9118,7 @@
    "is_new": false
   },
   {
-   "idx": 170,
+   "idx": 171,
    "address": "LOT 2469 Eloquence Road, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-2469-eloquence-road-18336675/",
    "score": 45,
@@ -8995,7 +9159,7 @@
    "is_new": false
   },
   {
-   "idx": 171,
+   "idx": 172,
    "address": "5645 Barge Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/5645-barge-drive-18336639/",
    "score": 45,
@@ -9036,7 +9200,7 @@
    "is_new": false
   },
   {
-   "idx": 172,
+   "idx": 173,
    "address": "2403 Eloquence Road, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/2403-eloquence-road-18336267/",
    "score": 45,
@@ -9077,7 +9241,7 @@
    "is_new": false
   },
   {
-   "idx": 173,
+   "idx": 174,
    "address": "12 Vancleve Street, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/12-vancleve-street-18335911/",
    "score": 45,
@@ -9118,7 +9282,7 @@
    "is_new": false
   },
   {
-   "idx": 175,
+   "idx": 176,
    "address": "6 Vancleve Street, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/6-vancleve-street-18334546/",
    "score": 45,
@@ -9159,7 +9323,7 @@
    "is_new": false
   },
   {
-   "idx": 176,
+   "idx": 177,
    "address": "88 Voyager Boulevard, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/88-voyager-boulevard-18333977/",
    "score": 45,
@@ -9200,7 +9364,7 @@
    "is_new": false
   },
   {
-   "idx": 177,
+   "idx": 178,
    "address": "3 Penzo Way, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/3-penzo-way-18332519/",
    "score": 45,
@@ -9241,7 +9405,7 @@
    "is_new": false
   },
   {
-   "idx": 178,
+   "idx": 179,
    "address": "33 Resort Boulevard, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/33-resort-boulevard-18331422/",
    "score": 45,
@@ -9282,7 +9446,7 @@
    "is_new": false
   },
   {
-   "idx": 179,
+   "idx": 180,
    "address": "Lot 1005 Frogmore Circuit, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-1005-frogmore-circuit-18331082/",
    "score": 45,
@@ -9323,7 +9487,7 @@
    "is_new": false
   },
   {
-   "idx": 180,
+   "idx": 181,
    "address": "39 Tabula Road, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/39-tabula-road-18329213/",
    "score": 45,
@@ -9364,7 +9528,7 @@
    "is_new": false
   },
   {
-   "idx": 181,
+   "idx": 182,
    "address": "Lot 5641 Barge Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-5641-barge-drive-18329188/",
    "score": 45,
@@ -9405,7 +9569,7 @@
    "is_new": false
   },
   {
-   "idx": 182,
+   "idx": 183,
    "address": "5 Candles Street, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/5-candles-street-18328131/",
    "score": 45,
@@ -9446,7 +9610,7 @@
    "is_new": false
   },
   {
-   "idx": 184,
+   "idx": 185,
    "address": "3342 Ishtar Street, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/3342-ishtar-street-18326049/",
    "score": 45,
@@ -9487,7 +9651,7 @@
    "is_new": false
   },
   {
-   "idx": 185,
+   "idx": 186,
    "address": "27 Wade Street, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/27-wade-street-18323748/",
    "score": 45,
@@ -9528,7 +9692,7 @@
    "is_new": false
   },
   {
-   "idx": 251,
+   "idx": 253,
    "address": "11 Livingstone Square, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/11-livingstone-square-point-cook-vic-3030/13792201",
    "score": 45,
@@ -9569,7 +9733,7 @@
    "is_new": false
   },
   {
-   "idx": 253,
+   "idx": 255,
    "address": "94 Waterheaven Boulevard, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/94-waterheaven-boulevard-point-cook-vic-3030/13782316",
    "score": 45,
@@ -9610,7 +9774,7 @@
    "is_new": false
   },
   {
-   "idx": 261,
+   "idx": 263,
    "address": "14 Silverbay Avenue, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/14-silverbay-avenue-point-cook-vic-3030/13771433",
    "score": 45,
@@ -9652,7 +9816,7 @@
    "is_new": false
   },
   {
-   "idx": 262,
+   "idx": 264,
    "address": "5 Pilatus Crescent, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/5-pilatus-crescent-point-cook-vic-3030/13771093",
    "score": 45,
@@ -9693,7 +9857,7 @@
    "is_new": false
   },
   {
-   "idx": 265,
+   "idx": 267,
    "address": "7 Marshall Terrace, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/7-marshall-terrace-point-cook-vic-3030/13764417",
    "score": 45,
@@ -9734,7 +9898,7 @@
    "is_new": false
   },
   {
-   "idx": 266,
+   "idx": 268,
    "address": "5 Esperance Place, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/5-esperance-place-point-cook-vic-3030/13763585",
    "score": 45,
@@ -9775,7 +9939,7 @@
    "is_new": false
   },
   {
-   "idx": 267,
+   "idx": 269,
    "address": "21 Tackle Drive, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/21-tackle-drive-point-cook-vic-3030/13763495",
    "score": 45,
@@ -9816,7 +9980,7 @@
    "is_new": false
   },
   {
-   "idx": 269,
+   "idx": 271,
    "address": "39 Dargy Amble, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/39-dargy-amble-point-cook-vic-3030/13758167",
    "score": 45,
@@ -9858,7 +10022,7 @@
    "is_new": false
   },
   {
-   "idx": 270,
+   "idx": 272,
    "address": "13a Tennant Street, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/13a-tennant-street-point-cook-vic-3030/13759703",
    "score": 45,
@@ -9900,7 +10064,7 @@
    "is_new": false
   },
   {
-   "idx": 271,
+   "idx": 273,
    "address": "35 Columbus Street, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/35-columbus-street-point-cook-vic-3030/13758538",
    "score": 45,
@@ -9941,7 +10105,7 @@
    "is_new": false
   },
   {
-   "idx": 273,
+   "idx": 275,
    "address": "14 Palace Road, Point Cook VIC 3030",
    "url": "https://www.homely.com.au/homes/14-palace-road-point-cook-vic-3030/13752208",
    "score": 45,
@@ -9982,7 +10146,7 @@
    "is_new": false
   },
   {
-   "idx": 275,
+   "idx": 277,
    "address": "28 Scenic Drive, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/28-scenic-drive-18338685/",
    "score": 45,
@@ -10023,7 +10187,7 @@
    "is_new": false
   },
   {
-   "idx": 278,
+   "idx": 280,
    "address": "12 Saltmarsh Crescent, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/12-saltmarsh-crescent-18314680/",
    "score": 45,
@@ -10064,7 +10228,7 @@
    "is_new": false
   },
   {
-   "idx": 279,
+   "idx": 281,
    "address": "24 Bensonhurst Parade, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/24-bensonhurst-parade-18314173/",
    "score": 45,
@@ -10105,7 +10269,7 @@
    "is_new": false
   },
   {
-   "idx": 281,
+   "idx": 283,
    "address": "18 Malaga Street, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/18-malaga-street-18312687/",
    "score": 45,
@@ -10146,7 +10310,7 @@
    "is_new": false
   },
   {
-   "idx": 282,
+   "idx": 284,
    "address": "7 Foxall Walk, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/7-foxall-walk-18312228/",
    "score": 45,
@@ -10187,7 +10351,7 @@
    "is_new": false
   },
   {
-   "idx": 72,
+   "idx": 78,
    "address": "10 Sensra Road, Wyndham Vale VIC 3024",
    "url": "https://www.homely.com.au/homes/10-sensra-road-wyndham-vale-vic-3024/13799451",
    "score": 41,
@@ -10225,10 +10389,10 @@
    ],
    "suburb": "Wyndham Vale",
    "price_mid": 605000.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 239,
+   "idx": 240,
    "address": "88 Darmain Drive, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/88-darmain-drive-greenvale-vic-3059/13751831",
    "score": 46,
@@ -10270,89 +10434,7 @@
    "is_new": false
   },
   {
-   "idx": 83,
-   "address": "1 Earhart Street, Diggers Rest VIC 3427",
-   "url": "https://www.homely.com.au/homes/1-earhart-street-diggers-rest-vic-3427/13795789",
-   "score": 45,
-   "bonus": 0,
-   "total": 45,
-   "price_low": 670000.0,
-   "price_high": 690000.0,
-   "price_display": "$670,000 - $690,000",
-   "land": 333,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 157581,
-   "fits": false,
-   "lat": -37.6203929,
-   "lon": 144.6991904,
-   "listed_on": null,
-   "sources": [
-    "homely"
-   ],
-   "suburb": "Diggers Rest",
-   "price_mid": 680000.0,
-   "is_new": false
-  },
-  {
-   "idx": 84,
-   "address": "183 Cairnlea Drive, Cairnlea VIC 3023",
-   "url": "https://www.homely.com.au/homes/183-cairnlea-drive-cairnlea-vic-3023/13795582",
-   "score": 45,
-   "bonus": 0,
-   "total": 45,
-   "price_low": 670000.0,
-   "price_high": 715000.0,
-   "price_display": "ENQUIRE NOW: $670,000 - $715,000",
-   "land": null,
-   "beds": 3,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 163532,
-   "fits": false,
-   "lat": -37.7599897,
-   "lon": 144.7907771,
-   "listed_on": null,
-   "sources": [
-    "homely"
-   ],
-   "suburb": "Cairnlea",
-   "price_mid": 692500.0,
-   "is_new": false
-  },
-  {
-   "idx": 98,
+   "idx": 99,
    "address": "Lot 306 Mesaros Drive, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/lot-306-mesaros-drive-18349767/",
    "score": 45,
@@ -10393,7 +10475,7 @@
    "is_new": false
   },
   {
-   "idx": 99,
+   "idx": 100,
    "address": "Lot 307 Mesaros Drive, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/lot-307-mesaros-drive-18349765/",
    "score": 45,
@@ -10434,7 +10516,7 @@
    "is_new": false
   },
   {
-   "idx": 100,
+   "idx": 101,
    "address": "Listing 18347842 (address withheld), Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/18347842/",
    "score": 45,
@@ -10475,7 +10557,7 @@
    "is_new": false
   },
   {
-   "idx": 102,
+   "idx": 103,
    "address": "16 Wright Circuit, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/16-wright-circuit-18341183/",
    "score": 45,
@@ -10516,7 +10598,7 @@
    "is_new": false
   },
   {
-   "idx": 104,
+   "idx": 105,
    "address": "405 Silverling Drive, Bonnie Brook VIC 3335",
    "url": "https://view.com.au/property/vic/bonnie-brook-3335/405-silverling-drive-18339832/",
    "score": 45,
@@ -10557,7 +10639,7 @@
    "is_new": false
   },
   {
-   "idx": 107,
+   "idx": 108,
    "address": "Lot 508 Sailors Street, Diggers Rest VIC 3427",
    "url": "https://view.com.au/property/vic/diggers-rest-3427/lot-508-sailors-street-18338670/",
    "score": 45,
@@ -10598,7 +10680,7 @@
    "is_new": false
   },
   {
-   "idx": 188,
+   "idx": 189,
    "address": "17 Scolopia Street, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/17-scolopia-street-craigieburn-vic-3064/13782295",
    "score": 45,
@@ -10640,7 +10722,7 @@
    "is_new": false
   },
   {
-   "idx": 189,
+   "idx": 190,
    "address": "118 Bluebell Drive, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/118-bluebell-drive-craigieburn-vic-3064/13779373",
    "score": 45,
@@ -10681,15 +10763,15 @@
    "is_new": false
   },
   {
-   "idx": 190,
+   "idx": 191,
    "address": "13 Brecon Nook, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/13-brecon-nook-craigieburn-vic-3064/13775254",
    "score": 45,
    "bonus": 0,
    "total": 45,
-   "price_low": 713620,
-   "price_high": 713620,
-   "price_display": "Open Tuesday at 5:30 pm",
+   "price_low": 595000.0,
+   "price_high": 625000.0,
+   "price_display": "E.S.R $595,000-$625,000",
    "land": null,
    "beds": 3,
    "baths": 2,
@@ -10709,7 +10791,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 173872,
+   "upfront": 126561,
    "fits": false,
    "lat": -37.6091575,
    "lon": 144.9238894,
@@ -10719,18 +10801,18 @@
     "view.com.au"
    ],
    "suburb": "Craigieburn",
-   "price_mid": 713620.0,
+   "price_mid": 610000.0,
    "is_new": false
   },
   {
-   "idx": 191,
+   "idx": 192,
    "address": "17 Labichea Street, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/17-labichea-street-craigieburn-vic-3064/13772126",
    "score": 45,
    "bonus": 0,
    "total": 45,
-   "price_low": 713620,
-   "price_high": 713620,
+   "price_low": 713020,
+   "price_high": 713020,
    "price_display": "Space, Comfort & Versatile Living",
    "land": null,
    "beds": 4,
@@ -10751,7 +10833,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 173872,
+   "upfront": 173574,
    "fits": false,
    "lat": -37.5758802,
    "lon": 144.8946207,
@@ -10761,11 +10843,11 @@
     "view.com.au"
    ],
    "suburb": "Craigieburn",
-   "price_mid": 713620.0,
+   "price_mid": 713020.0,
    "is_new": false
   },
   {
-   "idx": 193,
+   "idx": 194,
    "address": "4 Toongabbie Place, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/4-toongabbie-place-craigieburn-vic-3064/13770336",
    "score": 45,
@@ -10806,7 +10888,7 @@
    "is_new": false
   },
   {
-   "idx": 195,
+   "idx": 196,
    "address": "15 Honour Street, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/15-honour-street-craigieburn-vic-3064/13764342",
    "score": 45,
@@ -10847,7 +10929,7 @@
    "is_new": false
   },
   {
-   "idx": 196,
+   "idx": 197,
    "address": "15 Lygon Drive, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/15-lygon-drive-craigieburn-vic-3064/13763318",
    "score": 45,
@@ -10888,14 +10970,14 @@
    "is_new": false
   },
   {
-   "idx": 197,
+   "idx": 198,
    "address": "296 Marathon Boulevard, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/296-marathon-boulevard-craigieburn-vic-3064/13762245",
    "score": 45,
    "bonus": 0,
    "total": 45,
-   "price_low": 713620,
-   "price_high": 713620,
+   "price_low": 713020,
+   "price_high": 713020,
    "price_display": "WALKING DISTANCE TO SENOL MALL",
    "land": null,
    "beds": 4,
@@ -10916,7 +10998,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 173872,
+   "upfront": 173574,
    "fits": false,
    "lat": -37.5828445,
    "lon": 144.8956381,
@@ -10926,11 +11008,11 @@
     "view.com.au"
    ],
    "suburb": "Craigieburn",
-   "price_mid": 713620.0,
+   "price_mid": 713020.0,
    "is_new": false
   },
   {
-   "idx": 198,
+   "idx": 199,
    "address": "27 Gossia Avenue, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/27-gossia-avenue-craigieburn-vic-3064/13761642",
    "score": 45,
@@ -10972,7 +11054,7 @@
    "is_new": false
   },
   {
-   "idx": 203,
+   "idx": 204,
    "address": "57 Moor Park Drive, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/57-moor-park-drive-craigieburn-vic-3064/13744890",
    "score": 45,
@@ -11014,7 +11096,7 @@
    "is_new": false
   },
   {
-   "idx": 206,
+   "idx": 207,
    "address": "11 Erindale Place, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/11-erindale-place-craigieburn-vic-3064/13743843",
    "score": 45,
@@ -11056,7 +11138,7 @@
    "is_new": false
   },
   {
-   "idx": 207,
+   "idx": 208,
    "address": "82 Hamilton Hume Parade, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/82-hamilton-hume-parade-craigieburn-vic-3064/13743085",
    "score": 45,
@@ -11098,7 +11180,7 @@
    "is_new": false
   },
   {
-   "idx": 209,
+   "idx": 210,
    "address": "67 Mareeba Way, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/67-mareeba-way-craigieburn-vic-3064/13731448",
    "score": 45,
@@ -11140,7 +11222,7 @@
    "is_new": false
   },
   {
-   "idx": 210,
+   "idx": 211,
    "address": "35 Bowenia Avenue, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/35-bowenia-avenue-18337301/",
    "score": 45,
@@ -11181,7 +11263,7 @@
    "is_new": false
   },
   {
-   "idx": 211,
+   "idx": 212,
    "address": "Lot 117 Mohit Rise, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/lot-117-mohit-rise-18316339/",
    "score": 45,
@@ -11222,7 +11304,7 @@
    "is_new": false
   },
   {
-   "idx": 213,
+   "idx": 214,
    "address": "485 Grand Boulevard, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/485-grand-boulevard-18301059/",
    "score": 45,
@@ -11263,7 +11345,7 @@
    "is_new": false
   },
   {
-   "idx": 214,
+   "idx": 215,
    "address": "Lot 251 Gallantry Avenue, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/lot-251-gallantry-avenue-18300429/",
    "score": 45,
@@ -11304,15 +11386,15 @@
    "is_new": false
   },
   {
-   "idx": 215,
+   "idx": 216,
    "address": "Lot 252 Gallantry Avenue, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/lot-252-gallantry-avenue-18300389/",
    "score": 45,
    "bonus": 0,
    "total": 45,
-   "price_low": 810910.0,
-   "price_high": 810910.0,
-   "price_display": "$810,910",
+   "price_low": 812405.0,
+   "price_high": 812405.0,
+   "price_display": "$812,405",
    "land": 376,
    "beds": 4,
    "baths": 2,
@@ -11332,7 +11414,7 @@
     "build_age_condition": 20,
     "availability_status": 20
    },
-   "upfront": 208357,
+   "upfront": 208745,
    "fits": false,
    "lat": -37.594508,
    "lon": 144.889854,
@@ -11341,11 +11423,11 @@
     "view.com.au"
    ],
    "suburb": "Craigieburn",
-   "price_mid": 810910.0,
+   "price_mid": 812405.0,
    "is_new": false
   },
   {
-   "idx": 217,
+   "idx": 218,
    "address": "28 Cheltenham Close, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/28-cheltenham-close-18299094/",
    "score": 45,
@@ -11386,7 +11468,7 @@
    "is_new": false
   },
   {
-   "idx": 219,
+   "idx": 220,
    "address": "30 Millau Avenue, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/30-millau-avenue-18298429/",
    "score": 45,
@@ -11427,7 +11509,7 @@
    "is_new": false
   },
   {
-   "idx": 221,
+   "idx": 222,
    "address": "13 Norcal Court, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/13-norcal-court-greenvale-vic-3059/12124191",
    "score": 45,
@@ -11468,7 +11550,7 @@
    "is_new": false
   },
   {
-   "idx": 222,
+   "idx": 223,
    "address": "3 Allure Drive, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/3-allure-drive-greenvale-vic-3059/13798140",
    "score": 45,
@@ -11510,7 +11592,7 @@
    "is_new": false
   },
   {
-   "idx": 230,
+   "idx": 231,
    "address": "38 Glider Street, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/38-glider-street-greenvale-vic-3059/13771428",
    "score": 45,
@@ -11552,7 +11634,7 @@
    "is_new": false
   },
   {
-   "idx": 232,
+   "idx": 233,
    "address": "2 French Road, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/2-french-road-greenvale-vic-3059/13766747",
    "score": 45,
@@ -11594,7 +11676,7 @@
    "is_new": false
   },
   {
-   "idx": 234,
+   "idx": 235,
    "address": "4 Quadrant Street, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/4-quadrant-street-greenvale-vic-3059/13754541",
    "score": 45,
@@ -11635,7 +11717,7 @@
    "is_new": false
   },
   {
-   "idx": 240,
+   "idx": 241,
    "address": "18 Glider Street, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/18-glider-street-greenvale-vic-3059/13751541",
    "score": 45,
@@ -11677,7 +11759,7 @@
    "is_new": false
   },
   {
-   "idx": 245,
+   "idx": 247,
    "address": "519 Vintage Street, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/519-vintage-street-18346976/",
    "score": 45,
@@ -11718,7 +11800,7 @@
    "is_new": false
   },
   {
-   "idx": 246,
+   "idx": 248,
    "address": "522 Vintage Street, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/522-vintage-street-18345648/",
    "score": 45,
@@ -11759,7 +11841,7 @@
    "is_new": false
   },
   {
-   "idx": 247,
+   "idx": 249,
    "address": "212 Verdenia Drive, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/212-verdenia-drive-18345553/",
    "score": 45,
@@ -11800,7 +11882,7 @@
    "is_new": false
   },
   {
-   "idx": 186,
+   "idx": 187,
    "address": "8 Progression Road, Craigieburn VIC 3064",
    "url": "https://www.homely.com.au/homes/8-progression-road-craigieburn-vic-3064/13795293",
    "score": 41,
@@ -11842,7 +11924,7 @@
    "is_new": false
   },
   {
-   "idx": 233,
+   "idx": 234,
    "address": "24 Irina Road, Greenvale VIC 3059",
    "url": "https://www.homely.com.au/homes/24-irina-road-greenvale-vic-3059/13766736",
    "score": 29,
