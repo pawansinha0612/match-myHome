@@ -1,4 +1,4 @@
-# Melbourne deal scan — 2026-12-26
+# Melbourne deal scan — 2026-12-27
 
 Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs assume a 20% deposit). Sources: homely.com.au + view.com.au, 8 suburbs scanned (preference for western suburbs, marked with a bonus below).
 
@@ -17,22 +17,7 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## 5 Alvaston Street, Deer Park VIC 3023
-[View listing](https://www.homely.com.au/homes/5-alvaston-street-deer-park-vic-3023/13798092)
-**Score: 74/100 (+5 west-side bonus)** · $690,000–$690,000 (agent: “Contact”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
-
-- Land: 640m² (need 400m²+)
-- Beds/baths/car: 4 / 4 / 2
-- Independent value estimate: Not available from this source
-- Overlay flags: Not available from this source
-
-**Score breakdown (points, not facts)** — land/size 28.8/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
-
-**Est. upfront cash needed**: $162,332 (deposit $138,000 + stamp duty $21,882 + LMI $0 + other costs $2,450)
-
----
-
-## 17 Wakool Avenue, Deer Park VIC 3023 🆕 **NEW SINCE LAST RUN**
+## 17 Wakool Avenue, Deer Park VIC 3023
 [View listing](https://www.homely.com.au/homes/17-wakool-avenue-deer-park-vic-3023/13800430)
 **Score: 71/100 (+5 west-side bonus)** · $690,000–$690,000 (agent: “Grand Open Saturday 9th at 10:45am - 11:30am”) · 🔨 Auction scheduled · 🏗️ Build year unknown · ✅ fits criteria
 
@@ -47,7 +32,7 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## 1 Wood Street, Deer Park VIC 3023 🆕 **NEW SINCE LAST RUN**
+## 1 Wood Street, Deer Park VIC 3023
 [View listing](https://www.homely.com.au/homes/1-wood-street-deer-park-vic-3023/13237705)
 **Score: 71/100 (+5 west-side bonus)** · $690,000–$690,000 (agent: “Grand open Saturday 9th at 12:15pm - 12:45pm”) · 🔨 Auction scheduled · 🏗️ Build year unknown · ✅ fits criteria
 
@@ -62,7 +47,7 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## 44 Hemsley Drive, Deer Park VIC 3023 🆕 **NEW SINCE LAST RUN**
+## 44 Hemsley Drive, Deer Park VIC 3023
 [View listing](https://www.homely.com.au/homes/44-hemsley-drive-deer-park-vic-3023/13800433)
 **Score: 66/100 (+5 west-side bonus)** · $690,000–$690,000 (agent: “Grand open Saturday 9th at 10am - 10:45am”) · 🔨 Auction scheduled · 🏗️ Build year unknown · ✅ fits criteria
 
@@ -77,7 +62,7 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## 96 Millbank Drive, Deer Park VIC 3023 🆕 **NEW SINCE LAST RUN**
+## 96 Millbank Drive, Deer Park VIC 3023
 [View listing](https://www.homely.com.au/homes/96-millbank-drive-deer-park-vic-3023/13800429)
 **Score: 65/100 (+5 west-side bonus)** · $690,000–$690,000 (agent: “Grand Open Saturday 9th at 11:30am - 12:15pm”) · 🔨 Auction scheduled · 🏗️ Build year unknown · ✅ fits criteria
 
@@ -104,21 +89,6 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 **Score breakdown (points, not facts)** — land/size 13.4/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
 **Est. upfront cash needed**: $177,066 (deposit $144,000 + stamp duty $30,616 + LMI $0 + other costs $2,450)
-
----
-
-## Lot 251 Jackfruit Street, Thornhill Park VIC 3335
-[View listing](https://www.homely.com.au/homes/lot-251-jackfruit-street-thornhill-park-vic-3/13799044)
-**Score: 61/100** · $730,969–$730,969 (agent: “$730,969”) · ✅ Available · 🆕 New build · ✅ fits criteria
-
-- Land: 448m² (need 400m²+)
-- Beds/baths/car: 4 / 2 / 2
-- Independent value estimate: Not available from this source
-- Overlay flags: Not available from this source
-
-**Score breakdown (points, not facts)** — land/size 5.8/30, value vs estimate 15.0/30, build condition 20/20, availability 20/20
-
-**Est. upfront cash needed**: $182,633 (deposit $146,194 + stamp duty $33,989 + LMI $0 + other costs $2,450)
 
 ---
 
@@ -179,5 +149,35 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 **Score breakdown (points, not facts)** — land/size 9.4/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
 **Est. upfront cash needed**: $172,075 (deposit $142,000 + stamp duty $27,625 + LMI $0 + other costs $2,450)
+
+---
+
+## 44 Abercarn Avenue, Craigieburn VIC 3064
+[View listing](https://www.homely.com.au/homes/44-abercarn-avenue-craigieburn-vic-3064/13606861)
+**Score: 59/100** · $730,000–$760,000 (agent: “$730,000 - $760,000”) · ⚠️ Under offer · 🏗️ Build year unknown · ✅ fits criteria
+
+- Land: 650m² (need 400m²+)
+- Beds/baths/car: 4 / 2 / 2
+- Independent value estimate: Not available from this source
+- Overlay flags: Not available from this source
+
+**Score breakdown (points, not facts)** — land/size 30/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 4.0/20
+
+**Est. upfront cash needed**: $189,894 (deposit $149,000 + stamp duty $38,444 + LMI $0 + other costs $2,450)
+
+---
+
+## LOT 110 Highline Boulevard, Truganina VIC 3029
+[View listing](https://view.com.au/property/vic/truganina-3029/lot-110-highline-boulevard-18332719/)
+**Score: 51/100 (+5 west-side bonus)** · $737,752–$737,752 (agent: “$737,752”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+
+- Land: 447m² (need 400m²+)
+- Beds/baths/car: 4 / 2 / 2
+- Independent value estimate: Not available from this source
+- Overlay flags: Not available from this source
+
+**Score breakdown (points, not facts)** — land/size 5.6/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
+
+**Est. upfront cash needed**: $186,124 (deposit $147,550 + stamp duty $36,123 + LMI $0 + other costs $2,450)
 
 ---
