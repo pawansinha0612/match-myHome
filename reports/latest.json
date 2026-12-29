@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T23:35:27+00:00",
- "date": "2026-12-28",
+ "generated_at": "2026-12-29T02:52:16+00:00",
+ "date": "2026-12-29",
  "fetch_failed": false,
  "criteria": {
   "budget_min": 600000,
@@ -25,47 +25,6 @@
   "availability_status": 20
  },
  "listings": [
-  {
-   "idx": 71,
-   "address": "31 Rosina Drive, Melton VIC 3337",
-   "url": "https://view.com.au/property/vic/melton-3337/31-rosina-drive-18339789/",
-   "score": 75,
-   "bonus": 5,
-   "total": 80,
-   "price_low": 589000.0,
-   "price_high": 647900.0,
-   "price_display": "$589,000 - $647,900",
-   "land": 724,
-   "beds": 4,
-   "baths": 2,
-   "cars": 4,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 30,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 130098,
-   "fits": true,
-   "lat": -37.685188,
-   "lon": 144.568934,
-   "listed_on": "2026-12-15",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Melton",
-   "price_mid": 618450.0,
-   "is_new": false
-  },
   {
    "idx": 181,
    "address": "5 Buckmaster Grange, Point Cook VIC 3030",
@@ -231,7 +190,7 @@
    "is_new": false
   },
   {
-   "idx": 121,
+   "idx": 122,
    "address": "31 Azure Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/31-azure-drive-18326199/",
    "score": 74,
@@ -436,7 +395,7 @@
    "is_new": false
   },
   {
-   "idx": 154,
+   "idx": 155,
    "address": "30 Arkley Drive, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/30-arkley-drive-18345432/",
    "score": 75,
@@ -477,7 +436,7 @@
    "is_new": false
   },
   {
-   "idx": 156,
+   "idx": 157,
    "address": "2 Queensferry Place, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/2-queensferry-place-18343522/",
    "score": 75,
@@ -559,7 +518,7 @@
    "is_new": false
   },
   {
-   "idx": 155,
+   "idx": 156,
    "address": "10 Inverness Mews, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/10-inverness-mews-18345243/",
    "score": 71,
@@ -969,6 +928,47 @@
    "is_new": false
   },
   {
+   "idx": 101,
+   "address": "39 HOCK STREET, Tarneit VIC 3029",
+   "url": "https://view.com.au/property/vic/tarneit-3029/39-hock-street-18351849/",
+   "score": 55,
+   "bonus": 5,
+   "total": 60,
+   "price_low": 700000.0,
+   "price_high": 720000.0,
+   "price_display": "$700,000-$720,000",
+   "land": null,
+   "beds": 4,
+   "baths": 3,
+   "cars": null,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": true,
+   "breakdown": {
+    "land": 0,
+    "build": 20,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 172075,
+   "fits": false,
+   "lat": -37.816298,
+   "lon": 144.696586,
+   "listed_on": "2026-12-27",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Tarneit",
+   "price_mid": 710000.0,
+   "is_new": true
+  },
+  {
    "idx": 196,
    "address": "15 Carmen Road, Point Cook VIC 3030",
    "url": "https://view.com.au/property/vic/point-cook-3030/15-carmen-road-18305106/",
@@ -1010,7 +1010,7 @@
    "is_new": false
   },
   {
-   "idx": 6,
+   "idx": 7,
    "address": "49 Mcdougall Place, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/49-mcdougall-place-18343682/",
    "score": 54,
@@ -1174,7 +1174,7 @@
    "is_new": false
   },
   {
-   "idx": 69,
+   "idx": 72,
    "address": "10 Archie Drive, Bonnie Brook VIC 3335",
    "url": "https://view.com.au/property/vic/bonnie-brook-3335/10-archie-drive-18340428/",
    "score": 58,
@@ -1215,7 +1215,7 @@
    "is_new": false
   },
   {
-   "idx": 149,
+   "idx": 150,
    "address": "78 Blossom Drive, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/78-blossom-drive-18350956/",
    "score": 58,
@@ -1297,7 +1297,7 @@
    "is_new": false
   },
   {
-   "idx": 22,
+   "idx": 23,
    "address": "41 Fuji Drive, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/41-fuji-drive-18328189/",
    "score": 52,
@@ -1420,7 +1420,7 @@
    "is_new": false
   },
   {
-   "idx": 14,
+   "idx": 15,
    "address": "LOT 2248 Hunza Road, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-2248-hunza-road-18334732/",
    "score": 51,
@@ -1461,7 +1461,7 @@
    "is_new": false
   },
   {
-   "idx": 21,
+   "idx": 22,
    "address": "LOT 110 Highline Boulevard, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-110-highline-boulevard-18332719/",
    "score": 51,
@@ -1666,7 +1666,7 @@
    "is_new": false
   },
   {
-   "idx": 113,
+   "idx": 115,
    "address": "10 Generosa Grove, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/10-generosa-grove-18334575/",
    "score": 51,
@@ -1830,7 +1830,7 @@
    "is_new": false
   },
   {
-   "idx": 168,
+   "idx": 169,
    "address": "6 Hawick Court, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/6-hawick-court-18315875/",
    "score": 55,
@@ -1871,48 +1871,7 @@
    "is_new": false
   },
   {
-   "idx": 172,
-   "address": "18 Glider Street, Greenvale VIC 3059",
-   "url": "https://view.com.au/property/vic/greenvale-3059/18-glider-street-18315177/",
-   "score": 55,
-   "bonus": 0,
-   "total": 55,
-   "price_low": 760000,
-   "price_high": 760000,
-   "price_display": "Contact Agent",
-   "land": 225,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": true,
-   "breakdown": {
-    "land": 0,
-    "build": 20,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 195120,
-   "fits": false,
-   "lat": -37.635099,
-   "lon": 144.874368,
-   "listed_on": "2026-11-30",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Greenvale",
-   "price_mid": 760000.0,
-   "is_new": false
-  },
-  {
-   "idx": 17,
+   "idx": 18,
    "address": "LOT 2530 Yucamane Drive, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-2530-yucamane-drive-18332730/",
    "score": 49,
@@ -1953,48 +1912,7 @@
    "is_new": false
   },
   {
-   "idx": 72,
-   "address": "21 Manikato Drive, Bonnie Brook VIC 3335",
-   "url": "https://view.com.au/property/vic/bonnie-brook-3335/21-manikato-drive-18339234/",
-   "score": 54,
-   "bonus": 0,
-   "total": 54,
-   "price_low": 690000.0,
-   "price_high": 740000.0,
-   "price_display": "$690,000- $740,000",
-   "land": 477,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 9.2,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 174560,
-   "fits": true,
-   "lat": -37.706413,
-   "lon": 144.681996,
-   "listed_on": "2026-12-15",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Bonnie Brook",
-   "price_mid": 715000.0,
-   "is_new": false
-  },
-  {
-   "idx": 166,
+   "idx": 167,
    "address": "4 Sonia Crescent, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/4-sonia-crescent-18316175/",
    "score": 54,
@@ -2035,7 +1953,7 @@
    "is_new": false
   },
   {
-   "idx": 16,
+   "idx": 17,
    "address": "LOT 2523 Westdahl Street, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-2523-westdahl-street-18332738/",
    "score": 48,
@@ -2076,7 +1994,7 @@
    "is_new": false
   },
   {
-   "idx": 20,
+   "idx": 21,
    "address": "LOT 1030 Katmai Road, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-1030-katmai-road-18332725/",
    "score": 47,
@@ -2158,7 +2076,7 @@
    "is_new": false
   },
   {
-   "idx": 169,
+   "idx": 170,
    "address": "21 Topographical Crescent, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/21-topographical-crescent-18315548/",
    "score": 52,
@@ -2199,7 +2117,7 @@
    "is_new": false
   },
   {
-   "idx": 67,
+   "idx": 70,
    "address": "11 Stevo Way, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/11-stevo-way-18343259/",
    "score": 51,
@@ -2364,6 +2282,47 @@
   },
   {
    "idx": 0,
+   "address": "70 Caradon Drive, Truganina VIC 3029",
+   "url": "https://view.com.au/property/vic/truganina-3029/70-caradon-drive-18351961/",
+   "score": 45,
+   "bonus": 5,
+   "total": 50,
+   "price_low": 630000,
+   "price_high": 630000,
+   "price_display": "Contact Agent",
+   "land": 391,
+   "beds": 3,
+   "baths": 2,
+   "cars": 1,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 135024,
+   "fits": false,
+   "lat": -37.859696,
+   "lon": 144.727186,
+   "listed_on": "2026-12-28",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Truganina",
+   "price_mid": 630000.0,
+   "is_new": true
+  },
+  {
+   "idx": 1,
    "address": "Lot 2302 Craycroft Road, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-2302-craycroft-road-18351799/",
    "score": 45,
@@ -2401,10 +2360,10 @@
    ],
    "suburb": "Truganina",
    "price_mid": 711548.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 1,
+   "idx": 2,
    "address": "Lot 2361 Pandini Drive, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-2361-pandini-drive-18351686/",
    "score": 45,
@@ -2445,7 +2404,7 @@
    "is_new": false
   },
   {
-   "idx": 2,
+   "idx": 3,
    "address": "Lot 2417 Craycroft Road, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-2417-craycroft-road-18350700/",
    "score": 45,
@@ -2486,7 +2445,7 @@
    "is_new": false
   },
   {
-   "idx": 3,
+   "idx": 4,
    "address": "14 Aliso Street, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/14-aliso-street-18347847/",
    "score": 45,
@@ -2527,7 +2486,7 @@
    "is_new": false
   },
   {
-   "idx": 4,
+   "idx": 5,
    "address": "Lot 2514 13 Amiata Drive, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-2514-13-amiata-drive-18347621/",
    "score": 45,
@@ -2568,7 +2527,7 @@
    "is_new": false
   },
   {
-   "idx": 5,
+   "idx": 6,
    "address": "Listing 18347036 (address withheld), Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/18347036/",
    "score": 45,
@@ -2609,7 +2568,7 @@
    "is_new": false
   },
   {
-   "idx": 7,
+   "idx": 8,
    "address": "12 Hollis Way, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/12-hollis-way-18343035/",
    "score": 45,
@@ -2650,7 +2609,7 @@
    "is_new": false
   },
   {
-   "idx": 8,
+   "idx": 9,
    "address": "24 Burbidge Street, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/24-burbidge-street-18342799/",
    "score": 45,
@@ -2691,7 +2650,7 @@
    "is_new": false
   },
   {
-   "idx": 9,
+   "idx": 10,
    "address": "2246 9 Hunza Road, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/2246-9-hunza-road-18337410/",
    "score": 45,
@@ -2732,7 +2691,7 @@
    "is_new": false
   },
   {
-   "idx": 10,
+   "idx": 11,
    "address": "Lot 51440 Danube Road, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-51440-danube-road-18336565/",
    "score": 45,
@@ -2773,7 +2732,7 @@
    "is_new": false
   },
   {
-   "idx": 11,
+   "idx": 12,
    "address": "2418 Craycroft Road, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/2418-craycroft-road-18336249/",
    "score": 45,
@@ -2814,7 +2773,7 @@
    "is_new": false
   },
   {
-   "idx": 12,
+   "idx": 13,
    "address": "51364 Willard Road, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/51364-willard-road-18336234/",
    "score": 45,
@@ -2855,7 +2814,7 @@
    "is_new": false
   },
   {
-   "idx": 13,
+   "idx": 14,
    "address": "Lot 51442 Danube Road, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-51442-danube-road-18334745/",
    "score": 45,
@@ -2896,7 +2855,7 @@
    "is_new": false
   },
   {
-   "idx": 15,
+   "idx": 16,
    "address": "8 Artichoke Walk, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/8-artichoke-walk-18334257/",
    "score": 45,
@@ -2937,7 +2896,7 @@
    "is_new": false
   },
   {
-   "idx": 18,
+   "idx": 19,
    "address": "LOT 1908 Altura Drive, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-1908-altura-drive-18332729/",
    "score": 45,
@@ -2978,7 +2937,7 @@
    "is_new": false
   },
   {
-   "idx": 19,
+   "idx": 20,
    "address": "LOT 1738 Lahar Road, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-1738-lahar-road-18332726/",
    "score": 45,
@@ -3019,7 +2978,7 @@
    "is_new": false
   },
   {
-   "idx": 23,
+   "idx": 24,
    "address": "Lot 2316 Highline Boulevard, Truganina VIC 3029",
    "url": "https://view.com.au/property/vic/truganina-3029/lot-2316-highline-boulevard-18324757/",
    "score": 45,
@@ -3057,47 +3016,6 @@
    ],
    "suburb": "Truganina",
    "price_mid": 647266.0,
-   "is_new": false
-  },
-  {
-   "idx": 24,
-   "address": "30 Thyme Street, Truganina VIC 3029",
-   "url": "https://view.com.au/property/vic/truganina-3029/30-thyme-street-18323253/",
-   "score": 45,
-   "bonus": 5,
-   "total": 50,
-   "price_low": null,
-   "price_high": null,
-   "price_display": "Contact Agent",
-   "land": null,
-   "beds": 3,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 2450,
-   "fits": false,
-   "lat": -37.847515,
-   "lon": 144.73363,
-   "listed_on": "2026-12-03",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Truganina",
-   "price_mid": null,
    "is_new": false
   },
   {
@@ -5111,6 +5029,88 @@
   },
   {
    "idx": 99,
+   "address": "2 Finn Way, Tarneit VIC 3029",
+   "url": "https://view.com.au/property/vic/tarneit-3029/2-finn-way-18351941/",
+   "score": 45,
+   "bonus": 5,
+   "total": 50,
+   "price_low": 704000,
+   "price_high": 704000,
+   "price_display": "Contact Agent",
+   "land": null,
+   "beds": 3,
+   "baths": 2,
+   "cars": 1,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 169118,
+   "fits": false,
+   "lat": -37.826984,
+   "lon": 144.680837,
+   "listed_on": "2026-12-28",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Tarneit",
+   "price_mid": 704000.0,
+   "is_new": true
+  },
+  {
+   "idx": 100,
+   "address": "Lot 1135 Plumcot Loop, Tarneit VIC 3029",
+   "url": "https://view.com.au/property/vic/tarneit-3029/lot-1135-plumcot-loop-18351907/",
+   "score": 45,
+   "bonus": 5,
+   "total": 50,
+   "price_low": 632280.0,
+   "price_high": 632280.0,
+   "price_display": "$632,280",
+   "land": 294,
+   "beds": 3,
+   "baths": 2,
+   "cars": 1,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 136009,
+   "fits": false,
+   "lat": -37.819477,
+   "lon": 144.700685,
+   "listed_on": "2026-12-28",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Tarneit",
+   "price_mid": 632280.0,
+   "is_new": true
+  },
+  {
+   "idx": 102,
    "address": "Lot 145 Perolli Place, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-145-perolli-place-18351779/",
    "score": 45,
@@ -5148,10 +5148,10 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 606124.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 100,
+   "idx": 103,
    "address": "Lot 301 Claybrook Road, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-301-claybrook-road-18351744/",
    "score": 45,
@@ -5189,10 +5189,10 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 729768.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 101,
+   "idx": 104,
    "address": "Lot 1013 Frogmore Circuit, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-1013-frogmore-circuit-18351688/",
    "score": 45,
@@ -5233,48 +5233,7 @@
    "is_new": false
   },
   {
-   "idx": 102,
-   "address": "Lot 1134 Plumcot Loop, Tarneit VIC 3029",
-   "url": "https://view.com.au/property/vic/tarneit-3029/lot-1134-plumcot-loop-18351663/",
-   "score": 45,
-   "bonus": 5,
-   "total": 50,
-   "price_low": 626962.0,
-   "price_high": 626962.0,
-   "price_display": "$626,962",
-   "land": 294,
-   "beds": 3,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 133718,
-   "fits": false,
-   "lat": -37.819477,
-   "lon": 144.700685,
-   "listed_on": "2026-12-26",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Tarneit",
-   "price_mid": 626962.0,
-   "is_new": false
-  },
-  {
-   "idx": 103,
+   "idx": 105,
    "address": "Lot 5704 Dilly Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-5704-dilly-drive-18350601/",
    "score": 45,
@@ -5315,7 +5274,7 @@
    "is_new": false
   },
   {
-   "idx": 104,
+   "idx": 106,
    "address": "Lot 1606 Viridis Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-1606-viridis-drive-18349346/",
    "score": 45,
@@ -5356,7 +5315,7 @@
    "is_new": false
   },
   {
-   "idx": 105,
+   "idx": 107,
    "address": "6 Paulo Street, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/6-paulo-street-18345433/",
    "score": 45,
@@ -5397,7 +5356,7 @@
    "is_new": false
   },
   {
-   "idx": 106,
+   "idx": 108,
    "address": "LOT 112 Nascent Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-112-nascent-drive-18336694/",
    "score": 45,
@@ -5438,7 +5397,7 @@
    "is_new": false
   },
   {
-   "idx": 107,
+   "idx": 109,
    "address": "LOT 110 Nascent Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-110-nascent-drive-18336692/",
    "score": 45,
@@ -5479,7 +5438,7 @@
    "is_new": false
   },
   {
-   "idx": 108,
+   "idx": 110,
    "address": "LOT 5542 Nautical Circuit, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-5542-nautical-circuit-18336680/",
    "score": 45,
@@ -5520,7 +5479,7 @@
    "is_new": false
   },
   {
-   "idx": 109,
+   "idx": 111,
    "address": "LOT 2469 Eloquence Road, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-2469-eloquence-road-18336675/",
    "score": 45,
@@ -5561,7 +5520,7 @@
    "is_new": false
   },
   {
-   "idx": 110,
+   "idx": 112,
    "address": "5645 Barge Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/5645-barge-drive-18336639/",
    "score": 45,
@@ -5602,7 +5561,7 @@
    "is_new": false
   },
   {
-   "idx": 111,
+   "idx": 113,
    "address": "2403 Eloquence Road, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/2403-eloquence-road-18336267/",
    "score": 45,
@@ -5643,7 +5602,7 @@
    "is_new": false
   },
   {
-   "idx": 112,
+   "idx": 114,
    "address": "12 Vancleve Street, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/12-vancleve-street-18335911/",
    "score": 45,
@@ -5684,48 +5643,7 @@
    "is_new": false
   },
   {
-   "idx": 114,
-   "address": "6 Vancleve Street, Tarneit VIC 3029",
-   "url": "https://view.com.au/property/vic/tarneit-3029/6-vancleve-street-18334546/",
-   "score": 45,
-   "bonus": 5,
-   "total": 50,
-   "price_low": 670000.0,
-   "price_high": 700000.0,
-   "price_display": "$670,000 to $700,000",
-   "land": null,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 159946,
-   "fits": false,
-   "lat": -37.815328,
-   "lon": 144.696692,
-   "listed_on": "2026-12-10",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Tarneit",
-   "price_mid": 685000.0,
-   "is_new": false
-  },
-  {
-   "idx": 115,
+   "idx": 116,
    "address": "88 Voyager Boulevard, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/88-voyager-boulevard-18333977/",
    "score": 45,
@@ -5766,7 +5684,7 @@
    "is_new": false
   },
   {
-   "idx": 116,
+   "idx": 117,
    "address": "3 Penzo Way, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/3-penzo-way-18332519/",
    "score": 45,
@@ -5807,7 +5725,7 @@
    "is_new": false
   },
   {
-   "idx": 117,
+   "idx": 118,
    "address": "33 Resort Boulevard, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/33-resort-boulevard-18331422/",
    "score": 45,
@@ -5848,7 +5766,7 @@
    "is_new": false
   },
   {
-   "idx": 118,
+   "idx": 119,
    "address": "39 Tabula Road, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/39-tabula-road-18329213/",
    "score": 45,
@@ -5889,7 +5807,7 @@
    "is_new": false
   },
   {
-   "idx": 119,
+   "idx": 120,
    "address": "Lot 5641 Barge Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-5641-barge-drive-18329188/",
    "score": 45,
@@ -5930,7 +5848,7 @@
    "is_new": false
   },
   {
-   "idx": 120,
+   "idx": 121,
    "address": "5 Candles Street, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/5-candles-street-18328131/",
    "score": 45,
@@ -5971,7 +5889,7 @@
    "is_new": false
   },
   {
-   "idx": 122,
+   "idx": 123,
    "address": "3342 Ishtar Street, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/3342-ishtar-street-18326049/",
    "score": 45,
@@ -6009,47 +5927,6 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 665440.0,
-   "is_new": false
-  },
-  {
-   "idx": 123,
-   "address": "27 Wade Street, Tarneit VIC 3029",
-   "url": "https://view.com.au/property/vic/tarneit-3029/27-wade-street-18323748/",
-   "score": 45,
-   "bonus": 5,
-   "total": 50,
-   "price_low": 600000,
-   "price_high": 600000,
-   "price_display": "Call to inspect ANYDAY ANYTIME",
-   "land": null,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 122450,
-   "fits": false,
-   "lat": -37.821144,
-   "lon": 144.675804,
-   "listed_on": "2026-12-03",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Tarneit",
-   "price_mid": 600000.0,
    "is_new": false
   },
   {
@@ -6381,7 +6258,7 @@
    "is_new": false
   },
   {
-   "idx": 170,
+   "idx": 171,
    "address": "88 Darmain Drive, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/88-darmain-drive-18315413/",
    "score": 46,
@@ -6464,6 +6341,129 @@
   },
   {
    "idx": 62,
+   "address": "39 Saric Street, Fraser Rise VIC 3336",
+   "url": "https://view.com.au/property/vic/fraser-rise-3336/39-saric-street-18352255/",
+   "score": 45,
+   "bonus": 0,
+   "total": 45,
+   "price_low": 670000.0,
+   "price_high": 720000.0,
+   "price_display": "EOI $670,000 - $720,000",
+   "land": 350,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 164738,
+   "fits": false,
+   "lat": -37.715645,
+   "lon": 144.71638,
+   "listed_on": "2026-12-29",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Fraser Rise",
+   "price_mid": 695000.0,
+   "is_new": true
+  },
+  {
+   "idx": 63,
+   "address": "27 Romulea Circuit, Diggers Rest VIC 3427",
+   "url": "https://view.com.au/property/vic/diggers-rest-3427/27-romulea-circuit-18352093/",
+   "score": 45,
+   "bonus": 0,
+   "total": 45,
+   "price_low": 680000.0,
+   "price_high": 710000.0,
+   "price_display": "EOI $680,000 - $710,000",
+   "land": null,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 164738,
+   "fits": false,
+   "lat": -37.622394,
+   "lon": 144.694741,
+   "listed_on": "2026-12-28",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Diggers Rest",
+   "price_mid": 695000.0,
+   "is_new": true
+  },
+  {
+   "idx": 64,
+   "address": "Lot 3347 Ivan Way, Fraser Rise VIC 3336",
+   "url": "https://view.com.au/property/vic/fraser-rise-3336/lot-3347-ivan-way-18351993/",
+   "score": 45,
+   "bonus": 0,
+   "total": 45,
+   "price_low": 722020.0,
+   "price_high": 722020.0,
+   "price_display": "$722,020",
+   "land": 398,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 178084,
+   "fits": false,
+   "lat": -37.704408,
+   "lon": 144.720883,
+   "listed_on": "2026-12-28",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Fraser Rise",
+   "price_mid": 722020.0,
+   "is_new": true
+  },
+  {
+   "idx": 65,
    "address": "Lot 506 Kibris Avenue, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/lot-506-kibris-avenue-18350450/",
    "score": 45,
@@ -6504,7 +6504,7 @@
    "is_new": false
   },
   {
-   "idx": 63,
+   "idx": 66,
    "address": "Lot 306 Mesaros Drive, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/lot-306-mesaros-drive-18349767/",
    "score": 45,
@@ -6545,7 +6545,7 @@
    "is_new": false
   },
   {
-   "idx": 64,
+   "idx": 67,
    "address": "Lot 307 Mesaros Drive, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/lot-307-mesaros-drive-18349765/",
    "score": 45,
@@ -6586,7 +6586,7 @@
    "is_new": false
   },
   {
-   "idx": 65,
+   "idx": 68,
    "address": "Lot 301 Pear Parade, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/lot-301-pear-parade-18349503/",
    "score": 45,
@@ -6627,7 +6627,7 @@
    "is_new": false
   },
   {
-   "idx": 66,
+   "idx": 69,
    "address": "Listing 18347842 (address withheld), Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/18347842/",
    "score": 45,
@@ -6668,7 +6668,7 @@
    "is_new": false
   },
   {
-   "idx": 68,
+   "idx": 71,
    "address": "16 Wright Circuit, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/16-wright-circuit-18341183/",
    "score": 45,
@@ -6709,7 +6709,7 @@
    "is_new": false
   },
   {
-   "idx": 70,
+   "idx": 73,
    "address": "405 Silverling Drive, Bonnie Brook VIC 3335",
    "url": "https://view.com.au/property/vic/bonnie-brook-3335/405-silverling-drive-18339832/",
    "score": 45,
@@ -6747,47 +6747,6 @@
    ],
    "suburb": "Bonnie Brook",
    "price_mid": 627095.0,
-   "is_new": false
-  },
-  {
-   "idx": 73,
-   "address": "Lot 508 Sailors Street, Diggers Rest VIC 3427",
-   "url": "https://view.com.au/property/vic/diggers-rest-3427/lot-508-sailors-street-18338670/",
-   "score": 45,
-   "bonus": 0,
-   "total": 45,
-   "price_low": 655150.0,
-   "price_high": 655150.0,
-   "price_display": "$655,150",
-   "land": 212,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 146120,
-   "fits": false,
-   "lat": -37.620122,
-   "lon": 144.696215,
-   "listed_on": "2026-12-14",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Diggers Rest",
-   "price_mid": 655150.0,
    "is_new": false
   },
   {
@@ -7447,7 +7406,48 @@
    "is_new": false
   },
   {
-   "idx": 150,
+   "idx": 149,
+   "address": "Lot 405 Rattan Road, Greenvale VIC 3059",
+   "url": "https://view.com.au/property/vic/greenvale-3059/lot-405-rattan-road-18351916/",
+   "score": 45,
+   "bonus": 0,
+   "total": 45,
+   "price_low": 786585.0,
+   "price_high": 786585.0,
+   "price_display": "$786,585",
+   "land": 294,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 202032,
+   "fits": false,
+   "lat": -37.636528,
+   "lon": 144.879744,
+   "listed_on": "2026-12-28",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Greenvale",
+   "price_mid": 786585.0,
+   "is_new": false
+  },
+  {
+   "idx": 151,
    "address": "3 Allure Drive, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/3-allure-drive-18349025/",
    "score": 45,
@@ -7488,7 +7488,7 @@
    "is_new": false
   },
   {
-   "idx": 151,
+   "idx": 152,
    "address": "519 Vintage Street, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/519-vintage-street-18346976/",
    "score": 45,
@@ -7529,7 +7529,7 @@
    "is_new": false
   },
   {
-   "idx": 152,
+   "idx": 153,
    "address": "522 Vintage Street, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/522-vintage-street-18345648/",
    "score": 45,
@@ -7570,7 +7570,7 @@
    "is_new": false
   },
   {
-   "idx": 153,
+   "idx": 154,
    "address": "212 Verdenia Drive, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/212-verdenia-drive-18345553/",
    "score": 45,
@@ -7611,7 +7611,7 @@
    "is_new": false
   },
   {
-   "idx": 157,
+   "idx": 158,
    "address": "TURNKEY 60 Ava - Carroll Lane, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/turnkey-60-ava-carroll-lane-18336659/",
    "score": 45,
@@ -7652,7 +7652,7 @@
    "is_new": false
   },
   {
-   "idx": 158,
+   "idx": 159,
    "address": "TURNKEY 62 Ava - Carroll Lane, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/turnkey-62-ava-carroll-lane-18336656/",
    "score": 45,
@@ -7693,7 +7693,7 @@
    "is_new": false
   },
   {
-   "idx": 159,
+   "idx": 160,
    "address": "TURNKEY 30 Ava - Road 2, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/turnkey-30-ava-road-2-18336654/",
    "score": 45,
@@ -7734,7 +7734,7 @@
    "is_new": false
   },
   {
-   "idx": 160,
+   "idx": 161,
    "address": "TURNKEY 34 Road 2, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/turnkey-34-road-2-18336652/",
    "score": 45,
@@ -7775,7 +7775,7 @@
    "is_new": false
   },
   {
-   "idx": 161,
+   "idx": 162,
    "address": "TURNKEY 61 Carroll Lane, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/turnkey-61-carroll-lane-18336650/",
    "score": 45,
@@ -7816,7 +7816,7 @@
    "is_new": false
   },
   {
-   "idx": 162,
+   "idx": 163,
    "address": "38 Glider Street, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/38-glider-street-18329176/",
    "score": 45,
@@ -7857,7 +7857,7 @@
    "is_new": false
   },
   {
-   "idx": 163,
+   "idx": 164,
    "address": "2 French Road, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/2-french-road-18325715/",
    "score": 45,
@@ -7898,7 +7898,7 @@
    "is_new": false
   },
   {
-   "idx": 165,
+   "idx": 166,
    "address": "124 Montana Street, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/124-montana-street-18316202/",
    "score": 45,
@@ -7939,7 +7939,7 @@
    "is_new": false
   },
   {
-   "idx": 167,
+   "idx": 168,
    "address": "231 Glider Street, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/231-glider-street-18316167/",
    "score": 45,
@@ -7980,7 +7980,7 @@
    "is_new": false
   },
   {
-   "idx": 171,
+   "idx": 172,
    "address": "16 Glider Street, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/16-glider-street-18315188/",
    "score": 45,
@@ -8103,7 +8103,7 @@
    "is_new": false
   },
   {
-   "idx": 164,
+   "idx": 165,
    "address": "24 Irina Road, Greenvale VIC 3059",
    "url": "https://view.com.au/property/vic/greenvale-3059/24-irina-road-18325695/",
    "score": 25,

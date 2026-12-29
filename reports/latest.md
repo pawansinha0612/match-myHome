@@ -1,21 +1,6 @@
-# Melbourne deal scan — 2026-12-28
+# Melbourne deal scan — 2026-12-29
 
 Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs assume a 20% deposit). Sources: homely.com.au + view.com.au, 8 suburbs scanned (preference for western suburbs, marked with a bonus below).
-
-## 31 Rosina Drive, Melton VIC 3337
-[View listing](https://view.com.au/property/vic/melton-3337/31-rosina-drive-18339789/)
-**Score: 75/100 (+5 west-side bonus)** · $589,000–$647,900 (agent: “$589,000 - $647,900”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
-
-- Land: 724m² (need 400m²+)
-- Beds/baths/car: 4 / 2 / 4
-- Independent value estimate: Not available from this source
-- Overlay flags: Not available from this source
-
-**Score breakdown (points, not facts)** — land/size 30/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
-
-**Est. upfront cash needed**: $130,098 (deposit $123,690 + stamp duty $3,958 + LMI $0 + other costs $2,450)
-
----
 
 ## 49 Mcdougall Place, Truganina VIC 3029
 [View listing](https://view.com.au/property/vic/truganina-3029/49-mcdougall-place-18343682/)
@@ -59,21 +44,6 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 **Score breakdown (points, not facts)** — land/size 4.1/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
 **Est. upfront cash needed**: $170,471 (deposit $141,350 + stamp duty $26,670 + LMI $0 + other costs $2,450)
-
----
-
-## 21 Manikato Drive, Bonnie Brook VIC 3335
-[View listing](https://view.com.au/property/vic/bonnie-brook-3335/21-manikato-drive-18339234/)
-**Score: 54/100** · $690,000–$740,000 (agent: “$690,000- $740,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
-
-- Land: 477m² (need 400m²+)
-- Beds/baths/car: 4 / 2 / 2
-- Independent value estimate: Not available from this source
-- Overlay flags: Not available from this source
-
-**Score breakdown (points, not facts)** — land/size 9.2/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
-
-**Est. upfront cash needed**: $174,560 (deposit $143,000 + stamp duty $29,110 + LMI $0 + other costs $2,450)
 
 ---
 
