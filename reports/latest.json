@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T02:52:16+00:00",
- "date": "2026-12-29",
+ "generated_at": "2026-12-30T01:16:07+00:00",
+ "date": "2026-12-30",
  "fetch_failed": false,
  "criteria": {
   "budget_min": 600000,
@@ -477,6 +477,47 @@
    "is_new": false
   },
   {
+   "idx": 62,
+   "address": "79 Glenbruar Drive, Hillside VIC 3037",
+   "url": "https://view.com.au/property/vic/hillside-3037/79-glenbruar-drive-18352315/",
+   "score": 71,
+   "bonus": 0,
+   "total": 71,
+   "price_low": 1200000.0,
+   "price_high": 1300000.0,
+   "price_display": "Auction $1,200,000  - $1,300,000",
+   "land": 791,
+   "beds": 5,
+   "baths": 4,
+   "cars": 2,
+   "status": "Auction scheduled",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 30,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 16.0
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 321200,
+   "fits": false,
+   "lat": -37.684914,
+   "lon": 144.753402,
+   "listed_on": "2026-12-29",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Hillside",
+   "price_mid": 1250000.0,
+   "is_new": true
+  },
+  {
    "idx": 136,
    "address": "8 Mitford Crescent, Craigieburn VIC 3064",
    "url": "https://view.com.au/property/vic/craigieburn-3064/8-mitford-crescent-18310488/",
@@ -928,7 +969,7 @@
    "is_new": false
   },
   {
-   "idx": 101,
+   "idx": 104,
    "address": "39 HOCK STREET, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/39-hock-street-18351849/",
    "score": 55,
@@ -966,7 +1007,7 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 710000.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 196,
@@ -1174,7 +1215,7 @@
    "is_new": false
   },
   {
-   "idx": 72,
+   "idx": 73,
    "address": "10 Archie Drive, Bonnie Brook VIC 3335",
    "url": "https://view.com.au/property/vic/bonnie-brook-3335/10-archie-drive-18340428/",
    "score": 58,
@@ -2117,7 +2158,7 @@
    "is_new": false
   },
   {
-   "idx": 70,
+   "idx": 71,
    "address": "11 Stevo Way, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/11-stevo-way-18343259/",
    "score": 51,
@@ -2319,7 +2360,7 @@
    ],
    "suburb": "Truganina",
    "price_mid": 630000.0,
-   "is_new": true
+   "is_new": false
   },
   {
    "idx": 1,
@@ -5029,6 +5070,129 @@
   },
   {
    "idx": 99,
+   "address": "Lot 121 Nascent Drive, Tarneit VIC 3029",
+   "url": "https://view.com.au/property/vic/tarneit-3029/lot-121-nascent-drive-18352520/",
+   "score": 45,
+   "bonus": 5,
+   "total": 50,
+   "price_low": 639975.0,
+   "price_high": 639975.0,
+   "price_display": "$639,975",
+   "land": 312,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 139364,
+   "fits": false,
+   "lat": -37.81477,
+   "lon": 144.671769,
+   "listed_on": "2026-12-29",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Tarneit",
+   "price_mid": 639975.0,
+   "is_new": true
+  },
+  {
+   "idx": 100,
+   "address": "Lot 5621 Verday Boulevard, Tarneit VIC 3029",
+   "url": "https://view.com.au/property/vic/tarneit-3029/lot-5621-verday-boulevard-18352477/",
+   "score": 45,
+   "bonus": 5,
+   "total": 50,
+   "price_low": 689545.0,
+   "price_high": 689545.0,
+   "price_display": "$689,545",
+   "land": 350,
+   "beds": 4,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 162114,
+   "fits": false,
+   "lat": -37.861926,
+   "lon": 144.641033,
+   "listed_on": "2026-12-29",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Tarneit",
+   "price_mid": 689545.0,
+   "is_new": true
+  },
+  {
+   "idx": 101,
+   "address": "Lot 1003 Frogmore Circuit, Tarneit VIC 3029",
+   "url": "https://view.com.au/property/vic/tarneit-3029/lot-1003-frogmore-circuit-18352473/",
+   "score": 45,
+   "bonus": 5,
+   "total": 50,
+   "price_low": 619970.0,
+   "price_high": 619970.0,
+   "price_display": "$619,970",
+   "land": 313,
+   "beds": 3,
+   "baths": 2,
+   "cars": 2,
+   "status": "Available",
+   "build_year": null,
+   "is_new_home": false,
+   "breakdown": {
+    "land": 0,
+    "build": 10.0,
+    "value": 15.0,
+    "status": 20
+   },
+   "weights": {
+    "land_and_size": 30,
+    "value_vs_estimate": 30,
+    "build_age_condition": 20,
+    "availability_status": 20
+   },
+   "upfront": 130740,
+   "fits": false,
+   "lat": -37.819497,
+   "lon": 144.701469,
+   "listed_on": "2026-12-29",
+   "sources": [
+    "view.com.au"
+   ],
+   "suburb": "Tarneit",
+   "price_mid": 619970.0,
+   "is_new": true
+  },
+  {
+   "idx": 102,
    "address": "2 Finn Way, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/2-finn-way-18351941/",
    "score": 45,
@@ -5066,10 +5230,10 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 704000.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 100,
+   "idx": 103,
    "address": "Lot 1135 Plumcot Loop, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-1135-plumcot-loop-18351907/",
    "score": 45,
@@ -5107,10 +5271,10 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 632280.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 102,
+   "idx": 105,
    "address": "Lot 145 Perolli Place, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-145-perolli-place-18351779/",
    "score": 45,
@@ -5151,7 +5315,7 @@
    "is_new": false
   },
   {
-   "idx": 103,
+   "idx": 106,
    "address": "Lot 301 Claybrook Road, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-301-claybrook-road-18351744/",
    "score": 45,
@@ -5192,48 +5356,7 @@
    "is_new": false
   },
   {
-   "idx": 104,
-   "address": "Lot 1013 Frogmore Circuit, Tarneit VIC 3029",
-   "url": "https://view.com.au/property/vic/tarneit-3029/lot-1013-frogmore-circuit-18351688/",
-   "score": 45,
-   "bonus": 5,
-   "total": 50,
-   "price_low": 595034.0,
-   "price_high": 595034.0,
-   "price_display": "$595,034",
-   "land": 313,
-   "beds": 3,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 121457,
-   "fits": false,
-   "lat": -37.819497,
-   "lon": 144.701469,
-   "listed_on": "2026-12-26",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Tarneit",
-   "price_mid": 595034.0,
-   "is_new": false
-  },
-  {
-   "idx": 105,
+   "idx": 107,
    "address": "Lot 5704 Dilly Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-5704-dilly-drive-18350601/",
    "score": 45,
@@ -5274,7 +5397,7 @@
    "is_new": false
   },
   {
-   "idx": 106,
+   "idx": 108,
    "address": "Lot 1606 Viridis Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-1606-viridis-drive-18349346/",
    "score": 45,
@@ -5315,7 +5438,7 @@
    "is_new": false
   },
   {
-   "idx": 107,
+   "idx": 109,
    "address": "6 Paulo Street, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/6-paulo-street-18345433/",
    "score": 45,
@@ -5356,7 +5479,7 @@
    "is_new": false
   },
   {
-   "idx": 108,
+   "idx": 110,
    "address": "LOT 112 Nascent Drive, Tarneit VIC 3029",
    "url": "https://view.com.au/property/vic/tarneit-3029/lot-112-nascent-drive-18336694/",
    "score": 45,
@@ -5394,88 +5517,6 @@
    ],
    "suburb": "Tarneit",
    "price_mid": 617427.0,
-   "is_new": false
-  },
-  {
-   "idx": 109,
-   "address": "LOT 110 Nascent Drive, Tarneit VIC 3029",
-   "url": "https://view.com.au/property/vic/tarneit-3029/lot-110-nascent-drive-18336692/",
-   "score": 45,
-   "bonus": 5,
-   "total": 50,
-   "price_low": 618876.0,
-   "price_high": 618876.0,
-   "price_display": "$618,876",
-   "land": 31,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 130278,
-   "fits": false,
-   "lat": -37.81477,
-   "lon": 144.671769,
-   "listed_on": "2026-12-12",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Tarneit",
-   "price_mid": 618876.0,
-   "is_new": false
-  },
-  {
-   "idx": 110,
-   "address": "LOT 5542 Nautical Circuit, Tarneit VIC 3029",
-   "url": "https://view.com.au/property/vic/tarneit-3029/lot-5542-nautical-circuit-18336680/",
-   "score": 45,
-   "bonus": 5,
-   "total": 50,
-   "price_low": 656876.0,
-   "price_high": 656876.0,
-   "price_display": "$656,876",
-   "land": 350,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 146900,
-   "fits": false,
-   "lat": -37.862764,
-   "lon": 144.640063,
-   "listed_on": "2026-12-12",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Tarneit",
-   "price_mid": 656876.0,
    "is_new": false
   },
   {
@@ -6340,7 +6381,7 @@
    "is_new": false
   },
   {
-   "idx": 62,
+   "idx": 63,
    "address": "39 Saric Street, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/39-saric-street-18352255/",
    "score": 45,
@@ -6378,10 +6419,10 @@
    ],
    "suburb": "Fraser Rise",
    "price_mid": 695000.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 63,
+   "idx": 64,
    "address": "27 Romulea Circuit, Diggers Rest VIC 3427",
    "url": "https://view.com.au/property/vic/diggers-rest-3427/27-romulea-circuit-18352093/",
    "score": 45,
@@ -6419,10 +6460,10 @@
    ],
    "suburb": "Diggers Rest",
    "price_mid": 695000.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 64,
+   "idx": 65,
    "address": "Lot 3347 Ivan Way, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/lot-3347-ivan-way-18351993/",
    "score": 45,
@@ -6460,10 +6501,10 @@
    ],
    "suburb": "Fraser Rise",
    "price_mid": 722020.0,
-   "is_new": true
+   "is_new": false
   },
   {
-   "idx": 65,
+   "idx": 66,
    "address": "Lot 506 Kibris Avenue, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/lot-506-kibris-avenue-18350450/",
    "score": 45,
@@ -6504,7 +6545,7 @@
    "is_new": false
   },
   {
-   "idx": 66,
+   "idx": 67,
    "address": "Lot 306 Mesaros Drive, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/lot-306-mesaros-drive-18349767/",
    "score": 45,
@@ -6545,7 +6586,7 @@
    "is_new": false
   },
   {
-   "idx": 67,
+   "idx": 68,
    "address": "Lot 307 Mesaros Drive, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/lot-307-mesaros-drive-18349765/",
    "score": 45,
@@ -6586,7 +6627,7 @@
    "is_new": false
   },
   {
-   "idx": 68,
+   "idx": 69,
    "address": "Lot 301 Pear Parade, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/lot-301-pear-parade-18349503/",
    "score": 45,
@@ -6627,7 +6668,7 @@
    "is_new": false
   },
   {
-   "idx": 69,
+   "idx": 70,
    "address": "Listing 18347842 (address withheld), Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/18347842/",
    "score": 45,
@@ -6668,7 +6709,7 @@
    "is_new": false
   },
   {
-   "idx": 71,
+   "idx": 72,
    "address": "16 Wright Circuit, Fraser Rise VIC 3336",
    "url": "https://view.com.au/property/vic/fraser-rise-3336/16-wright-circuit-18341183/",
    "score": 45,
@@ -6706,47 +6747,6 @@
    ],
    "suburb": "Fraser Rise",
    "price_mid": 724000.0,
-   "is_new": false
-  },
-  {
-   "idx": 73,
-   "address": "405 Silverling Drive, Bonnie Brook VIC 3335",
-   "url": "https://view.com.au/property/vic/bonnie-brook-3335/405-silverling-drive-18339832/",
-   "score": 45,
-   "bonus": 0,
-   "total": 45,
-   "price_low": 627095.0,
-   "price_high": 627095.0,
-   "price_display": "$627,095",
-   "land": 294,
-   "beds": 4,
-   "baths": 2,
-   "cars": 2,
-   "status": "Available",
-   "build_year": null,
-   "is_new_home": false,
-   "breakdown": {
-    "land": 0,
-    "build": 10.0,
-    "value": 15.0,
-    "status": 20
-   },
-   "weights": {
-    "land_and_size": 30,
-    "value_vs_estimate": 30,
-    "build_age_condition": 20,
-    "availability_status": 20
-   },
-   "upfront": 133775,
-   "fits": false,
-   "lat": -37.696076,
-   "lon": 144.669894,
-   "listed_on": "2026-12-15",
-   "sources": [
-    "view.com.au"
-   ],
-   "suburb": "Bonnie Brook",
-   "price_mid": 627095.0,
    "is_new": false
   },
   {

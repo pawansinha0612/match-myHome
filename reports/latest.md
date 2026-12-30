@@ -1,4 +1,4 @@
-# Melbourne deal scan — 2026-12-29
+# Melbourne deal scan — 2026-12-30
 
 Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs assume a 20% deposit). Sources: homely.com.au + view.com.au, 8 suburbs scanned (preference for western suburbs, marked with a bonus below).
 
