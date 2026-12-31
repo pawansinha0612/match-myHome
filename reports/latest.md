@@ -1,4 +1,4 @@
-# Melbourne deal scan — 2026-12-30
+# Melbourne deal scan — 2026-12-31
 
 Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs assume a 20% deposit). Sources: homely.com.au + view.com.au, 8 suburbs scanned (preference for western suburbs, marked with a bonus below).
 
@@ -119,6 +119,21 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 **Score breakdown (points, not facts)** — land/size 0.1/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
 **Est. upfront cash needed**: $190,610 (deposit $149,273 + stamp duty $38,886 + LMI $0 + other costs $2,450)
+
+---
+
+## 35 Cranwell Street, Craigieburn VIC 3064 🆕 **NEW SINCE LAST RUN**
+[View listing](https://view.com.au/property/vic/craigieburn-3064/35-cranwell-street-18352682/)
+**Score: 47/100** · $670,000–$720,000 (agent: “$670k - $720k”) · 🔨 Auction scheduled · 🏗️ Build year unknown · ✅ fits criteria
+
+- Land: 448m² (need 400m²+)
+- Beds/baths/car: 4 / 2 / 2
+- Independent value estimate: Not available from this source
+- Overlay flags: Not available from this source
+
+**Score breakdown (points, not facts)** — land/size 5.8/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 16.0/20
+
+**Est. upfront cash needed**: $164,738 (deposit $139,000 + stamp duty $23,288 + LMI $0 + other costs $2,450)
 
 ---
 
