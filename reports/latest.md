@@ -1,23 +1,8 @@
-# Melbourne deal scan — 2027-01-01
+# Melbourne deal scan — 2027-01-02
 
 Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs assume a 20% deposit). Sources: homely.com.au + view.com.au, 8 suburbs scanned (preference for western suburbs, marked with a bonus below).
 
-## 7 Redcliffe Parade, Tarneit VIC 3029
-[View listing](https://www.homely.com.au/homes/7-redcliffe-parade-tarneit-vic-3029/13799985)
-**Score: 58/100 (+5 west-side bonus)** · $720,000–$720,000 (agent: “Walk to School/ Shopping/Solar/ Cameras | $720K -”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
-
-- Land: 512m² (need 400m²+)
-- Beds/baths/car: 4 / 2 / 2
-- Independent value estimate: Not available from this source
-- Overlay flags: Not available from this source
-
-**Score breakdown (points, not facts)** — land/size 13.4/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
-
-**Est. upfront cash needed**: $177,066 (deposit $144,000 + stamp duty $30,616 + LMI $0 + other costs $2,450)
-
----
-
-## Lot 236 Yolanda Grove, Thornhill Park VIC 3335 🆕 **NEW SINCE LAST RUN**
+## Lot 236 Yolanda Grove, Thornhill Park VIC 3335
 [View listing](https://www.homely.com.au/homes/lot-236-yolanda-grove-thornhill-park-vic-3335/13801837)
 **Score: 61/100** · $736,797–$736,797 (agent: “$736,797”) · ✅ Available · 🆕 New build · ✅ fits criteria
 
@@ -32,7 +17,7 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 
 ---
 
-## Lot 250 Jackfruit Street, Thornhill Park VIC 3335 🆕 **NEW SINCE LAST RUN**
+## Lot 250 Jackfruit Street, Thornhill Park VIC 3335
 [View listing](https://www.homely.com.au/homes/lot-250-jackfruit-street-thornhill-park-vic-3/13801502)
 **Score: 61/100** · $731,682–$731,682 (agent: “$731,682”) · ✅ Available · 🆕 New build · ✅ fits criteria
 
@@ -179,5 +164,20 @@ Criteria: 4+ bed house, 400m²+ land, $600,000–$750,000 price range (costs ass
 **Score breakdown (points, not facts)** — land/size 1.8/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
 
 **Est. upfront cash needed**: $175,020 (deposit $143,184 + stamp duty $29,386 + LMI $0 + other costs $2,450)
+
+---
+
+## 99 Fuchsia Drive, Rockbank VIC 3335
+[View listing](https://www.homely.com.au/homes/99-fuchsia-drive-rockbank-vic-3335/13739162)
+**Score: 47/100 (+5 west-side bonus)** · $699,000–$759,000 (agent: “$699,000 - $759,000”) · ✅ Available · 🏗️ Build year unknown · ✅ fits criteria
+
+- Land: 415m² (need 400m²+)
+- Beds/baths/car: 5 / 3 / 2
+- Independent value estimate: Not available from this source
+- Overlay flags: Not available from this source
+
+**Score breakdown (points, not facts)** — land/size 1.8/30, value vs estimate 15.0/30, build condition 10.0/20 (build year unknown), availability 20/20
+
+**Est. upfront cash needed**: $181,627 (deposit $145,800 + stamp duty $33,377 + LMI $0 + other costs $2,450)
 
 ---
